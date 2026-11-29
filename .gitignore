@@ -1,0 +1,13 @@
+# Installable gadget files are published as GitHub release downloads, not committed
+release/
+*.gadget
+
+# Made by the build scripts (large; see README "Building")
+src/WorldSunlightMap-Win11-NASA/images/w*/
+src/EarthPhase-Win11-NASA/
+src/MoonPhaseII-Win11-NASA/
+
+__pycache__/
+*.pyc
+Thumbs.db
+desktop.ini

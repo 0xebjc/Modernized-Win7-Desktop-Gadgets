@@ -1,0 +1,91 @@
+/* Main gadget page (Win11 rebuild). The settings page still uses EarthPhase.css. */
+html, body
+{
+	margin: 0px;
+	padding: 0px;
+	border: 0px none;
+	overflow: hidden;
+}
+
+#mainBody
+{
+	height: 130px;
+	width: 130px;
+}
+
+#hostBackground
+{
+	position: absolute;
+	left: 0px;
+	top: 0px;
+	z-index: -1;
+}
+
+/* Holds the two globe pictures; anything outside the square is cut off */
+#EarthLink
+{
+	display: block;
+	position: absolute;
+	left: 0px;
+	top: 0px;
+	width: 130px;
+	height: 130px;
+	overflow: hidden;
+	cursor: default;
+	text-decoration: none;
+}
+
+img.earth
+{
+	position: absolute;
+	left: 0px;
+	top: 0px;
+	border: 0px none;
+	visibility: hidden;
+	-ms-interpolation-mode: bicubic;
+}
+
+#message
+{
+	position: absolute;
+	left: 0px;
+	top: 0px;
+	z-index: 5;
+	padding: 4px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #FFFFFF;
+	background-color: #B00000;
+}
+
+#popup_Image
+{
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	width: 100px;
+	height: 64px;
+	margin-top: -32px;
+	margin-left: -50px;
+	visibility: hidden;
+	text-align: left;
+}
+
+#popup_bg
+{
+	height: 64px;
+	width: 100px;
+}
+
+#popup_Data
+{
+	position: absolute;
+	z-index: 1;
+	top: 0px;
+	left: 0px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: x-small;
+	font-weight: bold;
+	color: #FFFFFF;
+	padding: 5px;
+}

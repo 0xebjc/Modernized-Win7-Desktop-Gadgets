@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<gadget>
+    <name>Moon Phase II</name>
+    <namespace>MarkCrossley.co.uk</namespace>
+    <version>1.6.0</version>
+    <author name="Mark Crossley">
+		<info url="www.markcrossley.co.uk" />
+		<logo src="graphics/MoonPhaseIIicon.png" />
+    </author>
+    <copyright>©2009 M Crossley</copyright>
+    <description>Displays the current phase of the moon</description>
+	<icons>
+		<icon height="64" width="64" src="graphics/MoonPhaseIIicon.png"/>
+	</icons>
+    <hosts>
+        <host name="sidebar">
+            <base type="HTML" apiVersion="1.0.0" src="MoonPhase.html"/>
+            <permissions>full</permissions>
+            <platform minPlatformVersion="1.0" />
+        </host>
+    </hosts>
+</gadget>

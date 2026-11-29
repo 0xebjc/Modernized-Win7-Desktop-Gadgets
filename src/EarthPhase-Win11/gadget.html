@@ -1,0 +1,36 @@
+<html>
+	<head>
+		<!-- This page is left in the old page mode on purpose: the gadget host only
+		     provides its own features (settings, docking) to old-mode pages. -->
+		<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+		<meta http-equiv="MSThemeCompatible" content="yes" />
+		<link href="css/gadget.css" type="text/css" rel="stylesheet" />
+		<title>Earth Phase</title>
+		<script type="text/javascript" src="scripts/observer.js"></script>
+		<script type="text/javascript" src="scripts/preferences.js"></script>
+		<script type="text/javascript" src="scripts/SettingsManager.js"></script>
+		<script type="text/javascript" src="scripts/math.js"></script>
+		<script type="text/javascript" src="scripts/sun.js"></script>
+		<script type="text/javascript" src="scripts/sunRiseSet.js"></script>
+		<script type="text/javascript" src="scripts/datetime.js"></script>
+		<script type="text/javascript" src="scripts/language.js"></script>
+		<script type="text/javascript" src="scripts/earth3d.js"></script>
+		<script type="text/javascript" src="textures/config.js"></script>
+		<script type="text/javascript" src="scripts/gadget.js"></script>
+	</head>
+
+	<body id="mainBody" onload="EarthPhase_OnLoad()" onmouseover="mouseOn()" onmouseout="mouseOff()" scroll="no">
+		<!-- A fully see-through picture given to the gadget host as the gadget's
+		     background; needed for the "Transparent" background setting. -->
+		<g:background id="hostBackground" />
+
+		<!-- The link wrapper marks the globe as something to click on, so that
+		     dragging turns the globe instead of moving the gadget. -->
+		<a id="EarthLink" href="#" hidefocus="true"><img id="EarthImage0" class="earth" alt="" galleryimg="no" /><img id="EarthImage1" class="earth" alt="" galleryimg="no" /></a>
+
+		<div id="popup_Image">
+			<img id="popup_bg" src="graphics/BackgroundPopup.png" alt="" />
+			<div id="popup_Data"></div>
+		</div>
+	</body>
+</html>

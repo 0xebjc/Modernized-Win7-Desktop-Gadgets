@@ -1,0 +1,6 @@
+/*! JavaScript by Peter Hayes http://www.peter-hayes.freeserve.co.uk/
+    Copyright 2001-2003
+    This code is made freely available but please keep this notice.
+    I accept no liability for any errors in my coding but please
+    let me know of any errors you find. My address is on my home page. */
+function day2000(n){var f,r,e,o,i=n.year,t=n.month,u=n.day,s=n.hours+n.minutes/60;return o=i*1e4+t*100+u,(t===1||t===2)&&(i=i-1,t=t+12),o>15821004?(a=Math.floor(i/100),r=2-a+Math.floor(a/4)):r=0,e=Math.floor(365.25*i),f=Math.floor(30.6001*(t+1)),r+e+f-730550.5+u+s/24}function leapyear(n){var t=!1;return n%4==0&&(t=!0),n%100==0&&(t=!1),n%400==0&&(t=!0),t}function jd0(n,t,i){var f=n,u=t,r,e;return u<3&&(u+=12,f-=1),r=Math.floor(f/100),e=2-r+Math.floor(r/4),Math.floor(365.25*(f+4716))+Math.floor(30.6001*(u+1))+i+e-1524.5}function g_sidereal(n,t,i){var r=(jd0(n,t,i)-2451545)/36525,u=100.46061837+r*(36000.770053608+r*(.000387933-r/3871e4));return range(u)/15}function dayno(n,t,i,r){return 367*n-Math.floor(7*(n+Math.floor((t+9)/12))/4)+Math.floor(275*t/9)+i-730530+r/24}function local_sidereal(n){var t=g_sidereal(n.UTCyear,n.UTCmonth,n.UTCday)+1.00273790935*(n.UTChours+(n.UTCminutes+n.tz+n.UTCseconds/60)/60)-n.longitude/15;while(t<0)t+=24;while(t>24)t-=24;return t}

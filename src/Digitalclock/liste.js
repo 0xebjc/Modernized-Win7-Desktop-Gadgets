@@ -1,0 +1,12 @@
+sprache = new Array();
+Sprachen='3';
+sprache[0]='deutsch ';
+sprache[1]='english ';
+sprache[2]='italian ';
+sprache[3]='';
+sprache[4]='';
+sprache[5]='';
+sprache[6]='';
+sprache[7]='';
+sprache[8]='';
+sprache[9]='';

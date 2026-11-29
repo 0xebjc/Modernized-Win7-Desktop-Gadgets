@@ -1,0 +1,3568 @@
+Afghanistan	Akcha	+37.950	-066.100
+Afghanistan	Andkhui	+36.933	-065.083
+Afghanistan	Baghlan	+36.183	-068.733
+Afghanistan	Banu	+35.600	-069.300
+Afghanistan	Daulat Yar	+34.550	-065.767
+Afghanistan	Doshi	+35.633	-068.717
+Afghanistan	Faizabad	+37.083	-070.667
+Afghanistan	Farah	+32.383	-062.133
+Afghanistan	Gardez	+33.617	-069.150
+Afghanistan	Ghazni	+33.550	-068.467
+Afghanistan	Ghurian	+34.333	-061.433
+Afghanistan	Herat	+34.333	-062.167
+Afghanistan	Ishkashim	+36.717	-071.567
+Afghanistan	Jalai Kut	+34.433	-070.417
+Afghanistan	Kaboul	+34.500	-069.167
+Afghanistan	Kabul	+34.500	-069.167
+Afghanistan	Khanabad	+36.700	-069.133
+Afghanistan	Kunduz	+36.783	-068.850
+Afghanistan	Maimana	+35.900	-064.717
+Afghanistan	Mazar-I-Charif	+36.717	-067.083
+Afghanistan	Mukur	+32.867	-067.700
+Afghanistan	Obeh	+34.383	-063.100
+Afghanistan	Pul-I-Khumri	+35.917	-068.750
+Afghanistan	Qandahar	+31.600	-065.783
+Afghanistan	Rustak	+37.117	-069.800
+Afghanistan	Samangan	+36.250	-068.050
+Afghanistan	Sar-I-Pul	+35.500	-066.667
+Afghanistan	Shindand	+33.267	-062.083
+Afghanistan	Zebak	+36.533	-071.350
+Albania	Berat	+40.717	-019.767
+Albania	Durres	+41.300	-019.467
+Albania	Elbasan	+41.117	-020.083
+Albania	Fier	+40.733	-019.550
+Albania	Gjirokaster	+40.083	-020.167
+Albania	Korce	+40.633	-020.733
+Albania	Lushnje	+40.950	-019.683
+Albania	Shkoder	+42.050	-019.500
+Albania	Tirana	+41.333	-019.817
+Albania	Vlore	+40.483	-019.483
+Algeria	Adrar	+27.850	+000.317
+Algeria	Alger	+36.833	-003.000
+Algeria	Annaba(Bône)	+36.917	-007.783
+Algeria	Batna	+35.567	-006.167
+Algeria	Bechar	+31.583	+002.283
+Algeria	Bejaia	+36.817	-005.050
+Algeria	Biskra	+34.833	-005.683
+Algeria	Blida	+36.500	-002.833
+Algeria	Boussaada	+35.167	-004.150
+Algeria	Constantine	+36.367	-006.667
+Algeria	El Asnam	+36.183	-001.350
+Algeria	El Djelfa	+34.717	-003.233
+Algeria	Ghardaia	+32.333	-003.667
+Algeria	Laghouat	+33.817	-002.917
+Algeria	M'Sila	+35.667	-004.517
+Algeria	Mostaganem	+35.900	-000.083
+Algeria	Oran	+35.750	+000.633
+Algeria	Ouargla	+32.000	-005.267
+Algeria	Setif	+36.183	-005.400
+Algeria	Sidi-bel-Abbes	+35.250	+000.650
+Algeria	Skikda	+36.883	-006.900
+Algeria	Tamanrasset	+22.833	-005.467
+Algeria	Tebessa	+35.350	-008.100
+Algeria	Tiaret	+35.333	-001.333
+Algeria	Tilimsen	+34.883	+001.350
+Algeria	Tizi-Ouzou	+36.733	-004.083
+Angola	Benguela	-12.567	-013.400
+Angola	Bie	-12.417	-016.967
+Angola	Cabinda	-05.567	-012.200
+Angola	Huambo	-12.783	-015.733
+Angola	Lobito	-12.333	-013.567
+Angola	Luanda	-08.833	-013.250
+Angola	Lubango	-14.917	-013.500
+Angola	Malanje	-09.600	-016.350
+Angola	Mocamedes	-15.167	-012.167
+Argentina	Azul	-36.767	+059.833
+Argentina	Bahia Blanca	-38.750	+062.250
+Argentina	Balcarce	-37.850	+058.267
+Argentina	Buenos Aires	-34.667	+058.500
+Argentina	Chivilcoy	-34.917	+060.000
+Argentina	Comodoro Rivadavia	-45.833	+067.500
+Argentina	Concepcion	-27.333	+065.583
+Argentina	Cordoba	-31.417	+064.183
+Argentina	El Turbio	-51.750	+072.083
+Argentina	Fortin Lavalle	-25.683	+060.217
+Argentina	Goya	-29.167	+059.250
+Argentina	La Plata	-34.867	+057.917
+Argentina	La Quiaca	-22.133	+065.583
+Argentina	La Rioja	-29.433	+066.833
+Argentina	Mar Del Plata	-38.000	+057.533
+Argentina	Mendoza	-32.800	+068.867
+Argentina	Mercedes	-33.683	+065.467
+Argentina	Necochea	-38.517	+058.767
+Argentina	Olavarria	-36.950	+060.333
+Argentina	Parana	-31.750	+060.500
+Argentina	Plaza Huincul	-38.917	+069.233
+Argentina	Posadas	-27.450	+055.833
+Argentina	Rawson	-43.250	+065.100
+Argentina	Resistencia	-27.467	+059.000
+Argentina	Rio Cuarto	-33.133	+064.333
+Argentina	Rio Gallegos	-51.583	+069.250
+Argentina	Rio Grande	-53.750	+067.767
+Argentina	Rosario	-22.867	+066.683
+Argentina	Salta	-24.767	+065.467
+Argentina	San Carlos de Bariloche	-41.183	+071.383
+Argentina	San Juan	-31.550	+068.517
+Argentina	San Julian	-49.283	+067.750
+Argentina	San Miguel de Tucuman	-26.783	+065.250
+Argentina	San Salvador de Jujuy	-24.167	+065.800
+Argentina	Santa Fe	-31.633	+060.717
+Argentina	Santa Rosa	-36.617	+064.283
+Argentina	Santiago del Estero	-27.783	+064.250
+Argentina	Sarmiento	-45.633	+069.133
+Argentina	Ushuaia	-54.800	+068.317
+Argentina	Venado Tuerto	-33.750	+061.933
+Armenia	Alaverdi	+41.133	-044.667
+Armenia	Dilizhan	+40.750	-044.867
+Armenia	Kamo	+40.350	-045.117
+Armenia	Leninakan	+40.783	-043.817
+Armenia	Spitak	+40.850	-044.317
+Armenia	Stepanavan	+41.017	-044.400
+Armenia	Yerevan	+40.167	-044.517
+Australia	Adelaide	-34.933	-138.600
+Australia	Alice Springs	-23.700	-133.867
+Australia	Bendigo	-36.800	-144.350
+Australia	Brisbane	-27.500	-153.000
+Australia	Broken Hill	-31.950	-141.500
+Australia	Broome	-17.967	-122.250
+Australia	Cairns	-16.850	-145.717
+Australia	Canberra	-35.300	-149.133
+Australia	Carnarvon	-24.850	-113.750
+Australia	Darwin	-12.383	-130.733
+Australia	Geelong	-38.167	-144.433
+Australia	Hobart	-42.900	-147.300
+Australia	Kalgoorlie	-30.817	-121.483
+Australia	Launceston	-41.417	-147.117
+Australia	Melbourne	-37.750	-144.967
+Australia	Newcastle	-32.917	-151.767
+Australia	Perth	-31.967	-115.817
+Australia	Sydney	-33.917	-151.167
+Australia	Townsville	-19.217	-146.800
+Australia	Whyalla	-33.067	-137.567
+Australia	Wollongong	-34.417	-150.867
+Austria	Baden	+48.017	-016.233
+Austria	Bregenz	+47.517	-009.767
+Austria	Eisenstadt	+47.833	-016.533
+Austria	Graz	+47.083	-015.367
+Austria	Innsbruck	+47.283	-011.417
+Austria	Kitzbuhel	+47.450	-012.383
+Austria	Linz	+48.317	-014.300
+Austria	Salzburg	+47.800	-013.050
+Austria	Vienna	+48.200	-016.367
+Austria	Villach	+46.617	-013.850
+Austria	Wels	+48.167	-014.033
+Azerbaijan	Baku	+40.367	-049.883
+Azerbaijan	Kirovabad	+40.650	-046.333
+Azerbaijan	Kuba	+41.383	-048.550
+Azerbaijan	Nakhichevan	+39.200	-045.400
+Azerbaijan	Sheki	+41.200	-047.167
+Azerbaijan	Shemakha	+40.633	-048.617
+Azerbaijan	Stepanakaert	+39.800	-046.750
+Azerbaijan	Sumgait	+40.583	-049.633
+Azerbaijan	Zakataly	+41.650	-046.667
+Bahamas	Cornishtown	+26.883	+077.550
+Bahamas	Freeport	+26.500	+078.783
+Bahamas	Marsh Harbour	+26.517	+077.083
+Bahamas	Nassau	+25.083	+077.333
+Bahrain	Al Manamah	+26.200	-050.633
+Bangladesh	Chittagong	+22.333	-091.800
+Bangladesh	Dhaka	+23.700	-090.367
+Belarus	Baranovichi	+53.150	-026.000
+Belarus	Bobruysk	+53.133	-029.167
+Belarus	Borisov	+54.150	-028.500
+Belarus	Brest	+52.133	-023.667
+Belarus	Gomel	+52.417	-031.000
+Belarus	Grodno	+53.667	-023.833
+Belarus	Lida	+53.833	-025.317
+Belarus	Minsk	+53.850	-027.500
+Belarus	Mogilev	+53.900	-030.333
+Belarus	Molodechno	+54.267	-026.833
+Belarus	Mozyr	+52.033	-029.167
+Belarus	Orsha	+54.500	-030.383
+Belarus	Pinsk	+52.133	-026.017
+Belarus	Polotsk	+55.500	-028.717
+Belarus	Vitebsk	+55.167	-030.233
+Belgium	Antwerp	+51.217	-004.417
+Belgium	Brussels	+50.850	-004.350
+Belgium	Charleroi	+50.417	-004.450
+Belgium	Gent	+51.033	-003.700
+Belgium	Liege	+50.633	-005.583
+Belgium	Mons	+50.467	-003.967
+Belgium	Namur	+50.467	-004.867
+Belgium	Ostende	+51.217	-002.917
+Belize	Belize City	+17.483	+088.167
+Belize	Belmopan	+17.217	+088.800
+Belize	Corozal	+18.383	+088.383
+Belize	Hill Bank	+17.617	+088.667
+Belize	Lubaantum	+16.350	+088.967
+Belize	Orange Walk	+18.100	+088.517
+Belize	Pomona	+17.000	+088.333
+Belize	Punta Gorda	+16.167	+088.750
+Belize	San Pedro	+18.000	+087.883
+Benin	Bohicon	+07.233	-002.167
+Benin	Cotonou	+06.400	-002.517
+Benin	Kandi	+11.083	-002.983
+Benin	Lokossa	+06.750	-001.783
+Benin	Natitingou	+10.283	-001.483
+Benin	Ouidah	+06.383	-002.133
+Benin	Parakou	+09.383	-002.667
+Bhutan	Dewangiri	+26.867	-091.517
+Bhutan	Paro	+27.383	-089.517
+Bhutan	Phuntsholing	+26.867	-089.433
+Bhutan	Thimphu	+27.533	-089.717
+Bhutan	Tongsa	+27.550	-090.500
+Bolivia	Cochabamba	-17.433	+066.167
+Bolivia	Concepcion	-16.250	+062.133
+Bolivia	La Paz	-16.500	+068.167
+Bolivia	Magdalena	-13.367	+064.117
+Bolivia	Oruro	-17.983	+067.133
+Bolivia	Potosi	-19.567	+065.750
+Bolivia	Pulacayo	-20.417	+066.683
+Bolivia	Riberalta	-10.983	+066.100
+Bolivia	San Ignacio	-16.383	+060.983
+Bolivia	San Jose de Chiquitos	-17.883	+060.750
+Bolivia	Santa Cruz	-17.750	+063.233
+Bolivia	Sucre	-19.083	+065.250
+Bolivia	Tarija	-21.550	+064.750
+Bolivia	Trinidad	-14.767	+064.833
+Bolivia	Tupiza	-21.450	+065.750
+Bolivia	Yacuiba	-22.000	+063.717
+Bosnia	Banja Luka	+44.783	-017.183
+Bosnia	Mostar	+43.333	-017.833
+Bosnia	Sarajevo	+43.867	-018.433
+Bosnia	Travnik	+44.217	-017.667
+Bosnia	Tuzla	+44.550	-018.683
+Botswana	Bobonong	-21.967	-028.433
+Botswana	Francistown	-21.183	-027.533
+Botswana	Gaborone	-24.750	-025.917
+Botswana	Kanye	-24.983	-025.317
+Botswana	Lobatsi	-25.183	-025.667
+Botswana	Mahalapye	-23.083	-026.850
+Botswana	Maun	-20.000	-023.417
+Botswana	Mochudi	-24.467	-026.083
+Botswana	Molepolole	-24.417	-025.500
+Botswana	Ramotswa	-24.933	-025.833
+Botswana	Selebi-Pikwe	-22.017	-027.833
+Botswana	Serowe	-22.417	-026.733
+Botswana	Tutume	-20.433	-027.033
+Brazil	Alagoinhas	-12.150	+038.350
+Brazil	Altamira	-03.217	+052.250
+Brazil	Anapolis	-16.317	+048.967
+Brazil	Aracaju	-10.900	+037.117
+Brazil	Aracatuba	-21.200	+050.400
+Brazil	Araraquara	-21.767	+048.133
+Brazil	Bage	-31.367	+054.100
+Brazil	Bauru	-22.317	+049.117
+Brazil	Belem	-01.450	+048.483
+Brazil	Belo Horizonte	-19.900	+043.900
+Brazil	Blumenau	-26.917	+049.117
+Brazil	Boa Vista	+02.850	+060.717
+Brazil	Brasileia	-10.983	+068.750
+Brazil	Brasilia	-15.750	+047.950
+Brazil	Cachoeiro de Itapemirim	+20.850	+041.117
+Brazil	Campina Grande	-07.250	+035.833
+Brazil	Campinas	-22.900	+047.100
+Brazil	Campo Grande	-08.733	+059.233
+Brazil	Campos	-21.767	+041.350
+Brazil	Carolina	-07.333	+047.417
+Brazil	Caruaru	-08.250	+035.917
+Brazil	Caxias	-04.883	+043.333
+Brazil	Conceicao Paraiba	-07.500	+038.467
+Brazil	Conceicao do Araguaia	-08.250	+049.250
+Brazil	Corumba	-19.000	+057.583
+Brazil	Cuiaba	-15.533	+056.083
+Brazil	Curitiba	-25.417	+049.417
+Brazil	Divinopolis	-20.133	+044.917
+Brazil	Feira de Santana	-12.283	+038.883
+Brazil	Florianopolis	-27.583	+048.517
+Brazil	Fortaleza	-03.750	+038.583
+Brazil	Franca	-20.550	+047.450
+Brazil	Goiania	-16.717	+049.300
+Brazil	Goias	-15.950	+050.117
+Brazil	Governador Valadares	-18.850	+041.950
+Brazil	Joao Pessoa	-07.100	+034.883
+Brazil	Joinville	-26.333	+048.917
+Brazil	Juazeiro	-09.417	+040.500
+Brazil	Juazeiro do Norte	-07.167	+039.300
+Brazil	Juiz de Fora	-21.783	+043.383
+Brazil	Lajes	-27.800	+050.333
+Brazil	Londrina	-23.300	+051.217
+Brazil	Macapa	+00.067	+051.067
+Brazil	Maceio	-09.667	+035.733
+Brazil	Manaus	+03.100	+060.000
+Brazil	Maraba	-05.383	+049.167
+Brazil	Marilia	-22.217	+049.967
+Brazil	Maringa	-23.433	+052.033
+Brazil	Mato Grosso	-15.083	+059.950
+Brazil	Montes Claros	-16.750	+043.867
+Brazil	Mossero	-05.167	+037.300
+Brazil	Natal	-05.583	+042.617
+Brazil	Parnaiba	-02.967	+041.767
+Brazil	Passo Fundo	-28.267	+052.333
+Brazil	Pelotas	-31.750	+052.333
+Brazil	Ponta Grossa	-25.117	+050.150
+Brazil	Porto Alegre	-08.967	+067.800
+Brazil	Porto Velho	-08.750	+063.900
+Brazil	Recife	-08.100	+034.883
+Brazil	Ribeira	-24.650	+049.000
+Brazil	Ribeirao Preto	-21.150	+047.800
+Brazil	Rio Branco	-09.983	+067.817
+Brazil	Rio Claro	-22.317	+047.583
+Brazil	Rio Grande	-32.050	+052.133
+Brazil	Rio de Janeiro	-22.883	+043.283
+Brazil	Salvador	-12.967	+038.483
+Brazil	San Jose dos Campos	-23.100	+045.833
+Brazil	Santa Maria	-29.667	+053.783
+Brazil	Santarem	-02.433	+054.683
+Brazil	Santos	-23.933	+046.367
+Brazil	Sao Jose do Rio Preto	-20.833	+049.333
+Brazil	Sao Luis	-04.367	+056.033
+Brazil	Sao Paulo	-23.550	+046.650
+Brazil	Sobral	-03.750	+040.333
+Brazil	Taubate	-23.000	+045.600
+Brazil	Teofilo Otoni	-17.867	+041.517
+Brazil	Teresina	-05.150	+042.767
+Brazil	Uberaba	-19.783	+047.950
+Brazil	Uberlandia	-18.950	+048.283
+Brazil	Vitoria	-02.867	+052.000
+Brunei	Bandar Seri Begawan	+04.933	-114.967
+Brunei	Kuala Belait	+04.633	-114.200
+Brunei	Labi	+04.433	-114.400
+Brunei	Tutong	+04.850	-114.667
+Bulgaria	Blagoevgrad	+42.017	-023.083
+Bulgaria	Bourgas	+42.500	-027.483
+Bulgaria	Gabrovo	+42.867	-025.317
+Bulgaria	Khaskovo	+41.950	-025.533
+Bulgaria	Pleven	+43.417	-024.667
+Bulgaria	Plovdiv	+42.133	-024.750
+Bulgaria	Rousse	+43.833	-025.983
+Bulgaria	Sliven	+42.667	-026.317
+Bulgaria	Sofia	+42.667	-023.300
+Bulgaria	Stara Zagora	+42.417	-025.617
+Bulgaria	Sumen	+43.283	-026.917
+Bulgaria	Tolbukhin	+43.567	-027.850
+Bulgaria	Varna	+43.200	-027.950
+Bulgaria	Veliko Turnovo	+43.067	-025.650
+Bulgaria	Vidin	+44.000	-022.833
+Bulgaria	Vratsa	+43.200	-023.533
+Bulgaria	Yambol	+42.467	-026.500
+Burkina Faso	Banfora	+10.600	+004.750
+Burkina Faso	Bobo Dioulasso	+11.183	+004.300
+Burkina Faso	Fada-n-Gourma	+12.083	-000.433
+Burkina Faso	Gaoua	+10.300	+003.200
+Burkina Faso	Gourcy	+13.217	+002.333
+Burkina Faso	Kaya	+13.067	+001.150
+Burkina Faso	Koudougou	+12.250	+002.383
+Burkina Faso	Leo	+11.117	+002.133
+Burkina Faso	Nouna	+12.733	+003.900
+Burkina Faso	Orodara	+11.000	+004.900
+Burkina Faso	Ouagadougou	+12.333	+001.667
+Burkina Faso	Ouahigouya	+13.517	+002.333
+Burkina Faso	Tenkodogo	+11.900	+000.317
+Burkina Faso	Yako	+12.983	+002.250
+Burma	Akyab	+20.150	-092.917
+Burma	Bassein	+16.767	-094.750
+Burma	Bhamo	+24.250	-097.250
+Burma	Henzada	+17.600	-095.433
+Burma	Hsipaw	+22.533	-097.200
+Burma	Katha	+24.183	-096.333
+Burma	Kehsi Mamsam	+21.933	-097.850
+Burma	Lashio	+22.967	-097.800
+Burma	Man Kabat	+27.650	-097.367
+Burma	Mandalay	+21.950	-096.067
+Burma	Mawlaik	+23.667	-094.433
+Burma	Maymyo	+22.083	-096.550
+Burma	Meiktila	+20.883	-095.900
+Burma	Mergui	+12.433	-098.567
+Burma	Mogok	+22.917	-096.483
+Burma	Monywa	+22.083	-095.200
+Burma	Moulmein	+16.500	-097.650
+Burma	Myingyan	+21.417	-095.333
+Burma	Myitkyina	+25.400	-097.417
+Burma	Namtu	+23.067	-097.433
+Burma	Pakokku	+21.333	-095.083
+Burma	Pegu	+17.300	-096.517
+Burma	Prome	+18.833	-095.233
+Burma	Putao	+27.367	-097.450
+Burma	Pyinmana	+19.750	-096.200
+Burma	Rangoon	+16.783	-096.167
+Burma	Taung-Gyi	+20.917	-096.883
+Burma	Tavoy	+14.033	-098.200
+Burma	Thayetmyo	+19.333	-095.167
+Burma	Toungoo	+18.950	-096.433
+Burundi	Bubanza	-03.083	-029.367
+Burundi	Bujumbura	-03.367	-029.317
+Burundi	Bururi	-03.950	-029.583
+Burundi	Gitega	-03.400	-029.933
+Burundi	Muramvya	-03.233	-029.600
+Burundi	Muyinga	-02.833	-030.333
+Burundi	Ngozi	-02.900	-029.800
+Camaroon	Ambam	+02.383	-011.283
+Camaroon	Bafang	+05.167	-010.083
+Camaroon	Bafoussam	+05.517	-010.417
+Camaroon	Bamenda	+05.917	-010.150
+Camaroon	Douala	+04.067	-009.717
+Camaroon	Ebolowa	+02.933	-011.183
+Camaroon	Edea	+03.783	-010.217
+Camaroon	Foumban	+05.717	-010.833
+Camaroon	Garoua	+09.283	-013.367
+Camaroon	Kumba	+04.650	-009.433
+Camaroon	Limbe	+40.017	-009.200
+Camaroon	Maroua	+10.583	-014.333
+Camaroon	Ngaoundere	+07.333	-013.583
+Camaroon	Nkongsamba	+04.983	-009.883
+Camaroon	Yaounde	+03.850	-011.517
+Cambodia	Banam	+11.333	-105.283
+Cambodia	Battambang	+13.100	-103.217
+Cambodia	Chhlong	+12.217	-105.967
+Cambodia	Kampot	+10.617	-104.183
+Cambodia	Kompong Cham	+11.983	-105.433
+Cambodia	Kompong Chhnang	+12.267	-104.650
+Cambodia	Kompong Thom	+12.700	-104.867
+Cambodia	Krakor	+12.517	-104.200
+Cambodia	Kratie	+12.500	-106.050
+Cambodia	Phnom Penh	+11.583	-104.917
+Cambodia	Poipet	+13.683	-102.567
+Cambodia	Pursat	+12.450	-103.667
+Cambodia	Samrong	+14.200	-103.517
+Cambodia	Siem Reap	+13.350	-103.833
+Cambodia	Sisophon	+13.617	-102.967
+Cambodia	Stung Treng	+13.517	-105.983
+Cambodia	Svay Rieng	+11.083	-105.800
+Cambodia	Takeo	+11.000	-104.767
+Canada	Bathurst Inlet	+66.817	+108.000
+Canada	Battleford	+52.750	+108.333
+Canada	Calgary	+51.083	+114.083
+Canada	Cambridge Bay	+69.150	+105.000
+Canada	Camrose	+53.017	+112.800
+Canada	Charlottetown	+46.233	+063.150
+Canada	Chibougamau	+49.933	+074.400
+Canada	Chicoutimi	+48.433	+071.100
+Canada	Churchill	+58.750	+094.000
+Canada	Coppermine	+67.817	+115.200
+Canada	Edmonton	+53.567	+113.417
+Canada	Fort Chimo	+58.167	+068.250
+Canada	Fort Nelson	+58.800	+122.733
+Canada	Fort Providence	+61.050	+117.667
+Canada	Fort Simpson	+61.867	+121.250
+Canada	Fort Smith	+60.017	+111.917
+Canada	Fort Vermilion	+58.367	+115.983
+Canada	Fredericton	+45.950	+066.667
+Canada	Frobisher Bay	+63.750	+068.500
+Canada	Grande Prairie	+55.167	+118.867
+Canada	Halifax	+44.633	+063.583
+Canada	Hamilton	+43.250	+079.833
+Canada	Hay River	+60.850	+115.700
+Canada	Inuvik	+68.267	+133.667
+Canada	Kamloops	+50.650	+120.400
+Canada	Kapuskasing	+49.417	+082.433
+Canada	Kitchener	+43.450	+080.500
+Canada	Kitimat	+54.083	+128.633
+Canada	La Ronge	+55.117	+105.300
+Canada	London	+42.967	+081.250
+Canada	Montreal	+45.500	+073.600
+Canada	Muskoka	+45.033	+079.300
+Canada	Nakina	+50.183	+086.717
+Canada	North Bay	+46.333	+079.467
+Canada	Ocean Falls	+52.400	+127.700
+Canada	Oshawa	+43.883	+078.850
+Canada	Ottawa	+45.417	+075.717
+Canada	Porth-Radium	+66.083	+118.017
+Canada	Prince George	+53.917	+122.817
+Canada	Prince Rupert	+54.300	+130.283
+Canada	Quebec	+46.833	+071.250
+Canada	Regina	+50.500	+104.633
+Canada	Repulse Bay	+66.583	+086.333
+Canada	Saglouc	+62.167	+075.667
+Canada	Saskatoon	+52.167	+106.667
+Canada	Sept-Iles	+50.217	+066.367
+Canada	St John's	+47.583	+052.667
+Canada	Sudbury	+46.500	+081.017
+Canada	Sydney	+46.167	+060.167
+Canada	Thompson	+55.750	+097.900
+Canada	Thunder Bay	+48.450	+089.200
+Canada	Toronto	+43.700	+079.417
+Canada	Trois Rivieres	+46.350	+072.567
+Canada	Vancouver	+49.217	+123.100
+Canada	Victoria	+48.417	+123.367
+Canada	White Horse	+60.683	+135.133
+Canada	Windsor	+45.000	+064.150
+Canada	Winnipeg	+49.883	+097.167
+Canada	Yellowknife	+62.500	+114.483
+Cape Verde	Mindelo	+16.900	+025.000
+Cape Verde	Praia	+14.917	+023.500
+Cape Verde	Ribeira Grande	+17.200	+025.050
+Cape Verde	Sal	+16.200	+022.967
+Cape Verde	Santa Maria	+16.633	+022.950
+Central African Rep	Bambari	+05.667	-020.617
+Central African Rep	Bangassou	+04.683	-022.800
+Central African Rep	Bangui	+04.383	-018.617
+Central African Rep	Batangafo	+07.450	-018.183
+Central African Rep	Berberati	+04.317	-015.850
+Central African Rep	Bossangoa	+06.450	-017.350
+Central African Rep	Bouar	+05.967	-015.583
+Central African Rep	Bozoum	+06.267	-016.367
+Central African Rep	Bria	+06.533	-022.000
+Central African Rep	Kaga Bandoro	+07.000	-019.167
+Central African Rep	M'Baiki	+03.883	-018.017
+Central African Rep	Sibut	+05.767	-019.100
+Chad	Abeche	+13.817	-020.817
+Chad	Bongor	+10.300	-015.333
+Chad	Doba	+08.667	-016.833
+Chad	Koumra	+08.933	-017.533
+Chad	Lai	+09.367	-016.233
+Chad	N'Djamena	+12.167	-014.983
+Chad	Sarh	+09.133	-018.367
+Chile	Arica	-18.500	+070.333
+Chile	Cape Horn	-56.000	+067.250
+Chile	Castro	-42.500	+073.767
+Chile	Chile Chico	-46.567	+071.733
+Chile	Chillan	-36.617	+072.167
+Chile	Cochrane	-47.267	+072.550
+Chile	Coihaique	-45.583	+072.133
+Chile	Concepcion	-36.833	+073.050
+Chile	Constitucion	-35.333	+072.467
+Chile	Copiapo	-27.333	+070.383
+Chile	Curacautin	-38.467	+071.867
+Chile	Curico	-35.000	+071.250
+Chile	Illapel	-31.667	+071.217
+Chile	Iquique	-20.250	+070.133
+Chile	La Serena	-29.900	+071.300
+Chile	Lautaro	-38.500	+072.500
+Chile	Los Angeles	-37.467	+072.383
+Chile	Osorno	-40.583	+073.233
+Chile	Ovalle	-30.550	+071.267
+Chile	Puerto Montt	-41.467	+073.000
+Chile	Punta Arenas	-53.167	+070.933
+Chile	Quillota	-32.900	+071.267
+Chile	Rancagua	-34.167	+070.750
+Chile	San Antonio	-33.583	+071.650
+Chile	San Bernado	-33.617	+070.750
+Chile	San Carlos	-36.417	+071.967
+Chile	San Felipe	-32.750	+070.700
+Chile	San Fernando	-34.667	+071.000
+Chile	Santiago	-33.500	+070.667
+Chile	Talca	-35.467	+071.667
+Chile	Talcahuano	-36.667	+073.167
+Chile	Temuco	-38.750	+072.667
+Chile	Valdivia	-39.767	+073.250
+Chile	Vallenar	-28.600	+070.750
+Chile	Valparaiso	-33.083	+071.667
+Chile	Victoria	-38.250	+072.450
+China	Anda	+46.617	-124.983
+China	Anshan	+41.083	-122.967
+China	Anyang	+36.067	-114.333
+China	Baicheng	+45.617	-122.800
+China	Baoji	+34.383	-107.267
+China	Baotou	+40.633	-109.983
+China	Beihai	+21.483	-109.167
+China	Beijing	+39.917	-116.433
+China	Cangzhou	+38.317	-116.900
+China	Changchun	+43.833	-125.333
+China	Changsha	+28.167	-113.000
+China	Changzhi	+36.083	-113.200
+China	Chengdu	+30.617	-104.100
+China	Chifeng	+42.283	-118.933
+China	Chongqing	+29.500	-106.583
+China	Datong	+40.200	-113.200
+China	Fuzhou	+26.150	-119.283
+China	Ganzhou	+25.867	-114.850
+China	Gejiu	+23.417	-103.083
+China	Guangzhou	+23.133	-113.333
+China	Guiyang	+26.583	-106.667
+China	Haikou	+20.083	-110.417
+China	Handan	+36.617	-114.417
+China	Hangzhou	+30.300	-120.117
+China	Harbin	+45.750	-126.683
+China	Hefei	+31.917	-117.300
+China	Hegang	+47.600	-130.500
+China	Hengyang	+26.967	-112.517
+China	Hong Kong	+22.250	-114.183
+China	Huaibei	+34.000	-116.800
+China	Huhehuote	+40.817	-111.617
+China	Huizhou	+23.133	-114.467
+China	Jiamusi	+46.983	-130.483
+China	Jiangmen	+22.667	-113.083
+China	Jiaozuo	+35.233	-113.217
+China	Jinan	+36.683	-117.000
+China	Kaifeng	+34.783	-114.333
+China	Kashi	+39.483	-076.033
+China	Kunming	+25.067	-102.683
+China	Lanzhou	+36.017	-103.750
+China	Lhassa	+29.683	-091.167
+China	Liaoyang	+41.267	-123.200
+China	Liuzhou	+24.283	-109.250
+China	Luda	+38.883	-121.617
+China	Luohe	+33.550	-114.000
+China	Luoyang	+34.783	-112.433
+China	Luzhou	+28.917	-105.417
+China	Manzhouli	+49.600	-117.467
+China	Nanchang	+28.700	-115.917
+China	Nanchong	+30.900	-106.100
+China	Nanjing	+32.050	-118.783
+China	Nanning	+22.833	-108.317
+China	Nanyang	+33.100	-112.517
+China	Pingxiang	+22.100	-106.733
+China	Pingxiang	+27.583	-113.767
+China	Qingjiang	+33.583	-119.033
+China	Qinhuangdao	+39.917	-119.617
+China	Quanzhou	+24.883	-118.600
+China	Shanghai	+31.217	-121.417
+China	Shangqui	+34.450	-115.117
+China	Shantou	+23.383	-116.650
+China	Shaoguan	+24.900	-113.550
+China	Shaoyang	+27.167	-111.417
+China	Shashi	+30.267	-112.333
+China	Shenyang	+41.833	-123.433
+China	Shijiazhuang	+38.067	-114.467
+China	Siping	+43.250	-124.417
+China	Suifenhe	+44.417	-131.100
+China	Suzhou	+31.350	-120.667
+China	Taiyuan	+37.833	-112.500
+China	Taizhou	+32.450	-119.933
+China	Tianjin	+39.133	-117.200
+China	Tongliao	+43.617	-122.250
+China	Urumqi	+43.717	-087.633
+China	Wan Xian	+30.800	-108.283
+China	Weifang	+36.733	-119.167
+China	Weihai	+37.500	-122.067
+China	Wuda	+39.667	-106.667
+China	Wuhan	+30.583	-114.317
+China	Wuhu	+31.383	-118.417
+China	Wuxi	+31.583	-120.317
+China	Wuzhou	+23.500	-111.350
+China	Xi'An	+34.267	-108.900
+China	Xiamen	+24.467	-118.083
+China	Xiangfan	+32.083	-112.050
+China	Xiangyang	+44.583	-127.500
+China	Xingtai	+37.133	-114.483
+China	Xining	+36.583	-101.917
+China	Xinyang	+32.167	-114.083
+China	Xuzhou	+34.283	-117.300
+China	Yangzhou	+32.367	-119.367
+China	Yanji	+42.867	-129.533
+China	Yinchuan	+38.500	-106.317
+China	Yingkou	+40.667	-122.283
+China	Yining	+43.833	-081.467
+China	Yiyang	+28.650	-112.167
+China	Yumen	+39.900	-097.717
+China	Zhangzhou	+24.517	-117.667
+China	Zhanjiang	+21.167	-110.333
+China	Zhengzhou	+34.750	-113.633
+Colombia	Aguadas	+05.600	+075.500
+Colombia	Arauca	+07.067	+070.683
+Colombia	Barranquilla	+11.167	+074.833
+Colombia	Bisinaca	+04.517	+069.667
+Colombia	Bogota	+04.633	+074.083
+Colombia	Bucaramanga	+07.133	+073.167
+Colombia	Buenaventura	+03.900	+077.033
+Colombia	Buga	+03.883	+076.283
+Colombia	Calamar	+10.267	+074.917
+Colombia	Cali	+03.400	+076.500
+Colombia	Carmen	+09.767	+075.100
+Colombia	Cartagena	+10.400	+075.550
+Colombia	Cienaga	+11.017	+074.250
+Colombia	Contratacion	+06.300	+073.450
+Colombia	Garzon	+02.233	+075.617
+Colombia	Ibague	+04.417	+075.333
+Colombia	La Venturosa	+06.117	+068.817
+Colombia	Leticia	-04.150	+069.950
+Colombia	Lorica	+09.233	+075.833
+Colombia	Manizales	+05.050	+075.533
+Colombia	Medellin	+06.250	+075.600
+Colombia	Monteria	+08.750	+075.900
+Colombia	Neiva	+02.967	+075.250
+Colombia	Palmira	+03.550	+076.283
+Colombia	Pamplona	+07.400	+072.633
+Colombia	Pasto	+01.200	+077.283
+Colombia	Pereira	+04.783	+075.767
+Colombia	Popayan	+02.450	+076.533
+Colombia	Puerto Alfonso	-02.150	+071.017
+Colombia	Puerto Carreno	+06.133	+069.450
+Colombia	Quibdo	+05.667	+076.633
+Colombia	Riohacha	+11.567	+072.967
+Colombia	San Cristobal	-02.300	+073.033
+Colombia	San Miguel	+00.133	+075.883
+Colombia	Santa Marta	+11.300	+074.167
+Colombia	Santander	+03.000	+076.417
+Colombia	Sevilla	+04.267	+075.967
+Colombia	Sincelejo	+09.283	+075.383
+Colombia	Socorro	+06.500	+073.267
+Colombia	Teresita	+00.750	+069.433
+Colombia	Tulua	+04.083	+076.200
+Colombia	Tumaco	+01.850	+078.767
+Colombia	Tunja	+05.550	+073.383
+Colombia	Tuquerres	+01.100	+077.617
+Colombia	Valledupar	+10.517	+073.267
+Colombia	Villavicencio	+04.150	+073.633
+Colombia	Yarumal	+06.983	+075.417
+Comoros	Fombomi	-12.300	-043.767
+Comoros	Mitsamiouli	-11.367	-043.350
+Comoros	Moroni	-11.667	-043.267
+Comoros	Mutsamudu	-12.083	-044.417
+Congo	Brazzaville	-04.233	-015.233
+Congo	Loubomo	-04.150	-012.783
+Congo	Mossendjo	-02.917	-012.800
+Congo	Nkayi	-04.117	-013.283
+Congo	Pointe-Noire	-04.767	-011.883
+Costa Rica	Cartago	+09.833	+083.867
+Costa Rica	La Cruz	+11.083	+085.650
+Costa Rica	Limon	+10.000	+083.017
+Costa Rica	Puntarenas	+10.000	+084.833
+Costa Rica	San Jose	+09.983	+084.067
+Croatia	Dubrovnik	+42.667	-018.117
+Croatia	Karlovac	+45.500	-015.567
+Croatia	Osijek	+45.550	-018.683
+Croatia	Pula	+44.867	-013.867
+Croatia	Rijeka	+45.333	-014.450
+Croatia	Sibenik	+43.750	-015.917
+Croatia	Sisak	+45.500	-016.367
+Croatia	Split	+43.517	-016.467
+Croatia	Zadar	+44.117	-015.233
+Croatia	Zagreb	+45.800	-015.967
+Cuba	Banes	+20.983	+075.567
+Cuba	Baracoa	+20.383	+074.517
+Cuba	Bayamo	+20.383	+076.650
+Cuba	Camaguey	+21.417	+077.917
+Cuba	Cienfuegos	+22.167	+080.450
+Cuba	Colon	+22.717	+080.883
+Cuba	Guantanamo	+20.150	+075.233
+Cuba	Guines	+22.833	+082.033
+Cuba	Havana	+23.117	+082.417
+Cuba	Holguin	+20.900	+076.250
+Cuba	Manzanillo	+20.350	+077.350
+Cuba	Matanzas	+23.067	+081.583
+Cuba	Moron	+22.133	+078.650
+Cuba	Nuevitas	+21.567	+077.300
+Cuba	Pinar del Rio	+22.400	+083.700
+Cuba	Sagua la Grande	+22.800	+080.100
+Cuba	Sancti-Spiritus	+21.917	+079.467
+Cuba	Santa Clara	+22.417	+079.967
+Cuba	Santiago de Cuba	+20.000	+075.817
+Cuba	Victoria de las Tunas	+20.967	+076.983
+Cyprus	Famagouste	+35.117	-033.950
+Cyprus	Kyrenia	+35.333	-033.333
+Cyprus	Larnaca	+34.900	-033.650
+Cyprus	Limassol	+34.667	-033.050
+Cyprus	Nicosia	+35.150	-033.350
+Czech Republic	Brno	+49.217	-016.667
+Czech Republic	Ceske Budejovice	+48.967	-014.483
+Czech Republic	Gottwaldov	+49.233	-017.667
+Czech Republic	Havirov	+49.767	-018.333
+Czech Republic	Hradec Kralove	+50.217	-015.833
+Czech Republic	Karlovy Vary	+50.217	-012.867
+Czech Republic	Liberec	+50.800	-015.083
+Czech Republic	Most	+50.517	-013.650
+Czech Republic	Olomouc	+49.633	-017.250
+Czech Republic	Opava	+49.967	-017.917
+Czech Republic	Pardubice	+50.050	-015.750
+Czech Republic	Plzen	+49.750	-013.417
+Czech Republic	Prague	+50.100	-014.433
+Czech Republic	Tabor	+49.417	-014.650
+Czech Republic	Ustinad Labem	+50.683	-014.000
+Denmark	Alborg	+57.050	-009.933
+Denmark	Arhus	+56.167	-010.217
+Denmark	Copenhagen	+55.717	-012.567
+Denmark	Esbjerg	+55.467	-008.467
+Denmark	Feroe	+62.000	+007.000
+Denmark	Frederikshavn	+57.467	-010.550
+Denmark	Haderslev	+55.250	-009.500
+Denmark	Herning	+56.133	-008.983
+Denmark	Horsens	+55.883	-009.883
+Denmark	Koge	+55.467	-012.200
+Denmark	Kolding	+55.483	-009.500
+Denmark	Naestved	+55.233	-011.817
+Denmark	Nykobing	+54.783	-011.883
+Denmark	Odense	+55.400	-010.417
+Denmark	Ronne	+55.117	-014.717
+Denmark	Sonderborg	+54.917	-009.800
+Denmark	Thisted	+56.967	-008.700
+Denmark	Vejle	+55.717	-009.550
+Denmark	Viborg	+56.467	-009.417
+Djibouti	Ali Sabieh	+11.167	-042.733
+Djibouti	Dikhil	+11.133	-042.333
+Djibouti	Djibouti	+11.600	-043.150
+Djibouti	Obock	+11.983	-043.333
+Djibouti	Tadjoura	+11.817	-042.933
+Dominican Rep.	Barahona	+18.217	+071.117
+Dominican Rep.	La Romana	+18.450	+068.950
+Dominican Rep.	Puerto Plata	+19.800	+070.683
+Dominican Rep.	San Francisco de Macoris	+19.317	+070.250
+Dominican Rep.	Santiago	+19.500	+070.700
+Dominican Rep.	Santo Domingo	+18.500	+069.950
+Ecuador	Ambato	-01.300	+078.650
+Ecuador	Cayambe	+00.033	+078.133
+Ecuador	Cuenca	-02.900	+079.000
+Ecuador	Esmeraldas	+00.933	+079.667
+Ecuador	Guayaquil	-02.217	+079.900
+Ecuador	Ibarra	+00.383	+078.083
+Ecuador	Loja	-03.983	+079.267
+Ecuador	Machala	-03.333	+079.950
+Ecuador	Manta	-00.983	+080.733
+Ecuador	Portoviejo	-01.117	+080.467
+Ecuador	Quito	-00.233	+078.500
+Ecuador	Riobamba	-01.733	+078.667
+Ecuador	San Lorenzo	+01.250	+078.850
+Egypt	Abou Simbel	+22.317	-031.633
+Egypt	Alexandria	+31.217	-029.917
+Egypt	Aswan	+24.083	-032.933
+Egypt	Asyut	+27.233	-031.117
+Egypt	Beni-Souef	+29.083	-031.083
+Egypt	Cairo	+30.050	-031.250
+Egypt	Damanhur	+31.050	-030.467
+Egypt	Dumyat	+31.433	-031.800
+Egypt	El Alamein	+30.833	-028.950
+Egypt	Helwan	+29.850	-031.333
+Egypt	Isma'ilia	+30.600	-032.250
+Egypt	Karnak	+25.683	-032.667
+Egypt	Port Said	+31.283	-032.300
+Egypt	Sohag	+26.550	-031.700
+Egypt	Suez	+29.983	-032.550
+Egypt	Tanta	+30.800	-031.000
+Egypt	Zagazig	+30.583	-031.500
+El Salvador	Chalatenango	+14.067	+088.883
+El Salvador	La Palma	+14.333	+089.167
+El Salvador	San Miguel	+13.467	+088.167
+El Salvador	San Salvador	+13.667	+089.167
+El Salvador	Santa Ana	+14.000	+089.517
+El Salvador	Usulutan	+13.333	+088.417
+Equatorial Guinea	Bata	+01.850	-009.817
+Equatorial Guinea	Concepcion	+03.533	-008.767
+Equatorial Guinea	Evinayong	+01.433	-010.650
+Equatorial Guinea	Luba	+03.450	-008.550
+Equatorial Guinea	Malabo	+03.750	-008.800
+Equatorial Guinea	Mbini	+01.567	-009.633
+Equatorial Guinea	Mikomeseng	+02.133	-010.683
+Equatorial Guinea	Pagalu	-01.400	-005.617
+Estonia	Narva	+59.367	-028.283
+Estonia	Tallinn	+59.367	-024.800
+Estonia	Tartu	+58.333	-026.733
+Ethiopia	Adama	+08.650	-039.317
+Ethiopia	Addis Ababa	+09.050	-038.700
+Ethiopia	Asmara	+15.333	-038.967
+Ethiopia	Bahir Dar	+11.550	-037.417
+Ethiopia	Debre Markos	+10.317	-037.683
+Ethiopia	Debre Zeyt	+08.833	-039.000
+Ethiopia	Dese	+11.083	-039.667
+Ethiopia	Dire Dawa	+09.583	-041.833
+Ethiopia	Djimma	+07.650	-036.783
+Ethiopia	Gondar	+12.650	-037.483
+Ethiopia	Harar	+09.333	-042.167
+Finland	Helsinki	+60.133	-025.000
+Finland	Inari	+68.900	-027.083
+Finland	Joensuu	+62.600	-029.750
+Finland	Jyvaskyla	+62.267	-024.833
+Finland	Kemi	+65.767	-024.567
+Finland	Kotka	+60.433	-026.917
+Finland	Kuopio	+62.900	-027.667
+Finland	Lahti	+61.000	-025.667
+Finland	Lappeenranta	+61.067	-028.250
+Finland	Mariehamn	+60.083	-019.917
+Finland	Oulu	+65.000	-025.433
+Finland	Pori	+61.467	-021.750
+Finland	Rovaniemi	+66.483	-025.667
+Finland	Tampere	+61.533	-023.750
+Finland	Turku	+60.450	-022.250
+Finland	Utsjoki	+69.900	-027.017
+Finland	Vaasa	+63.100	-021.600
+France	Abbeville	+50.100	-001.850
+France	Amiens	+49.900	-002.300
+France	Angers	+47.483	+000.533
+France	Angouleme	+45.667	-000.167
+France	Aurillac	+44.933	-002.433
+France	Avallon	+47.500	-003.900
+France	Avignon	+43.933	-004.800
+France	Bayonne	+43.500	+001.467
+France	Besancon	+47.250	-005.983
+France	Bordeaux	+44.833	+000.567
+France	Brest	+48.383	+004.500
+France	Caen	+49.183	+000.367
+France	Cannes	+43.550	-007.000
+France	Cherbourg	+49.633	+001.617
+France	Dieppe	+49.917	-001.083
+France	Dijon	+47.333	-005.033
+France	Dunkerque	+51.033	-002.383
+France	Grenoble	+45.183	-005.717
+France	La Rochelle	+46.167	+001.167
+France	Laval	+48.067	+000.750
+France	Le Havre	+49.500	-000.100
+France	Le Mans	+48.000	-000.200
+France	Lens	+50.433	-002.833
+France	Lille	+50.650	-003.083
+France	Limoges	+45.833	-001.250
+France	Lorient	+47.750	+003.350
+France	Macon	+46.300	-004.833
+France	Marseille	+43.300	-005.367
+France	Metz	+49.117	-006.183
+France	Montlucon	+46.333	-002.600
+France	Montpellier	+43.600	-003.883
+France	Mulhouse	+47.750	-007.350
+France	Nancy	+48.700	-006.200
+France	Nantes	+47.233	+001.583
+France	Nice	+43.700	-007.267
+France	Orleans	+47.900	-001.900
+France	Paris	+48.833	-002.333
+France	Pau	+43.300	+000.367
+France	Perpignan	+42.700	-002.900
+France	Poitiers	+46.583	-000.333
+France	Reims	+49.250	-004.033
+France	Rennes	+48.100	+001.667
+France	Roanne	+46.033	-004.083
+France	Rodez	+44.350	-002.567
+France	Rouen	+49.433	-001.083
+France	St Nazaire	+47.283	+002.200
+France	St-Etienne	+45.433	-004.383
+France	Strasbourg	+48.583	-007.750
+France	Toulon	+43.117	-005.917
+France	Toulouse	+43.617	-001.450
+France	Tours	+47.383	-000.700
+France	Troyes	+48.300	-004.083
+France	Valence	+44.933	-004.900
+France	Vierzon	+47.233	-002.050
+French Dependencies	Bora-Bora	-16.500	+151.750
+French Dependencies	Bourail	-21.567	-165.483
+French Dependencies	Fakarava	-16.033	+145.600
+French Dependencies	Futuna	-14.417	+178.333
+French Dependencies	Gambier	-23.167	+135.000
+French Dependencies	Hienghene	-20.667	-164.900
+French Dependencies	Noumea	-22.267	-166.433
+French Dependencies	Papeete	-17.533	+149.567
+French Dependencies	Tubuai	-23.383	+149.450
+French Dependencies	Uvea	-13.367	+176.200
+French Dependencies	Amsterdam Is	-37.817	-077.550
+French Guyana	Camopi	+03.200	+052.317
+French Guyana	Cayenne	+04.917	+052.300
+French Guyana	Grand-Santi	+04.317	+054.400
+French Guyana	Iracoubo	+05.467	+053.250
+French Guyana	Kourou	+05.133	+052.617
+French Guyana	Mana	+05.667	+053.817
+French Guyana	Maripasoula	+03.717	+054.067
+French Guyana	Ouanary	+04.183	+051.667
+French Guyana	Regina	+04.333	+052.117
+French Guyana	Roura	+04.733	+052.267
+French Guyana	Saul	+03.533	+053.250
+French Guyana	St Elie	+04.833	+053.350
+French Guyana	St Georges	+03.917	+051.817
+Gabon	Franceville	-01.667	-013.517
+Gabon	Koulamoutou	-01.200	-012.483
+Gabon	Lambarene	-00.683	-010.217
+Gabon	Libreville	+00.500	-009.417
+Gabon	Mouila	-01.833	-011.033
+Gabon	Oyama	+01.567	-011.517
+Gabon	Port Gentil	-00.667	-008.833
+Gabon	Tchibanga	-02.817	-011.000
+Gambia	Banjul	+13.467	+016.650
+Gambia	Basse Santa Su	+13.383	+014.250
+Gambia	Brikama	+13.250	+016.650
+Gambia	Georgetown	+13.517	+014.833
+Gambia	Kerewan	+13.483	+016.167
+Georgia	Batumi	+41.617	-041.600
+Georgia	Borzhomi	+41.817	-043.383
+Georgia	Kutaisi	+42.250	-042.733
+Georgia	Pitsunda	+43.167	-040.367
+Georgia	Poti	+42.183	-041.683
+Georgia	Sukhumi	+43.017	-041.017
+Georgia	Tbilisi	+41.717	-044.800
+Georgia	Telavi	+41.933	-045.500
+Georgia	Tskhinvali	+42.233	-043.967
+Germany	Aachen	+50.767	-006.100
+Germany	Augsburg	+48.350	-010.900
+Germany	Baden Baden	+48.750	-008.250
+Germany	Bamberg	+49.900	-010.900
+Germany	Berlin	+52.467	-013.350
+Germany	Bielefeld	+52.033	-008.533
+Germany	Bonn	+50.733	-007.100
+Germany	Bremen	+53.083	-008.800
+Germany	Brunswick	+52.250	-010.500
+Germany	Cassel	+51.300	-009.500
+Germany	Celle	+52.617	-010.083
+Germany	Chemnitz	+50.833	-012.917
+Germany	Coblence	+50.350	-007.600
+Germany	Cologne	+50.933	-006.950
+Germany	Constance	+47.667	-009.167
+Germany	Cottbus	+51.717	-014.350
+Germany	Darmstadt	+49.867	-008.650
+Germany	Dortmund	+51.533	-007.450
+Germany	Dresden	+51.050	-013.750
+Germany	Dusseldorf	+51.217	-006.783
+Germany	Eisenach	+50.983	-010.317
+Germany	Erlangen	+49.600	-011.033
+Germany	Essen	+51.450	-006.950
+Germany	Flensburg	+54.783	-009.450
+Germany	Frankfurt	+50.100	-008.683
+Germany	Frankfurt am Oder	+52.333	-014.533
+Germany	Fribourg	+48.000	-007.867
+Germany	Fulda	+50.550	-009.683
+Germany	Garmisch-Partenkirchen	+47.500	-011.083
+Germany	Gera	+50.850	-012.183
+Germany	Goslar	+51.917	-010.417
+Germany	Gottingen	+51.533	-009.950
+Germany	Halberstadt	+51.900	-011.067
+Germany	Hamburg	+53.550	-010.000
+Germany	Hamm	+51.667	-007.817
+Germany	Hanover	+52.383	-009.733
+Germany	Heidelberg	+49.417	-008.700
+Germany	Hildesheim	+52.150	-009.967
+Germany	Julich	+50.917	-006.350
+Germany	Karlsruhe	+49.000	-008.400
+Germany	Kiel	+54.333	-010.133
+Germany	Krefeld	+51.333	-006.533
+Germany	Leipzig	+51.333	-012.417
+Germany	Lubeck	+53.867	-010.667
+Germany	Magdeburg	+52.133	-011.617
+Germany	Marburg	+50.817	-008.600
+Germany	Minden	+52.300	-008.900
+Germany	Munich	+48.133	-011.583
+Germany	Munster	+51.967	-007.617
+Germany	Neubrandenburg	+53.550	-013.267
+Germany	Nuremberg	+49.450	-011.083
+Germany	Osnabruck	+52.283	-008.050
+Germany	Paderborn	+51.717	-008.733
+Germany	Regensburg	+49.017	-012.117
+Germany	Rostock	+54.100	-012.150
+Germany	Sarrebruck	+49.250	-006.967
+Germany	Schwerin	+53.633	-011.417
+Germany	Spire	+49.300	-008.433
+Germany	Stralsund	+54.300	-013.100
+Germany	Stuttgart	+48.783	-009.200
+Germany	Treves	+49.750	-006.650
+Germany	Tubingen	+48.533	-009.067
+Germany	Ulm	+48.400	-010.000
+Germany	Weimar	+50.983	-011.333
+Germany	Wilhelmshaven	+53.533	-008.117
+Germany	Wittenberg	+51.883	-012.650
+Germany	Worms	+49.633	-008.383
+Germany	Wurtzburg	+49.800	-009.950
+Germany	Zwickau	+50.717	-012.500
+Ghana	Accra	+05.550	+000.250
+Ghana	Bolgatanga	+10.733	+000.883
+Ghana	Cape Coast	+05.167	+001.217
+Ghana	Ho	+06.633	-000.633
+Ghana	Keta	+05.917	-001.017
+Ghana	Koforidua	+06.017	+000.200
+Ghana	Kumasi	+06.750	+001.583
+Ghana	Obuasi	+06.250	+001.600
+Ghana	Oda	+05.917	+000.933
+Ghana	Sekondi	+04.983	+001.717
+Ghana	Sunyani	+07.367	+002.300
+Ghana	Tamale	+09.433	+000.817
+Ghana	Tema	+05.667	+000.017
+Ghana	Winneba	+05.367	+000.633
+Gibraltar	Gibraltar	+36.150	+005.350
+Greece	Athens	+38.000	-023.733
+Greece	Chio	+38.383	-026.117
+Greece	Corfu	+39.633	-019.917
+Greece	Ioannina	+39.667	-020.850
+Greece	Kalamai	+37.033	-022.117
+Greece	Kavalla	+40.933	-024.383
+Greece	Khania	+35.517	-024.017
+Greece	Knossos	+35.300	-025.167
+Greece	Lamia	+38.917	-022.433
+Greece	Larissa	+39.633	-022.417
+Greece	Patrai	+38.233	-021.733
+Greece	Phaistos	+35.050	-024.800
+Greece	Rhodes	+36.433	-028.233
+Greece	Serai	+41.050	-023.550
+Greece	Thessalonika	+40.633	-022.967
+Greece	Trikkala	+39.550	-021.767
+Greece	Veroia	+40.533	-022.183
+Greece	Volos	+39.367	-022.950
+Greenland	Holsteinsborg	+66.917	+053.500
+Greenland	Jakobshavn	+69.167	+051.083
+Greenland	Nuuk	+64.250	+051.583
+Greenland	Sisimiut	+66.917	+053.500
+Greenland	Sukkertoppen	+66.417	+052.667
+Greenland	Thule	+77.500	+069.483
+Guadeloupe	Pointe-a-Pitre	+16.233	+061.533
+Guatemala	Antigua	+14.550	+090.700
+Guatemala	Chinaja	+16.083	+090.200
+Guatemala	Chiquimula	+14.800	+089.533
+Guatemala	Coban	+15.467	+090.333
+Guatemala	Dolores	+16.550	+089.433
+Guatemala	Escuintla	+14.300	+090.783
+Guatemala	Flores	+16.967	+089.833
+Guatemala	Guatemala	+14.633	+090.367
+Guatemala	Guazacapan	+14.050	+090.433
+Guatemala	Livingston	+15.833	+088.733
+Guatemala	Mazatenango	+14.517	+091.500
+Guatemala	Paixban	+17.783	+090.100
+Guatemala	Puerto Barrios	+15.683	+088.533
+Guatemala	Quezaltenango	+14.833	+091.500
+Guatemala	Santa Cruz Barillas	+15.833	+091.333
+Guatemala	Tikal	+17.217	+089.400
+Guatemala	Zacapa	+15.000	+089.500
+Guinea	Conakry	+09.500	+013.717
+Guinea	Dalaba	+10.783	+012.200
+Guinea	Dubreka	+09.833	+013.533
+Guinea	Fria	+10.450	+013.633
+Guinea	Kankan	+10.367	+009.183
+Guinea	Kindia	+10.050	+012.817
+Guinea	Kissidougou	+09.250	+010.133
+Guinea	Labe	+11.283	+012.183
+Guinea	Mamou	+10.400	+012.083
+Guinea	Nzerekore	+07.817	+008.800
+Guinea	Pita	+11.083	+012.250
+Guinea	Siguiri	+11.467	+009.117
+Guinea Bissau	Bafata	+12.150	+014.633
+Guinea Bissau	Bissau	+11.867	+015.650
+Guinea Bissau	Bolama	+11.583	+015.500
+Guinea Bissau	Cacheu	+12.200	+016.167
+Guinea Bissau	Catio	+11.217	+015.167
+Guinea Bissau	Gabu	+12.317	+014.183
+Guinea Bissau	Mansoa	+12.133	+015.300
+Guinea Bissau	Teixeira Pinto	+12.050	+016.000
+Guyana	Apoteri	+04.000	+058.583
+Guyana	Corriverton	+05.883	+057.167
+Guyana	Georgetown	+06.767	+058.167
+Guyana	Kwakwani	+05.267	+058.067
+Guyana	Linden	+05.983	+058.317
+Guyana	Mahaicony	+06.567	+057.833
+Guyana	Marlborough	+07.517	+058.633
+Guyana	Morawhanna	+08.233	+059.750
+Guyana	Oronoque	+02.750	+057.500
+Guyana	Rosehall	+06.217	+057.317
+Haiti	Anse-a-Galets	+18.817	+072.833
+Haiti	Cap-Haitien	+19.783	+072.283
+Haiti	Gonaives	+19.483	+072.700
+Haiti	Hinche	+19.167	+072.017
+Haiti	Jacmel	+18.300	+072.533
+Haiti	Jeremie	+18.667	+074.150
+Haiti	Lascahobas	+18.850	+071.933
+Haiti	Les Cayes	+18.250	+073.767
+Haiti	Port-au-Prince	+18.550	+072.333
+Haiti	Port-de-Paix	+19.933	+072.867
+Haiti	St Marc	+19.133	+072.683
+Honduras	Choluteca	+13.250	+087.167
+Honduras	Comayagua	+14.500	+087.650
+Honduras	Juticalpa	+14.750	+086.200
+Honduras	La Ceiba	+15.750	+086.750
+Honduras	Nacaome	+13.500	+087.517
+Honduras	Puerto Cortes	+15.833	+087.917
+Honduras	San Esteban	+15.317	+085.867
+Honduras	San Pedro Sula	+15.433	+088.017
+Honduras	Tegucigalpa	+14.083	+087.233
+Hungary	Bekescsaba	+46.667	-021.083
+Hungary	Budapest	+47.500	-019.050
+Hungary	Debrecen	+47.500	-021.617
+Hungary	Eger	+47.883	-020.467
+Hungary	Gyor	+47.683	-017.667
+Hungary	Kaposvar	+46.350	-017.817
+Hungary	Kecskemet	+46.933	-019.717
+Hungary	Miskolc	+48.117	-020.783
+Hungary	Nyiregyhaza	+47.950	-021.717
+Hungary	Pecs	+46.067	-018.250
+Hungary	Salgotarjan	+48.083	-019.783
+Hungary	Szeged	+46.250	-020.150
+Hungary	Szekesfehervar	+47.183	-018.367
+Hungary	Szekszard	+46.350	-018.683
+Hungary	Szolnok	+47.167	-020.167
+Hungary	Szombathely	+47.233	-016.633
+Hungary	Tatabanya	+47.517	-018.417
+Hungary	Veszprem	+47.100	-017.900
+Hungary	Zalaegerszeg	+46.883	-016.850
+Iceland	Akranes	+64.317	+022.083
+Iceland	Akureyri	+65.683	+018.067
+Iceland	Husavik	+66.050	+017.283
+Iceland	Isafjordhur	+66.083	+023.133
+Iceland	Keflavik	+64.017	+022.583
+Iceland	Reykjavik	+64.150	+021.967
+India	Agra	+27.150	-078.000
+India	Ahmadabad	+23.050	-072.667
+India	Ahmadnagar	+19.133	-074.800
+India	Ajmer	+26.483	-074.667
+India	Aligarh	+25.967	-076.150
+India	Allahabad	+25.450	-081.833
+India	Alleppey	+09.500	-076.367
+India	Amritsar	+31.583	-074.933
+India	Aurangabad	+24.767	-084.383
+India	Bangalore	+12.967	-077.583
+India	Bareilly	+28.333	-079.400
+India	Beawar	+26.033	-074.333
+India	Belgaum	+15.900	-074.600
+India	Bellary	+15.183	-076.900
+India	Benares	+25.333	-083.000
+India	Bhavnagar	+21.767	-072.233
+India	Bhopal	+23.283	-077.467
+India	Bhubaneswar	+20.217	-085.833
+India	Bikaner	+28.017	-073.367
+India	Bombay	+18.933	-072.850
+India	Budaun	+28.033	-079.117
+India	Calcutta	+22.500	-088.333
+India	Calicut	+11.250	-075.750
+India	Chandigarh Mandir	+30.733	-076.900
+India	Churu	+28.300	-075.000
+India	Cochin	+09.933	-076.250
+India	Coimbatore	+11.000	-076.950
+India	Cuddalore	+11.717	-079.767
+India	Cuttack	+20.433	-085.933
+India	Dehra Dun	+30.317	-078.050
+India	Delhi	+28.667	-077.233
+India	Dibrugarh	+27.483	-094.933
+India	Faizabad	+26.767	-082.133
+India	Fatehgarh	+27.367	-079.633
+India	Gauhati	+26.167	-091.750
+India	Gaya	+24.800	-085.000
+India	Gorakhpur	+26.750	-083.383
+India	Guntur	+16.333	-080.450
+India	Gwalior	+26.200	-078.150
+India	Hubli	+15.333	-075.233
+India	Hyderabad	+17.367	-078.433
+India	Imphal	+24.783	-093.917
+India	Indore	+22.700	-075.900
+India	Jabalpur	+23.167	-079.983
+India	Jaipur	+26.883	-075.833
+India	Jalpaiguri	+26.500	-088.833
+India	Jamshedpur	+22.783	-086.200
+India	Jhansi	+25.450	-078.567
+India	Jodhpur	+26.300	-073.133
+India	Jullundur	+31.300	-075.667
+India	Kanpur	+26.450	-080.233
+India	Kharagpur	+22.383	-087.367
+India	Lucknow	+26.833	-080.900
+India	Ludhiana	+30.933	-075.867
+India	Madras	+13.083	-080.300
+India	Madurai	+09.917	-078.117
+India	Mahe	+11.683	-075.517
+India	Mangalore	+12.900	-074.850
+India	Mathura	+27.583	-082.067
+India	Meerut	+29.000	-077.700
+India	Moradabad	+28.833	-078.750
+India	Mysore	+12.300	-076.617
+India	Nagpur	+21.167	-079.200
+India	Nellore	+14.483	-080.000
+India	Nowgong	+25.050	-079.450
+India	Palayan Kottai	+08.700	-077.767
+India	Patna	+25.617	-085.200
+India	Pondichery	+11.983	-079.833
+India	Poona	+18.567	-073.967
+India	Rajahmundry	+17.017	-081.867
+India	Rajkot	+22.300	-070.883
+India	Ratnagiri	+17.000	-073.333
+India	Rohtak	+28.950	-076.633
+India	Sagar	+23.833	-078.733
+India	Saharanpur	+29.967	-077.550
+India	Salem	+11.633	-078.133
+India	Sambalpur	+21.467	-084.067
+India	Sambhal	+28.583	-078.567
+India	Shahjahanpur	+27.883	-079.917
+India	Shillong	+25.567	-091.883
+India	Sholapur	+17.717	-075.933
+India	Silchar	+24.817	-092.783
+India	Srinagar	+34.133	-074.833
+India	Surat	+21.167	-072.900
+India	Tiruchirapalli	+10.833	-078.717
+India	Trivandrum	+08.500	-076.950
+India	Udaipur	+24.600	-073.783
+India	Vadodara	+22.317	-073.233
+India	Vellore	+12.933	-079.150
+India	Vijayawada	+16.567	-080.667
+India	Vishakhapatnam	+17.700	-083.400
+India	Warangal	+18.000	-079.583
+Indonesia	Bandung	-06.950	-107.567
+Indonesia	Banjarmasin	-03.367	-114.550
+Indonesia	Banyuwangi	-08.200	-114.367
+Indonesia	Baubau	-05.500	-122.617
+Indonesia	Bengkulu	-03.767	-102.267
+Indonesia	Bukittinggi	-00.300	-100.333
+Indonesia	Cilacap	-07.733	-109.000
+Indonesia	Cirebon	-06.767	-108.550
+Indonesia	Denpaser	-08.667	-115.233
+Indonesia	Dumai	+01.650	-101.467
+Indonesia	Fakfak	-02.917	-132.283
+Indonesia	Gorontalo	+00.550	-123.083
+Indonesia	Jakarta	-06.133	-106.750
+Indonesia	Jayapura	-02.617	-140.650
+Indonesia	Jokjakarta	-07.800	-110.400
+Indonesia	Kaimana	-03.650	-133.733
+Indonesia	Kendari	-03.950	-122.600
+Indonesia	Kerinci	-01.717	-101.250
+Indonesia	Kupang	-10.217	-123.633
+Indonesia	Lombok	-08.483	-116.667
+Indonesia	Madiun	-07.617	-111.550
+Indonesia	Majene	-03.550	-118.983
+Indonesia	Malang	-07.983	-112.750
+Indonesia	Manado	+01.533	-124.917
+Indonesia	Manokwari	-00.883	-134.083
+Indonesia	Maumere	-08.583	-122.217
+Indonesia	Medan	+03.583	-098.650
+Indonesia	Merauke	-08.500	-140.367
+Indonesia	Mojokerto	-07.417	-112.517
+Indonesia	Nameh	+02.567	-116.367
+Indonesia	Nangaobat	+01.000	-113.250
+Indonesia	Padang	-01.000	-100.350
+Indonesia	Palembang	-02.983	-104.750
+Indonesia	Palu	-00.900	-119.867
+Indonesia	Parepare	-04.000	-119.667
+Indonesia	Pasuruan	-07.633	-112.733
+Indonesia	Pekalongan	-06.900	-109.617
+Indonesia	Pontianak	-00.083	-109.267
+Indonesia	Poso	-01.383	-120.750
+Indonesia	Probolinggo	-07.750	-113.150
+Indonesia	Raba	-08.450	-118.750
+Indonesia	Ruteng	-08.583	-120.467
+Indonesia	Semarang	-06.967	-110.483
+Indonesia	Serang	-06.117	-106.150
+Indonesia	Sibolga	+01.700	-098.800
+Indonesia	Soasiu	+00.667	-127.417
+Indonesia	Sorong	-00.833	-131.283
+Indonesia	Sukabumi	-06.917	-106.833
+Indonesia	Surabaya	-07.233	-112.750
+Indonesia	Surakarta	-07.533	-110.833
+Indonesia	Talok	+01.000	-118.883
+Indonesia	Tanjungenim	-03.750	-103.767
+Indonesia	Tarakan	+03.333	-117.633
+Indonesia	Telanaipura	-01.600	-103.650
+Indonesia	Telukbetung	-05.467	-105.267
+Indonesia	Ternate	+00.800	-127.383
+Indonesia	Tondano	+01.317	-124.933
+Indonesia	Ujung Pandang	-05.150	-119.467
+Indonesia	Waingapu	-09.667	-120.267
+Iran	Abadan	+30.333	-048.250
+Iran	Ahvaz	+31.283	-048.717
+Iran	Arak	+34.083	-049.700
+Iran	Ardebil	+38.250	-048.300
+Iran	Babol	+36.533	-052.700
+Iran	Bakhtaran	+34.317	-047.067
+Iran	Dezful	+32.383	-048.467
+Iran	Esfahan	+32.683	-051.683
+Iran	Kerman	+30.300	-057.083
+Iran	Mashhad	+36.267	-059.567
+Iran	Qom	+34.650	-050.950
+Iran	Rasht	+37.300	-049.633
+Iran	Shiraz	+29.633	-052.567
+Iran	Tabriz	+38.083	-046.300
+Iran	Tehran	+35.733	-051.500
+Iran	Zahedan	+29.500	-060.833
+Iraq	Al Amarah	+31.850	-047.167
+Iraq	Al Hillah	+32.467	-044.483
+Iraq	Al Marsil	+36.350	-043.133
+Iraq	An Najaf	+31.983	-044.317
+Iraq	An Nasiriyah	+31.067	-046.283
+Iraq	Ar Ramadi	+33.450	-043.317
+Iraq	Arbil	+36.200	-044.017
+Iraq	Baghdad	+33.333	-044.433
+Iraq	Basra	+30.500	-047.833
+Iraq	Kirkuk	+35.467	-044.433
+Ireland	Cashel	+52.517	+007.883
+Ireland	Cork	+51.900	+008.467
+Ireland	Dublin	+53.333	+006.250
+Ireland	Dundalk	+54.017	+006.417
+Ireland	Galway	+53.267	+009.050
+Ireland	Kilkenny	+52.650	+007.250
+Ireland	Killarney	+52.050	+009.500
+Ireland	Limerick	+52.667	+008.633
+Ireland	Sligo	+54.283	+008.467
+Ireland	Tullamore	+53.267	+007.500
+Ireland	Waterford	+52.250	+007.100
+Israel	Be'er Sheva	+31.250	-034.783
+Israel	Elat	+29.550	-034.950
+Israel	Haifa	+32.817	-034.983
+Israel	Jerusalem	+31.783	-035.217
+Israel	Tel Aviv	+32.083	-034.767
+Italy	Agrigente	+37.317	-013.583
+Italy	Ancone	+43.617	-013.517
+Italy	Ascoli Piceno	+42.867	-013.583
+Italy	Bari	+41.117	-016.867
+Italy	Bellagio	+45.983	-009.267
+Italy	Benevent	+41.133	-014.767
+Italy	Bergame	+45.700	-009.667
+Italy	Bologna	+44.500	-011.333
+Italy	Bolzano	+46.500	-011.367
+Italy	Brescia	+45.550	-010.217
+Italy	Brindisi	+40.617	-017.950
+Italy	Cagliari	+39.217	-009.133
+Italy	Catania	+37.517	-015.100
+Italy	Catanzaro	+38.900	-016.600
+Italy	Como	+45.800	-009.083
+Italy	Cosenza	+39.283	-016.267
+Italy	Courmayeur	+45.800	-006.967
+Italy	Cremona	+45.133	-010.017
+Italy	Etna	+37.750	-015.000
+Italy	Ferrara	+44.833	-011.633
+Italy	Florence	+43.783	-011.250
+Italy	Foggia	+41.467	-015.550
+Italy	Forli	+44.217	-012.033
+Italy	Genova	+44.400	-008.933
+Italy	Ischia	+40.733	-013.950
+Italy	La Spezia	+44.117	-009.800
+Italy	Livorno	+43.550	-010.300
+Italy	Mantova	+45.167	-010.783
+Italy	Messina	+38.217	-015.550
+Italy	Milan	+45.467	-009.200
+Italy	Modena	+44.650	-010.917
+Italy	Monza	+45.583	-009.267
+Italy	Naples	+40.833	-014.250
+Italy	Novara	+45.450	-008.617
+Italy	Padova	+45.400	-011.883
+Italy	Paestum	+40.400	-015.000
+Italy	Palermo	+38.133	-013.383
+Italy	Parma	+44.800	-010.317
+Italy	Pavie	+45.200	-009.150
+Italy	Pescara	+42.450	-014.217
+Italy	Piacenza	+45.050	-009.683
+Italy	Pisa	+43.717	-010.400
+Italy	Pompei	+40.750	-014.450
+Italy	Portoferraio	+42.817	-010.333
+Italy	Potenza	+40.633	-015.800
+Italy	Ravenna	+44.417	-012.200
+Italy	Reggio de Calabria	+38.100	-015.650
+Italy	Rimini	+44.050	-012.567
+Italy	Rome	+41.883	-012.500
+Italy	Salerno	+40.667	-014.767
+Italy	San Marino	+43.933	-012.433
+Italy	San Remo	+43.800	-007.767
+Italy	Sassari	+40.717	-008.567
+Italy	Sestriere	+44.967	-006.900
+Italy	Siena	+43.317	-011.317
+Italy	Spolete	+42.733	-012.733
+Italy	Stresa	+45.883	-008.533
+Italy	Stromboli	+38.800	-015.250
+Italy	Syracuse	+37.067	-015.300
+Italy	Taormina	+37.850	-015.283
+Italy	Taranto	+40.467	-017.250
+Italy	Terni	+42.567	-012.650
+Italy	Tivoli	+41.967	-012.800
+Italy	Trento	+46.067	-011.133
+Italy	Treviso	+45.667	-012.250
+Italy	Trieste	+45.650	-013.783
+Italy	Turin	+45.067	-007.667
+Italy	Udine	+46.067	-013.233
+Italy	Urbino	+43.717	-012.633
+Italy	Venice	+45.433	-012.333
+Italy	Verona	+45.433	-011.000
+Italy	Vicenca	+45.550	-011.533
+Ivory Coast	Abengourou	+06.700	+003.450
+Ivory Coast	Abidjan	+05.317	+004.017
+Ivory Coast	Aboisso	+05.433	+003.217
+Ivory Coast	Adzope	+06.117	+003.817
+Ivory Coast	Agboville	+05.917	+004.250
+Ivory Coast	Biankouma	+07.833	+007.667
+Ivory Coast	Bondoukou	+08.050	+002.750
+Ivory Coast	Bouafle	+07.017	+005.783
+Ivory Coast	Bouake	+07.700	+005.000
+Ivory Coast	Bouna	+09.317	+002.883
+Ivory Coast	Boundiali	+09.500	+006.517
+Ivory Coast	Dabakala	+08.317	+004.400
+Ivory Coast	Daloa	+06.933	+006.467
+Ivory Coast	Danane	+07.350	+008.167
+Ivory Coast	Dimbokro	+06.717	+004.767
+Ivory Coast	Divo	+05.800	+005.250
+Ivory Coast	Ferkessedougou	+09.500	+005.167
+Ivory Coast	Gagnoa	+06.067	+005.917
+Ivory Coast	Guiglo	+06.667	+007.467
+Ivory Coast	Katiola	+08.183	+005.067
+Ivory Coast	Korhogo	+09.367	+005.517
+Ivory Coast	Man	+07.517	+007.617
+Ivory Coast	Odienne	+09.600	+007.533
+Ivory Coast	San Pedro	+04.750	+006.617
+Ivory Coast	Sassandra	+04.967	+006.133
+Ivory Coast	Seguela	+07.967	+006.733
+Ivory Coast	Touba	+08.367	+007.700
+Ivory Coast	Yamoussoukro	+06.817	+005.283
+Jamaica	Kingston	+17.967	+076.800
+Jamaica	Mandeville	+18.033	+077.517
+Jamaica	Montego Bay	+18.450	+077.933
+Jamaica	Port Antonio	+18.167	+076.450
+Jamaica	Port Maria	+18.367	+076.900
+Jamaica	Port Morant	+17.883	+076.333
+Japan	Akita	+39.733	-140.083
+Japan	Asahikawa	+43.767	-142.383
+Japan	Fuji San	+35.383	-138.700
+Japan	Fukui	+36.067	-136.200
+Japan	Fukuoka	+40.267	-141.333
+Japan	Fukushima	+37.733	-140.467
+Japan	Gifu	+35.450	-136.767
+Japan	Hachinohe	+40.500	-141.500
+Japan	Hakodate	+41.767	-140.733
+Japan	Hamamatsu	+34.700	-137.700
+Japan	Himeji	+34.833	-134.667
+Japan	Hirosaki	+40.567	-140.467
+Japan	Hiroshima	+34.383	-132.450
+Japan	Kagoshima	+31.617	-130.533
+Japan	Kamaishi	+39.300	-141.867
+Japan	Kanazawa	+36.583	-136.633
+Japan	Kanoya	+31.367	-130.833
+Japan	Kawasaki	+35.533	-139.683
+Japan	Kiryu	+36.433	-139.300
+Japan	Kita Kyushu	+33.867	-130.817
+Japan	Kobe	+34.667	-135.200
+Japan	Kochi	+33.550	-133.533
+Japan	Koriyama	+37.383	-140.367
+Japan	Kumamoto	+32.833	-130.700
+Japan	Kurume	+33.333	-130.483
+Japan	Kushiro	+42.967	-144.400
+Japan	Kyoto	+35.033	-135.750
+Japan	Maizuru	+35.500	-135.333
+Japan	Matsue	+35.483	-133.067
+Japan	Matsumoto	+36.300	-137.967
+Japan	Matsuyama	+33.833	-132.783
+Japan	Mito	+36.367	-140.483
+Japan	Miyako	+39.633	-141.983
+Japan	Miyasaki	+31.933	-131.450
+Japan	Morioka	+39.717	-141.133
+Japan	Muroran	+42.350	-140.983
+Japan	Nagano	+36.650	-138.167
+Japan	Nagaoka	+37.450	-138.833
+Japan	Nagasaki	+32.750	-129.867
+Japan	Nagoya	+35.133	-136.883
+Japan	Naha	+26.167	-127.667
+Japan	Niigata	+37.967	-139.033
+Japan	Oita	+33.250	-131.600
+Japan	Okayama	+34.667	-133.900
+Japan	Osaka	+34.667	-135.500
+Japan	Sakata	+38.917	-139.850
+Japan	Sapporo	+43.083	-141.350
+Japan	Sasebo	+33.167	-129.700
+Japan	Sendai	+31.833	-130.283
+Japan	Shimonoseki	+33.983	-130.967
+Japan	Shizuoka	+34.983	-138.400
+Japan	Takaoka	+36.783	-137.000
+Japan	Tokushima	+34.050	-134.567
+Japan	Tokyo	+35.667	-139.750
+Japan	Utsunomiya	+36.550	-139.867
+Japan	Wakkanai	+45.433	-141.717
+Japan	Yokohama	+35.467	-139.633
+Japan	Yokote	+39.333	-140.517
+Jordan	Amman	+31.950	-035.933
+Jordan	Az Zarqa	+32.067	-036.100
+Jordan	Irbid	+32.550	-035.850
+Jordan	Ma'An	+30.183	-035.750
+Kazakhstan	Aktyubinsk	+50.267	-057.217
+Kazakhstan	Alma Ata	+43.317	-076.917
+Kazakhstan	Chimkent	+42.267	-069.083
+Kazakhstan	Dzhambul	+42.833	-071.417
+Kazakhstan	Guryev	+47.133	-051.983
+Kazakhstan	Karaganda	+49.883	-073.117
+Kazakhstan	Kokchetav	+53.300	-069.417
+Kazakhstan	Kustanay	+53.250	-063.667
+Kazakhstan	Kzyl Orda	+44.867	-065.467
+Kazakhstan	Pavlodar	+52.350	-076.983
+Kazakhstan	Petropavlosk	+54.883	-069.217
+Kazakhstan	Semey	+50.433	-080.267
+Kazakhstan	Temirtau	+50.083	-072.917
+Kazakhstan	Tselinograd	+51.167	-071.467
+Kazakhstan	Uralsk	+51.317	-051.333
+Kazakhstan	Ust-Kamenogorsk	+49.967	-082.600
+Kenya	Eldoret	+00.517	-035.283
+Kenya	Kericho	-00.367	-035.317
+Kenya	Kisumu	-00.133	-034.783
+Kenya	Kitale	+01.017	-035.017
+Kenya	Malindi	-03.233	-040.083
+Kenya	Mombasa	-04.067	-039.667
+Kenya	Nairobi	-01.283	-036.833
+Kenya	Nakuru	-00.267	-036.067
+Kenya	Nanyuki	+00.017	-037.083
+Kenya	Nyeri	-00.417	-036.933
+Kenya	Thika	-01.050	-037.083
+Kirghizistan	Dzhalal-Abad	+40.917	-073.033
+Kirghizistan	Frunze	+42.883	-074.767
+Kirghizistan	Naryn	+41.400	-076.000
+Kirghizistan	Osh	+40.617	-072.817
+Kirghizistan	Przhevalsk	+42.517	-078.367
+Korea, North	Anju	+39.600	-125.700
+Korea, North	Chinnamp'	+38.850	-125.167
+Korea, North	Chongiin	+41.833	-129.917
+Korea, North	Haeju	+38.067	-125.667
+Korea, North	Hungnam	+39.817	-127.667
+Korea, North	Kaesong	+37.983	-126.500
+Korea, North	Kilchu	+40.917	-129.350
+Korea, North	Najin	+42.167	-130.333
+Korea, North	Nanam	+41.733	-129.667
+Korea, North	Pyongyang	+39.000	-125.783
+Korea, North	Sariwon	+38.500	-125.750
+Korea, North	Sinpo	+40.000	-128.217
+Korea, North	Sinuiju	+40.067	-124.417
+Korea, North	Songjin	+40.833	-129.083
+Korea, North	Unggi	+42.317	-130.400
+Korea, North	Wonsan	+39.117	-127.433
+Korea, North	Yonghung	+39.517	-127.300
+Korea, South	Andong	+36.617	-128.733
+Korea, South	Ch'Unch'On	+37.933	-127.667
+Korea, South	Ch'Ungju	+36.983	-127.883
+Korea, South	Chinju	+35.167	-128.100
+Korea, South	Chonju	+35.833	-127.083
+Korea, South	Inch'On	+37.500	-126.633
+Korea, South	Kunsan	+35.950	-126.700
+Korea, South	Kwangju	+35.117	-126.867
+Korea, South	Masan	+32.167	-128.583
+Korea, South	Mokpo	+34.833	-126.417
+Korea, South	Pusan	+35.083	-129.033
+Korea, South	Sangju	+36.417	-128.133
+Korea, South	Seoul	+37.533	-127.000
+Korea, South	Suwon	+37.267	-126.983
+Korea, South	Taegu	+35.867	-128.600
+Korea, South	Taejon	+36.333	-127.433
+Korea, South	Ulsan	+35.533	-129.350
+Kosovo	Pristina	+42.650	-021.167
+Kosovo	Prizren	+42.200	-020.717
+Kuwait	Al Kuwayt	+29.333	-048.000
+Laos	Attopeu	+14.850	-106.933
+Laos	Ban Houei Sai	+20.333	-100.500
+Laos	Ban Na Mo	+21.050	-101.800
+Laos	Khong Sedone	+15.583	-105.783
+Laos	Luang Prabang	+19.883	-102.167
+Laos	Muong Sai	+20.733	-101.983
+Laos	Muong Son	+20.450	-103.333
+Laos	Nape	+18.300	-105.117
+Laos	Nong Het	+19.483	-104.017
+Laos	Pakse	+14.150	-105.833
+Laos	Phong Saly	+21.667	-102.100
+Laos	Sam Neua	+20.417	-104.067
+Laos	Saravane	+15.717	-106.400
+Laos	Savannakhet	+16.567	-104.750
+Laos	Sayaboury	+19.300	-101.767
+Laos	Thakhet	+17.367	-104.833
+Laos	Vientiane	+17.983	-102.633
+Laos	Xieng Khouang	+19.350	-103.383
+Latvia	Daugavpils	+55.867	-026.517
+Latvia	Jelgava	+56.650	-023.667
+Latvia	Liepaja	+56.500	-021.000
+Latvia	Riga	+56.883	-024.133
+Lebanon	Bayrut	+33.867	-035.500
+Lebanon	Sayda	+33.533	-035.367
+Lebanon	Sur	+33.267	-035.200
+Lebanon	Tarabulus	+34.450	-035.833
+Lesotho	Leribe	-28.867	-028.050
+Lesotho	Mafeteng	-29.817	-027.233
+Lesotho	Maseru	-29.317	-027.483
+Lesotho	Mohales Hoek	-30.150	-027.483
+Lesotho	Teyateyaneng	-29.150	-027.750
+Liberia	Buchanan	+05.950	+010.033
+Liberia	Gbarnga	+07.033	+009.433
+Liberia	Greenville	+05.017	+009.050
+Liberia	Harper	+04.417	+007.717
+Liberia	Kakata	+06.583	+010.317
+Liberia	Kolahun	+08.400	+010.033
+Liberia	Monrovia	+06.333	+010.767
+Liberia	Sanokole	+07.400	+008.750
+Liberia	Tubmanburg	+06.783	+010.833
+Liberia	Zorzor	+07.767	+009.467
+Libya	Ajdabiyah	+30.800	-020.250
+Libya	Al Khums	+32.650	-014.250
+Libya	Al Marj	+32.500	-020.833
+Libya	Benghazi	+32.117	-020.083
+Libya	Darnah	+32.767	-022.650
+Libya	Sabhah	+27.050	-014.433
+Libya	Sabratah	+32.833	-012.400
+Libya	Tripoli	+32.967	-013.200
+Libya	Tubruq	+32.100	-023.933
+Lithuania	Kaunas	+54.867	-023.917
+Lithuania	Klaipeda	+55.717	-021.117
+Lithuania	Panevezys	+55.733	-024.400
+Lithuania	Siauliai	+55.850	-023.333
+Lithuania	Vilnius	+54.667	-025.317
+Luxumbourg	Luxembourg	+49.617	-006.133
+Macao	Macao	+22.267	-113.583
+Macedonia	Bitola	+41.017	-021.350
+Macedonia	Kumanovo	+42.117	-021.667
+Macedonia	Ohrid	+41.100	-020.817
+Macedonia	Prilep	+41.333	-021.533
+Macedonia	Skopje	+42.000	-021.467
+Madagascar	Ambatondrazaka	-17.817	-048.467
+Madagascar	Antananarivo	-18.867	-047.500
+Madagascar	Antsiranana	-12.317	-049.283
+Madagascar	Fianarantsoa	-21.450	-047.083
+Madagascar	Mahajanga	-15.667	-046.333
+Madagascar	Manakara	-22.150	-048.000
+Madagascar	Morondava	-20.317	-047.283
+Madagascar	Tamatave	-18.167	-049.383
+Madagascar	Toliara	-23.333	-043.683
+Malawi	Blantyre	-15.767	-035.000
+Malawi	Karonga	-09.900	-033.917
+Malawi	Lilongwe	-13.967	-033.817
+Malawi	Mzuzu	-11.517	-034.000
+Malawi	Nkhotakota	-12.917	-034.317
+Malawi	Zomba	-15.367	-035.367
+Malaysia	Alor Setar	+06.100	-100.383
+Malaysia	George Town	+05.500	-100.467
+Malaysia	Gerik	+05.383	-101.150
+Malaysia	Ipoh	+04.600	-101.033
+Malaysia	Johore Bharu	+01.483	-103.733
+Malaysia	Kabong	+01.833	-111.117
+Malaysia	Kota Bharu	+06.117	-102.250
+Malaysia	Kota Kinabalu	+05.983	-116.067
+Malaysia	Kuala Kubu Bharu	+03.583	-101.617
+Malaysia	Kuala Lumpur	+03.133	-101.700
+Malaysia	Kuala Terengganu	+05.333	-103.117
+Malaysia	Kuantan	+03.833	-103.317
+Malaysia	Kuching	+01.533	-110.333
+Malaysia	Kudat	+06.900	-116.783
+Malaysia	Kulim	+05.333	-100.583
+Malaysia	Long Akah	+03.267	-114.833
+Malaysia	Marudi	+04.250	-114.317
+Malaysia	Melaka	+02.233	-102.233
+Malaysia	Miri	+04.467	-114.000
+Malaysia	Muar	+02.017	-102.583
+Malaysia	Pandan	+03.233	-113.433
+Malaysia	Rajang	+02.167	-111.267
+Malaysia	Sandakan	+05.867	-118.067
+Malaysia	Sematan	+01.833	-109.733
+Malaysia	Seremban	+02.700	-101.900
+Malaysia	Serian	+01.167	-110.583
+Malaysia	Sibu	+02.300	-111.817
+Malaysia	Simanggang	+01.167	-111.533
+Malaysia	Taiping	+04.900	-100.700
+Malaysia	Tawau	+04.267	-117.900
+Mali	Bamako	+12.667	+007.983
+Mali	Gao	+16.317	+000.150
+Mali	Kayes	+14.433	+011.467
+Mali	Koulikoro	+12.917	+007.517
+Mali	Koutiala	+12.333	+005.383
+Mali	Mopti	+14.483	+004.167
+Mali	San	+13.350	+004.950
+Mali	Segou	+13.467	+006.300
+Mali	Sikasso	+11.300	+005.633
+Mali	Tombouctou	+16.817	+002.983
+Malta	Valletta	+35.900	-014.533
+Martinique	Fort-de-France	+14.600	+061.083
+Mauritania	Atar	+20.533	+013.133
+Mauritania	Kaedi	+16.200	+013.533
+Mauritania	Kiffa	+16.633	+011.467
+Mauritania	Nouadhibou	+20.900	+017.017
+Mauritania	Nouakchott	+18.150	+015.967
+Mauritania	Rosso	+16.483	+015.883
+Mauritania	Zouerate	+22.733	+012.350
+Mauritius	Port Louis	-20.167	-057.500
+Mexico	Acapulco	+16.850	+099.933
+Mexico	Aguascalientes	+21.850	+102.300
+Mexico	Campeche	+19.833	+090.500
+Mexico	Celaya	+20.533	+100.800
+Mexico	Chetumal	+18.500	+088.283
+Mexico	Chichen Itza	+20.667	+088.533
+Mexico	Chihuahua	+28.667	+106.100
+Mexico	Chilpancingo	+17.550	+099.500
+Mexico	Ciudad Madero	+22.317	+097.833
+Mexico	Ciudad Victoria	+23.717	+099.167
+Mexico	Coatzacoalcos	+18.167	+094.417
+Mexico	Colima	+19.233	+103.683
+Mexico	Cordoba	+26.300	+103.383
+Mexico	Cuernavaca	+18.950	+099.250
+Mexico	Culiacan	+24.833	+107.383
+Mexico	Durango	+24.017	+104.667
+Mexico	Ensenada	+31.883	+116.633
+Mexico	Guadalajara	+20.667	+103.333
+Mexico	Guanajuato	+21.000	+101.267
+Mexico	Guaymas	+27.983	+110.900
+Mexico	Hermosillo	+29.250	+110.983
+Mexico	Irapuato	+20.667	+101.500
+Mexico	Jalapa	+17.750	+092.800
+Mexico	La Paz	+24.167	+110.283
+Mexico	Leon	+21.167	+101.700
+Mexico	Los Mochis	+25.800	+109.000
+Mexico	Matamoros	+25.833	+097.517
+Mexico	Mazatlan	+23.183	+106.417
+Mexico	Merida	+20.983	+089.650
+Mexico	Mexicali	+32.633	+115.450
+Mexico	Mexico City	+19.417	+099.167
+Mexico	Minatitlan	+17.983	+094.533
+Mexico	Monclova	+26.917	+101.417
+Mexico	Monterrey	+25.667	+100.333
+Mexico	Morelia	+19.667	+101.183
+Mexico	Nogales	+31.333	+111.000
+Mexico	Oaxaca	+17.083	+096.683
+Mexico	Orizaba	+18.850	+097.133
+Mexico	Pachuca	+20.167	+098.733
+Mexico	Piedras Negras	+18.800	+096.200
+Mexico	Poza Rica	+20.567	+097.433
+Mexico	Puebla	+19.050	+098.167
+Mexico	Queretaro	+20.633	+100.383
+Mexico	Reynosa	+26.083	+098.300
+Mexico	Saltillo	+25.500	+101.000
+Mexico	San Luis Potosi	+22.167	+101.000
+Mexico	Tapachula	+14.900	+092.250
+Mexico	Tepic	+21.500	+104.850
+Mexico	Tijuana	+32.483	+117.167
+Mexico	Tlaxcala	+19.333	+098.200
+Mexico	Toluca	+19.333	+099.667
+Mexico	Torreon	+25.567	+103.417
+Mexico	Tuxtla Gutierrez	+16.750	+093.150
+Mexico	Uruapan	+19.433	+102.067
+Mexico	Veracruz	+19.183	+096.167
+Mexico	Villahermosa	+18.000	+092.883
+Mexico	Zacatecas	+22.800	+102.550
+Moldavia	Beltsy	+47.733	-027.683
+Moldavia	Kishinev	+47.000	-028.833
+Moldavia	Soroki	+48.133	-028.200
+Moldavia	Tiraspol	+46.833	-029.633
+Mongolia	Choybalsan	+48.033	-114.533
+Mongolia	Darhan	+49.500	-105.967
+Mongolia	Erdene	+45.167	-097.667
+Mongolia	Ulaangom	+49.983	-092.000
+Mongolia	Ulan Bator	+47.917	-106.883
+Mongolia	Uliastay	+47.700	-096.867
+Morocco	Agadir	+30.500	+009.667
+Morocco	Beni Mellal	+32.367	+006.483
+Morocco	Casablanca	+33.650	+007.583
+Morocco	Ceuta	+35.883	+005.317
+Morocco	El Jadida	+33.183	+008.283
+Morocco	Fes	+34.083	+005.000
+Morocco	Kenitra	+34.333	+006.567
+Morocco	Khemisset	+33.833	+006.050
+Morocco	Khouribga	+32.900	+006.950
+Morocco	Ksar el Kebir	+35.067	+005.933
+Morocco	Marrakech	+31.817	+008.000
+Morocco	Meknes	+33.883	+005.617
+Morocco	Mohammedia	+33.717	+007.333
+Morocco	Nador	+35.167	+003.000
+Morocco	Oujda	+34.683	+001.750
+Morocco	Safi	+32.300	+009.333
+Morocco	Sale	+34.067	+006.833
+Morocco	Settat	+33.067	+007.617
+Morocco	Tanger	+35.800	+005.833
+Morocco	Taza	+34.267	+004.017
+Morocco	Tetouan	+35.567	+005.367
+Montenegro	Kotor	+42.450	-018.767
+Montenegro	Podgorica	+42.467	-019.283
+Mozambique	Beira	-19.817	-034.867
+Mozambique	Chibuto	-24.667	-033.550
+Mozambique	Inhambane	-23.850	-035.483
+Mozambique	Mandie	-16.500	-033.517
+Mozambique	Maputo	-25.967	-032.583
+Mozambique	Meponda	-13.333	-034.983
+Mozambique	Nacala	-14.500	-040.617
+Mozambique	Nampula	-15.150	-039.233
+Mozambique	Quelimane	-17.883	-036.850
+Mozambique	Tete	-16.167	-033.583
+Mozambique	Xai Xai	-25.067	-033.633
+Namibia	Keetmanshoop	-26.600	-018.133
+Namibia	Luderitz	-26.633	-015.167
+Namibia	Otjiwarongo	-20.483	-016.600
+Namibia	Swakopmund	-22.667	-014.567
+Namibia	Tsumeb	-19.217	-017.700
+Namibia	Walvis Bay	-22.983	-014.517
+Namibia	Windhoek	-22.567	-017.100
+Nepal	Biratnagar	+26.450	-087.283
+Nepal	Jumla	+29.283	-082.167
+Nepal	Katmandu	+27.700	-085.317
+Nepal	Sallyana	+28.350	-082.183
+Netherlands	Amsterdam	+52.350	-004.900
+Netherlands	Apeldoorn	+52.217	-005.950
+Netherlands	Arnheim	+52.000	-005.883
+Netherlands	Assen	+53.000	-006.567
+Netherlands	Delft	+52.017	-004.350
+Netherlands	Dordrecht	+51.800	-004.667
+Netherlands	Eindhoven	+51.433	-005.500
+Netherlands	Gouda	+52.017	-004.717
+Netherlands	Hoorn	+52.633	-005.050
+Netherlands	Leeuwarden	+53.200	-005.800
+Netherlands	Middelburg	+51.500	-003.600
+Netherlands	Nimegue	+51.833	-005.867
+Netherlands	Rotterdam	+51.917	-004.483
+Netherlands	Tilburg	+51.567	-005.083
+Netherlands	Utrecht	+52.100	-005.117
+Netherlands	Zwolle	+52.517	-006.100
+New Zealand	Auckland	-36.917	-174.783
+New Zealand	Christchurch	-43.550	-172.667
+New Zealand	Dunedin	-45.867	-170.500
+New Zealand	Hamilton	-37.767	-175.300
+New Zealand	Hastings	-39.650	-176.867
+New Zealand	Invercargill	-46.433	-168.350
+New Zealand	Nelson	-41.300	-173.283
+New Zealand	New Plymouth	-39.050	-174.067
+New Zealand	Palmerston North	-40.333	-175.650
+New Zealand	Wellington	-41.283	-174.783
+New Zealand	Whangarei	-35.717	-174.333
+Nicaragua	Bilwascarma	+14.717	+083.850
+Nicaragua	Bluefields	+12.000	+083.817
+Nicaragua	Chinandega	+12.583	+087.167
+Nicaragua	Granada	+11.967	+085.983
+Nicaragua	Jalapa	+13.933	+086.183
+Nicaragua	Jinotega	+13.083	+085.983
+Nicaragua	Jinotepe	+11.833	+086.167
+Nicaragua	La Libertad	+12.200	+085.167
+Nicaragua	Leon	+12.400	+086.867
+Nicaragua	Managua	+12.100	+086.300
+Nicaragua	Matagalpa	+12.867	+085.967
+Nicaragua	Prinzapolca	+13.317	+083.583
+Nicaragua	San Juan del Norte	+10.967	+083.667
+Niger	Agadez	+17.000	-007.933
+Niger	Dosso	+13.050	-003.167
+Niger	Filingue	+14.350	-003.367
+Niger	Maradi	+13.483	-007.167
+Niger	Niamey	+13.533	-002.083
+Niger	Tahoua	+14.950	-005.317
+Niger	Zinder	+13.767	-008.967
+Nigeria	Aba	+05.100	-007.350
+Nigeria	Abeokuta	+07.167	-003.433
+Nigeria	Abuja	+09.167	-007.100
+Nigeria	Akure	+07.233	-005.133
+Nigeria	Bauchi	+10.267	-009.833
+Nigeria	Benin City	+06.317	-005.683
+Nigeria	Calabar	+04.933	-008.367
+Nigeria	Enugu	+06.333	-007.500
+Nigeria	Gulu	+08.700	-006.633
+Nigeria	Ibadan	+07.383	-003.933
+Nigeria	Ilesha	+07.650	-004.633
+Nigeria	Ilorin	+08.533	-004.567
+Nigeria	Jos	+09.900	-008.883
+Nigeria	Kaduna	+10.467	-007.417
+Nigeria	Kano	+12.000	-008.517
+Nigeria	Katsina	+13.000	-007.533
+Nigeria	Lagos	+06.450	-003.467
+Nigeria	Maiduguri	+11.883	-013.267
+Nigeria	Makurdi	+07.733	-008.583
+Nigeria	Minna	+09.650	-006.533
+Nigeria	Ogbomosho	+08.083	-004.183
+Nigeria	Onitsha	+06.167	-006.783
+Nigeria	Owerri	+05.483	-007.033
+Nigeria	Port Harcourt	+04.717	-007.167
+Nigeria	Sokoto	+13.033	-005.250
+Nigeria	Yola	+09.233	-012.533
+Nigeria	Zaria	+11.017	-007.733
+Norway	Alesund	+62.467	-006.183
+Norway	Bergen	+60.383	-005.333
+Norway	Bodo	+67.300	-014.433
+Norway	Drammen	+59.750	-010.250
+Norway	Fredrikstad	+59.250	-010.917
+Norway	Hamar	+60.950	-010.917
+Norway	Hammerfest	+70.667	-023.733
+Norway	Kristiansand	+58.133	-008.017
+Norway	Lillehammer	+61.100	-010.450
+Norway	Narvik	+68.433	-017.417
+Norway	North Cape	+71.183	-025.667
+Norway	Oslo	+59.933	-010.750
+Norway	Skien	+59.233	-009.617
+Norway	Stavanger	+58.967	-005.750
+Norway	Svalbard	+78.000	-017.000
+Norway	Tromso	+69.700	-019.000
+Norway	Trondheim	+63.600	-010.383
+Norway	Vadso	+70.083	-029.783
+Oman	Al Khaburah	+23.983	-057.167
+Oman	Ibri	+23.250	-056.267
+Oman	Masqat	+23.617	-058.633
+Oman	Nizwa	+22.933	-057.550
+Oman	Salalah	+17.000	-054.067
+Oman	Sur	+22.567	-059.533
+Other countries (Africa)	Angra do H	+38.667	+027.233.
+Other countries (Africa)	Arrecife	+28.950	+013.550
+Other countries (Africa)	Bouvet Is	-54.433	-003.400
+Other countries (Africa)	Dzaoudzi	-12.800	-045.300
+Other countries (Africa)	Funchal	+32.667	+016.917
+Other countries (Africa)	Georgetown	-07.933	+014.417
+Other countries (Africa)	Gough Is	-40.333	+010.000
+Other countries (Africa)	Heard Is	-53.117	-073.333
+Other countries (Africa)	Horta	+38.533	+028.633
+Other countries (Africa)	Jamestown	-15.933	+005.733
+Other countries (Africa)	Kerguelen Is	-49.500	-069.500
+Other countries (Africa)	Las Palmas	+28.133	+015.450
+Other countries (Africa)	Marion Is	-46.917	-037.750
+Other countries (Africa)	Porto Santo	+33.067	+016.333
+Other countries (Africa)	Prince Edward Is	-46.633	-037.917
+Other countries (Africa)	Puerto del Ros	+28.483	+013.867.
+Other countries (Africa)	Rodriguez Is	-19.717	-063.433
+Other countries (Africa)	San Sebastian	+28.100	+017.100
+Other countries (Africa)	Santa Cruz	+28.467	+016.250
+Other countries (Africa)	Santa Cruz	+28.683	+017.767
+Other countries (Africa)	Santa Cruz	+39.083	+028.000
+Other countries (Africa)	Santa Cruz	+39.467	+031.133
+Other countries (Africa)	Tristan da Cunha	-37.100	+012.333
+Other countries (Africa)	Valverde	+27.800	+017.917
+Other countries (Africa)	Velas	+38.700	+028.217
+Other countries (Africa)	Vila do Porto	+36.950	+025.167
+Other countries (America)	Adak	+51.867	+176.667
+Other countries (America)	Anegada	+18.767	+064.400
+Other countries (America)	Basseterre	+17.283	+062.717
+Other countries (America)	Bridgetown	+13.100	+059.617
+Other countries (America)	Castries	+14.017	+060.983
+Other countries (America)	Charlestown	+17.133	+062.617
+Other countries (America)	Charlotte Amalie	+18.367	+064.933
+Other countries (America)	Charlotteville	+11.317	+060.550
+Other countries (America)	Christiansted	+17.767	+064.733
+Other countries (America)	Clipperton	+10.333	+109.217
+Other countries (America)	Codrington	+17.717	+061.817
+Other countries (America)	Gander	+48.967	+054.567
+Other countries (America)	Kingstown	+13.200	+061.233
+Other countries (America)	Miquelon	+47.133	+056.383
+Other countries (America)	Orcadas	-60.750	+044.717
+Other countries (America)	Plymouth	+16.733	+062.233
+Other countries (America)	Port of Spain	+10.633	+061.517
+Other countries (America)	Portsmouth	+15.567	+061.450
+Other countries (America)	Roadtown	+18.467	+064.650
+Other countries (America)	Roseau	+15.300	+061.383
+Other countries (America)	San Fernando	+10.267	+061.467
+Other countries (America)	Saunders	-57.800	+026.467
+Other countries (America)	St George's	+12.067	+061.733
+Other countries (America)	St Johns	+17.133	+061.833
+Other countries (America)	St Pierre	+46.800	+056.200
+Other countries (America)	Stanley	-51.750	+057.933
+Other countries (America)	Stromness	-54.183	+036.717
+Other countries (America)	Villamil	-00.933	+090.983
+Other countries (America)	Willemstad	+12.200	+068.933
+Other countries (Europe)	Andorra	+42.500	-001.500
+Other countries (Europe)	Monaco	+43.733	-007.417
+Other countries (Europe)	Vaduz	+47.133	-009.533
+Other countries (misc)	Apia	-13.800	+171.750
+Other countries (misc)	Honiara	-09.467	-159.950
+Other countries (misc)	Lambasa	-16.417	-179.400
+Other countries (misc)	Nuku'Alofa	-21.150	+175.233
+Other countries (misc)	Port-Vila	-17.750	-168.300
+Other countries (misc)	Suva	-18.133	-178.417
+Other countries (misc)	Tarawa	+01.500	-173.000
+Other dependencies	Paques	-27.083	+109.333
+Other dependencies	Rarotonga	-21.250	+159.750
+Pakistan	Bahawalpur	+29.400	-071.783
+Pakistan	Faisalabad	+31.417	-073.150
+Pakistan	Hyderabad	+25.383	-068.400
+Pakistan	Karachi	+24.850	-067.033
+Pakistan	Lahore	+31.567	-074.367
+Pakistan	Mardan	+34.233	-072.083
+Pakistan	Multan	+30.167	-071.600
+Pakistan	Quetta	+30.250	-067.000
+Pakistan	Rawalpindi	+33.667	-073.133
+Pakistan	Sukkur	+27.700	-068.900
+Panama	Aguadulce	+08.267	+080.517
+Panama	Ailigandi	+09.250	+078.083
+Panama	Almirante	+09.333	+082.367
+Panama	Chitre	+07.983	+080.417
+Panama	Colon	+09.350	+079.900
+Panama	David	+08.433	+082.433
+Panama	Jaque	+07.517	+078.133
+Panama	La Chorrera	+08.850	+079.767
+Panama	Panama	+08.950	+079.500
+Panama	Portobelo	+09.550	+079.617
+Panama	Puerto Armuelles	+08.317	+082.850
+Panama	San Miguel	+08.450	+078.850
+Panama	Santiago	+08.133	+080.983
+Papua New Guinea	Arawa	-06.250	-155.583
+Papua New Guinea	Goroka	-06.033	-145.367
+Papua New Guinea	Lae	-06.750	-147.000
+Papua New Guinea	Madang	-05.233	-145.750
+Papua New Guinea	Mount Hagen	-05.900	-144.217
+Papua New Guinea	Port Moresby	-09.500	-147.117
+Papua New Guinea	Rabaul	-04.217	-152.183
+Papua New Guinea	Wewak	-03.583	-143.583
+Paraguay	Asuncion	-25.250	+057.667
+Paraguay	Capitan Bado	-23.167	+055.583
+Paraguay	Concepcion	-23.367	+057.433
+Paraguay	Coronel Oviedo	-25.400	+056.500
+Paraguay	Fortin Avalos Sanchez	-23.467	+060.233
+Paraguay	Fortin Boqueron	-22.833	+059.967
+Paraguay	Fortin Capitan Demattei	-22.717	+060.783
+Paraguay	Fortin Carlos A. Lopez	-21.333	+059.717
+Paraguay	Fortin Falcon	-23.100	+059.833
+Paraguay	Fortin Galpon	-19.900	+058.167
+Paraguay	Fortin General Caballero	-24.167	+059.500
+Paraguay	Fortin General E. Garay	-20.500	+061.933
+Paraguay	Fortin Lagerenza	-20.067	+061.067
+Paraguay	Fortin Leonida Escobar	-23.383	+061.217
+Paraguay	Fuerte Olimpo	-21.033	+057.850
+Paraguay	Paraguari	-25.600	+057.100
+Paraguay	Pedro Juan Cabellero	-22.500	+055.733
+Paraguay	Pilar	-26.850	+058.333
+Paraguay	Puerto Adela	-24.533	+054.383
+Paraguay	Puerto Casado	-22.250	+057.917
+Paraguay	Puerto Sastre	-22.033	+058.000
+Paraguay	Puerto Strossner	-25.533	+054.567
+Paraguay	San Pedro	-24.133	+057.133
+Paraguay	Villarrica	-25.750	+056.467
+Paraguay	Yhu	-24.983	+056.000
+Peru	Arequipa	-16.417	+071.533
+Peru	Borja	-04.467	+077.583
+Peru	Caballococha	-03.917	+070.500
+Peru	Cerro de Pasco	-10.717	+076.250
+Peru	Chiclayo	-06.783	+079.783
+Peru	Chimbote	-09.067	+078.567
+Peru	Cuzco	-13.533	+071.950
+Peru	Huancayo	-12.083	+075.200
+Peru	Ica	-14.033	+075.800
+Peru	Iquitos	-03.850	+073.217
+Peru	Juli	-16.250	+069.500
+Peru	Lambayeque	-06.600	+079.750
+Peru	Lima	-12.100	+077.050
+Peru	Pebas	-03.167	+071.767
+Peru	Piura	-05.250	+080.633
+Peru	Puca Urco	-02.300	+071.883
+Peru	Pucallpa	-08.350	+074.550
+Peru	Puno	-15.883	+070.050
+Peru	Sullana	-04.867	+080.650
+Peru	Tacna	-18.000	+070.250
+Peru	Tarapoto	-06.517	+076.383
+Peru	Trujillo	-08.100	+079.000
+Peru	Yabuyanos	-01.167	+073.917
+Peru	Yurimaguas	-05.900	+076.117
+Philippines	Angeles	+15.150	-120.550
+Philippines	Bacolod	+10.633	-122.967
+Philippines	Balanga	+14.683	-120.550
+Philippines	Batangas	+13.767	-121.017
+Philippines	Bayombong	+16.450	-121.167
+Philippines	Bontoc	+17.117	-120.967
+Philippines	Cagayan de Oro	+08.483	-124.667
+Philippines	Calapan	+13.383	-121.167
+Philippines	Cebu	+10.283	-123.933
+Philippines	Daet	+14.117	-122.967
+Philippines	Dagupan	+16.033	-120.350
+Philippines	Datu Piang	+07.033	-124.500
+Philippines	Davao	+07.083	-125.633
+Philippines	Dipolog	+08.567	-123.383
+Philippines	General Santos	+06.083	-125.250
+Philippines	Ilagan	+17.117	-121.883
+Philippines	Iloilo	+10.683	-122.550
+Philippines	Irosin	+12.683	-124.017
+Philippines	Laoag	+18.233	-120.600
+Philippines	Laoang	+12.583	-125.033
+Philippines	Manila	+14.617	-120.967
+Philippines	Masbate	+12.350	-123.600
+Philippines	Olongapo	+14.817	-120.283
+Philippines	Pagadian	+07.833	-123.500
+Philippines	San Jose	+15.783	-120.983
+Philippines	San Pablo	+14.050	-121.317
+Philippines	Sorsogon	+12.983	-124.017
+Philippines	Surigao	+09.783	-125.483
+Philippines	Tacloban	+11.250	-125.017
+Philippines	Tanjay	+09.517	-123.167
+Philippines	Tarlac	+15.483	-120.583
+Philippines	Tuguegarao	+17.600	-121.733
+Philippines	Vigan	+17.583	-120.383
+Philippines	Zamboanga	+06.917	-122.083
+Poland	Bialystok	+53.150	-023.167
+Poland	Bielsko-Biala	+49.833	-019.000
+Poland	Bydgoszcz	+53.167	-018.000
+Poland	Czestochowa	+50.817	-019.117
+Poland	Elblag	+54.167	-019.417
+Poland	Gdansk	+54.367	-018.683
+Poland	Gorzow Wielkopolski	+52.700	-015.200
+Poland	Kalisz	+51.767	-018.033
+Poland	Katowice	+50.250	-018.983
+Poland	Kielce	+50.850	-020.650
+Poland	Krakow	+50.050	-019.917
+Poland	Legnica	+51.200	-016.167
+Poland	Lodz	+51.817	-019.467
+Poland	Lublin	+51.300	-022.517
+Poland	Olsztyn	+53.800	-020.483
+Poland	Opole	+50.667	-017.933
+Poland	Plock	+52.533	-019.667
+Poland	Poznan	+52.417	-016.883
+Poland	Przemysl	+49.800	-022.800
+Poland	Radom	+51.433	-021.167
+Poland	Rybnik	+50.117	-018.500
+Poland	Rzeszow	+50.067	-022.000
+Poland	Sandomierz	+50.667	-021.750
+Poland	Szczecin	+53.417	-014.533
+Poland	Tarnow	+50.017	-020.983
+Poland	Torun	+53.017	-018.583
+Poland	Walbrzych	+50.800	-016.317
+Poland	Warsaw	+52.217	-021.000
+Poland	Wloclawek	+52.650	-019.017
+Poland	Wroclaw	+51.083	-017.000
+Poland	Zakopane	+49.283	-019.900
+Poland	Zielona Gora	+51.950	-015.500
+Portugal	Aveiro	+40.633	+008.667
+Portugal	Beja	+38.017	+007.867
+Portugal	Braga	+41.533	+008.433
+Portugal	Bragance	+41.783	+006.767
+Portugal	Castelo Branco	+39.833	+007.500
+Portugal	Coimbra	+40.200	+008.417
+Portugal	Elvas	+38.883	+007.167
+Portugal	Evora	+38.567	+007.900
+Portugal	Faro	+37.017	+007.933
+Portugal	Funchal	+32.667	+016.917
+Portugal	Guarda	+40.533	+007.283
+Portugal	Guimaraes	+41.433	+008.317
+Portugal	Lisbon	+38.733	+009.133
+Portugal	Nazare	+39.600	+009.067
+Portugal	Portalegre	+39.283	+007.417
+Portugal	Porto	+41.150	+008.617
+Portugal	Sagres	+37.017	+008.933
+Portugal	Santarem	+39.233	+008.667
+Portugal	Setubal	+38.517	+008.900
+Portugal	Tomar	+39.600	+008.417
+Portugal	Viana do Castelo	+41.683	+008.833
+Portugal	Vila Real	+41.283	+007.750
+Portugal	Viseu	+40.667	+007.917
+Puerto Rico	Aguadilla	+18.450	+067.133
+Puerto Rico	Arecibo	+18.483	+066.733
+Puerto Rico	Caguas	+18.233	+066.067
+Puerto Rico	Fajardo	+18.333	+065.650
+Puerto Rico	Guayama	+17.983	+066.100
+Puerto Rico	Mayaguez	+18.217	+067.150
+Puerto Rico	Ponce	+18.017	+066.600
+Puerto Rico	San Juan	+18.483	+066.133
+Qatar	Ad Dawhah	+25.250	-051.600
+Reunion	St Denis	-20.867	-055.450
+Romania	Arad	+46.167	-021.317
+Romania	Bacau	+46.550	-026.967
+Romania	Baia Mare	+47.650	-023.600
+Romania	Braila	+45.283	-027.967
+Romania	Brasov	+45.650	-025.583
+Romania	Bucharest	+44.417	-026.117
+Romania	Buzau	+45.150	-026.817
+Romania	Cluj-Napoca	+46.783	-023.617
+Romania	Constantza	+44.200	-028.667
+Romania	Craiova	+44.300	-023.783
+Romania	Galati	+45.450	-028.033
+Romania	Iasi	+47.150	-027.633
+Romania	Oradea	+47.050	-021.917
+Romania	Pitesti	+44.850	-024.850
+Romania	Ploiesti	+44.950	-026.017
+Romania	Resita	+45.267	-021.917
+Romania	Satu Mare	+47.800	-022.867
+Romania	Sibiu	+45.767	-024.150
+Romania	Timisoara	+45.750	-021.250
+Romania	Tirgu Mures	+46.550	-024.567
+Russia	Abakan	+53.717	-091.417
+Russia	Anadyr	+64.750	-177.483
+Russia	Angarsk	+52.517	-103.917
+Russia	Arkhangelsk	+64.533	-040.667
+Russia	Astrakhan	+46.367	-048.067
+Russia	Barnaul	+53.350	-083.750
+Russia	Belgorod	+50.633	-036.600
+Russia	Biysk	+52.583	-085.267
+Russia	Bratsk	+56.333	-101.833
+Russia	Bryansk	+53.250	-034.150
+Russia	Cheboksary	+56.133	-047.200
+Russia	Chelyabinsk	+55.200	-061.417
+Russia	Cherepovets	+59.150	-037.833
+Russia	Chita	+52.050	-113.583
+Russia	Gorkiy	+56.333	-044.000
+Russia	Groznyy	+43.350	-045.700
+Russia	Ijevsk	+56.817	-053.183
+Russia	Irkutsk	+52.300	-104.250
+Russia	Ivanovo	+57.000	-041.000
+Russia	Kalinin	+56.817	-035.950
+Russia	Kaliningrad	+54.667	-020.500
+Russia	Kaluga	+54.517	-036.267
+Russia	Kazan	+55.750	-049.167
+Russia	Kemerovo	+55.417	-086.083
+Russia	Khabarovsk	+48.533	-135.133
+Russia	Kirov	+58.633	-049.633
+Russia	Kostroma	+57.767	-040.983
+Russia	Krasnodar	+45.033	-039.000
+Russia	Krasnoyarsk	+56.083	-092.767
+Russia	Kurgan	+55.500	-065.333
+Russia	Kursk	+51.750	-036.233
+Russia	Kuybyshev	+53.167	-050.167
+Russia	Lipetsk	+52.617	-039.600
+Russia	Magadan	+59.633	-150.833
+Russia	Magnitogorsk	+53.467	-059.100
+Russia	Makhachkala	+42.983	-047.500
+Russia	Moscow	+55.700	-037.550
+Russia	Murmansk	+68.983	-033.133
+Russia	Nalchik	+43.517	-043.633
+Russia	Nizhniy Tagil	+58.000	-059.967
+Russia	Novgorod	+58.500	-031.333
+Russia	Novokuznetsk	+53.750	-087.200
+Russia	Novorossiysk	+44.733	-037.767
+Russia	Novosibirsk	+55.067	-083.083
+Russia	Omsk	+55.000	-073.367
+Russia	Ordzhonikidze	+43.033	-044.717
+Russia	Orel	+52.967	-036.067
+Russia	Orenburg	+51.833	-055.000
+Russia	Orsk	+51.217	-058.583
+Russia	Penza	+53.183	-045.000
+Russia	Pereslav Zalesskiy	+56.667	-038.833
+Russia	Perm	+58.017	-056.167
+Russia	Petropavlosk-Kamchatskiy	+53.050	-158.717
+Russia	Petrozavodsk	+61.767	-034.317
+Russia	Podolsk	+55.383	-037.533
+Russia	Prokopyevsk	+53.917	-086.750
+Russia	Pskov	+57.800	-028.433
+Russia	Pyatigorsk	+44.067	-043.100
+Russia	Rostov	+57.183	-039.383
+Russia	Ryazan	+54.617	-039.717
+Russia	Rybinsk	+58.050	-038.833
+Russia	Saransk	+54.200	-045.167
+Russia	Saratov	+51.500	-045.917
+Russia	Severodvinsk	+64.583	-039.833
+Russia	Shakhty	+47.717	-040.267
+Russia	Smolensk	+54.817	-032.067
+Russia	Sochi	+43.583	-039.767
+Russia	St Petersburg	+59.917	-030.417
+Russia	Stavropol	+45.050	-041.983
+Russia	Sterlitamak	+53.667	-055.983
+Russia	Suzdal	+56.433	-040.483
+Russia	Sverdlovsk	+56.867	-060.583
+Russia	Syktyvkar	+61.700	-050.750
+Russia	Taganrog	+47.233	-038.917
+Russia	Tambov	+52.733	-041.467
+Russia	Tolyatti	+53.533	-049.400
+Russia	Tomsk	+56.500	-085.083
+Russia	Tula	+54.183	-037.633
+Russia	Tyumen	+57.183	-065.517
+Russia	Ufa	+54.750	-055.967
+Russia	Ulan Ude	+51.917	-107.667
+Russia	Ulyanovsk	+54.317	-048.367
+Russia	Vladimir	+56.133	-040.417
+Russia	Vladivostok	+43.150	-131.883
+Russia	Volgograd	+48.750	-044.500
+Russia	Vologda	+59.167	-039.917
+Russia	Voronezh	+51.667	-039.217
+Russia	Vyborg	+60.750	-028.683
+Russia	Yakutsk	+62.167	-129.833
+Russia	Yaroslavl	+57.567	-039.867
+Russia	Yasnaya Polyana	+54.067	-037.533
+Russia	Yoshkar Ola	+56.633	-047.867
+Russia	Zagorsk	+56.333	-038.167
+Russia	Zlatoust	+55.167	-059.633
+Rwanda	Butare	-02.583	-029.733
+Rwanda	Gisenyi	-01.683	-029.250
+Rwanda	Gitarama	-02.067	-029.750
+Rwanda	Kibungu	-02.150	-030.550
+Rwanda	Kigali	-01.933	-030.067
+Rwanda	Nyabisindu	-02.333	-029.717
+Rwanda	Ruhengeri	-01.500	-029.617
+Sao-Tome,Principe	Santo Antonio	+01.617	-007.450
+Sao-Tome,Principe	Sao Tome	+00.317	-006.717
+Saudi Arabia	Abha	+18.233	-042.517
+Saudi Arabia	Ad Dammam	+26.417	-050.100
+Saudi Arabia	Ad Dilam	+23.983	-047.100
+Saudi Arabia	Al Artawiyak	+26.517	-045.350
+Saudi Arabia	Al Hufuf	+25.333	-049.567
+Saudi Arabia	Al Jawf	+29.783	-039.867
+Saudi Arabia	Al Khurmah	+21.917	-042.033
+Saudi Arabia	Al Lith	+20.167	-040.267
+Saudi Arabia	Al Qunfidhah	+19.150	-041.117
+Saudi Arabia	Al Wajh	+26.267	-036.467
+Saudi Arabia	At Ta'if	+21.250	-040.350
+Saudi Arabia	Badanah	+31.000	-041.083
+Saudi Arabia	Buraydah	+26.333	-043.983
+Saudi Arabia	Ha'il	+27.517	-041.750
+Saudi Arabia	Haradh	+24.200	-049.117
+Saudi Arabia	Jiddah	+21.500	-039.167
+Saudi Arabia	Jizan	+16.933	-042.550
+Saudi Arabia	Khaybar	+25.800	-039.200
+Saudi Arabia	Mecca	+21.433	-039.817
+Saudi Arabia	Medina	+24.500	-039.583
+Saudi Arabia	Najran	+17.517	-044.317
+Saudi Arabia	Riyadh	+24.650	-046.767
+Saudi Arabia	Shaqra	+25.300	-045.250
+Saudi Arabia	Tabuk	+28.367	-036.533
+Saudi Arabia	Tayma'	+27.617	-038.500
+Saudi Arabia	Turabah	+21.250	-041.567
+Saudi Arabia	Yanbu'Al Bahr	+24.117	-038.067
+Serbia	Belgrade	+44.833	-020.500
+Serbia	Cacak	+43.900	-020.367
+Serbia	Kragujevac	+44.017	-020.917
+Serbia	Leskovac	+43.000	-021.950
+Serbia	Nis	+43.333	-021.900
+Serbia	Novi Sad	+45.250	-019.850
+Serbia	Pec	+42.667	-020.317
+Serbia	Pozarevac	+44.617	-021.200
+Serbia	Sabac	+44.750	-019.683
+Serbia	Subotica	+46.067	-019.683
+Serbia	Zrenjanin	+45.367	-020.383
+Senegal	Dakar	+14.633	+017.450
+Senegal	Diourbel	+14.650	+016.200
+Senegal	Fatick	+14.317	+016.450
+Senegal	Kaolack	+14.150	+016.133
+Senegal	Kolda	+12.933	+014.917
+Senegal	Louga	+15.617	+016.217
+Senegal	Rufisque	+14.717	+017.267
+Senegal	Saint Louis	+16.017	+016.500
+Senegal	Tambacounda	+13.750	+013.667
+Senegal	Thies	+14.817	+016.867
+Senegal	Ziguinchor	+12.583	+016.333
+Sierra Leone	Bo	+07.967	+011.750
+Sierra Leone	Bonthe	+07.533	+012.500
+Sierra Leone	Freetown	+08.500	+013.283
+Sierra Leone	Kenema	+07.917	+011.200
+Sierra Leone	Port Loko	+08.833	+012.833
+Singapore	Singapore	+01.283	-103.850
+Slovakia	Banska Bystrica	+48.733	-019.167
+Slovakia	Bratislava	+48.167	-017.167
+Slovakia	Kosice	+48.733	-021.250
+Slovakia	Nitra	+48.317	-018.067
+Slovakia	Piestany	+48.583	-017.833
+Slovakia	Presov	+49.000	-021.167
+Slovakia	Trnava	+48.383	-017.583
+Slovakia	Zilina	+49.233	-018.667
+Slovenia	Celje	+46.250	-015.267
+Slovenia	Koper	+45.517	-013.733
+Slovenia	Ljubljana	+46.067	-014.500
+Slovenia	Maribor	+46.567	-015.633
+Somalia	Berbera	+10.467	-045.033
+Somalia	Burao	+09.517	-045.550
+Somalia	Hargeisa	+09.517	-044.033
+Somalia	Kismayu	-00.417	-042.517
+Somalia	Merca	+01.700	-044.783
+Somalia	Mogadishu	+02.033	-045.350
+South Africa	Bloemfontein	-29.117	-026.233
+South Africa	Cape Town	-33.933	-018.467
+South Africa	Carletonville	-26.367	-027.417
+South Africa	Durban	-29.883	-031.000
+South Africa	East London	-33.000	-027.900
+South Africa	Johannesburg	-26.167	-028.033
+South Africa	Kimberley	-28.750	-024.767
+South Africa	Kroonstad	-27.667	-027.250
+South Africa	Pietermaritzburg	-29.600	-034.400
+South Africa	Port Elisabeth	-33.967	-025.600
+South Africa	Potchefstroom	-26.700	-027.100
+South Africa	Pretoria	-25.750	-028.200
+South Africa	Springs	-26.267	-028.433
+South Africa	Uitenhage	-33.767	-025.417
+South Africa	Vereeniging	-26.683	-027.933
+South Africa	Welkom	-27.983	-026.733
+Spain	Albacete	+39.000	+001.867
+Spain	Alcala de Henares	+40.467	+003.367
+Spain	Alicante	+38.350	+000.483
+Spain	Almeria	+36.833	+002.433
+Spain	Aranjuez	+40.033	+003.617
+Spain	Avila	+40.650	+004.700
+Spain	Aviles	+43.550	+005.917
+Spain	Barcelona	+41.417	-002.167
+Spain	Bilbao	+43.250	+002.933
+Spain	Burgos	+42.350	+003.683
+Spain	Caceres	+39.483	+006.383
+Spain	Cadiz	+36.533	+006.300
+Spain	Cartagena	+37.600	+000.983
+Spain	Castellon	+39.983	+000.050
+Spain	Ciudad Real	+38.983	+003.917
+Spain	Cordoba	+37.883	+004.767
+Spain	Cuenca	+40.067	+002.117
+Spain	El Escorial	+40.567	+004.133
+Spain	Elche	+38.267	+000.683
+Spain	Getafe	+40.300	+003.733
+Spain	Gijon	+43.533	+005.667
+Spain	Grenada	+37.167	+003.583
+Spain	Huelva	+37.250	+006.933
+Spain	Huesca	+42.133	+000.417
+Spain	Jaen	+37.767	+003.800
+Spain	Jerez	+36.683	+006.133
+Spain	La Corogne	+43.367	+008.400
+Spain	Las Palmas	+28.133	+015.450
+Spain	Leon	+42.583	+005.567
+Spain	Lerida	+41.617	-000.633
+Spain	Logrono	+42.467	+002.433
+Spain	Lugo	+43.000	+007.550
+Spain	Madrid	+40.417	+003.717
+Spain	Malaga	+36.717	+004.417
+Spain	Merida	+38.917	+006.333
+Spain	Murcie	+37.983	+001.133
+Spain	Orense	+42.333	+007.867
+Spain	Oviedo	+43.350	+005.833
+Spain	Palma	+39.583	-002.650
+Spain	Pampelune	+42.817	+001.650
+Spain	Plasencia	+40.033	+006.083
+Spain	Poblet	+41.383	-001.083
+Spain	Ronda	+36.750	+005.167
+Spain	Salamanca	+40.967	+005.667
+Spain	San Sebastian	+43.317	+001.983
+Spain	Santa Cruz	+28.467	+016.250
+Spain	Santander	+43.467	+003.800
+Spain	Segovie	+40.950	+004.117
+Spain	Seville	+37.400	+005.983
+Spain	Tarragone	+41.117	-001.250
+Spain	Toledo	+39.867	+004.033
+Spain	Ubeda	+38.017	+003.367
+Spain	Valencia	+39.483	+000.400
+Spain	Valladolid	+41.650	+004.750
+Spain	Vigo	+42.250	+008.733
+Spain	Vitoria	+42.850	+002.667
+Spain	Zamora	+41.500	+005.750
+Spain	Zaragoza	+41.650	+000.900
+Sri Lanka	Badulla	+06.983	-081.050
+Sri Lanka	Batticaloa	+07.717	-081.700
+Sri Lanka	Colombo	+06.917	-079.867
+Sri Lanka	Galle	+06.017	-080.217
+Sri Lanka	Hambantota	+06.117	-081.117
+Sri Lanka	Jaffna	+09.667	-080.017
+Sri Lanka	Kandy	+07.283	-080.667
+Sri Lanka	Kurunegala	+07.467	-080.383
+Sri Lanka	Matara	+05.950	-080.533
+Sri Lanka	Moratuwa	+06.783	-079.883
+Sri Lanka	Negombo	+07.217	-079.850
+Sri Lanka	Ratnapura	+06.683	-080.417
+Sri Lanka	Trincomalee	+08.567	-081.217
+Sudan	Atbara	+17.700	-034.000
+Sudan	Berber	+18.017	-034.000
+Sudan	Ed Dueim	+14.000	-032.333
+Sudan	El Fasher	+13.617	-025.367
+Sudan	El Obeid	+13.183	-030.167
+Sudan	En Nahud	+12.683	-028.467
+Sudan	Gedaref	+14.017	-035.400
+Sudan	Juba	+04.833	-031.583
+Sudan	Kassala	+15.400	-036.417
+Sudan	Khartoum	+15.550	-032.533
+Sudan	Kosti	+13.183	-032.633
+Sudan	Malakal	+09.517	-031.667
+Sudan	Omdurman	+15.617	-032.483
+Sudan	Port Sudan	+19.633	-037.117
+Sudan	Shendi	+16.683	-032.367
+Sudan	Wau	+07.667	-028.067
+Surinam	Albina	+05.483	+054.133
+Surinam	Boto-Pasi	+04.250	+055.450
+Surinam	Moengo	+05.600	+054.417
+Surinam	Nieuw Nickerie	+05.867	+057.000
+Surinam	Paramaribo	+05.867	+055.233
+Surinam	Sabana	+05.417	+055.917
+Swaziland	Mbabane	-26.333	-031.133
+Swaziland	Mhlume	-26.033	-031.833
+Swaziland	Nhlangano	-27.100	-031.200
+Sweden	Eskilstuna	+59.367	-016.517
+Sweden	Gallivare	+67.167	-020.667
+Sweden	Gavle	+60.683	-017.167
+Sweden	Gothenburg	+57.750	-012.000
+Sweden	Halmstad	+56.683	-012.917
+Sweden	Helsingborg	+56.083	-012.750
+Sweden	Jonkoping	+57.750	-014.167
+Sweden	Kalmar	+56.650	-016.333
+Sweden	Karlstad	+59.400	-013.533
+Sweden	Kiruna	+67.883	-020.250
+Sweden	Linkoping	+58.417	-015.583
+Sweden	Lulea	+65.583	-022.167
+Sweden	Lund	+55.700	-013.167
+Sweden	Malmo	+55.583	-013.000
+Sweden	Norrkoping	+58.583	-016.167
+Sweden	Orebro	+59.300	-015.083
+Sweden	Ostersund	+63.167	-014.667
+Sweden	Skelleftea	+64.783	-020.983
+Sweden	Sodertalje	+59.183	-017.650
+Sweden	Stockholm	+59.333	-018.083
+Sweden	Sundsvall	+62.367	-017.333
+Sweden	Umea	+63.833	-020.250
+Sweden	Uppsala	+59.917	-017.633
+Sweden	Vasteras	+59.600	-016.533
+Sweden	Vaxjo	+56.867	-014.833
+Switzerland	Altdorf	+46.883	-008.633
+Switzerland	Bale	+47.550	-007.600
+Switzerland	Berne	+46.950	-007.450
+Switzerland	Bienne	+47.150	-007.267
+Switzerland	Coire	+46.867	-009.533
+Switzerland	Davos-Dorf	+46.800	-009.867
+Switzerland	Fribourg	+46.833	-007.167
+Switzerland	Geneva	+46.217	-006.150
+Switzerland	Gstaad	+46.467	-007.283
+Switzerland	Lausanne	+46.533	-006.650
+Switzerland	Locarno	+46.167	-008.800
+Switzerland	Lucerne	+47.050	-008.283
+Switzerland	Lugano	+46.017	-008.950
+Switzerland	Montreux	+46.450	-006.917
+Switzerland	Neuchatel	+46.983	-006.917
+Switzerland	Schaffhouse	+47.700	-008.633
+Switzerland	Sion	+46.233	-007.367
+Switzerland	Soleure	+47.217	-007.533
+Switzerland	St Gall	+47.417	-009.383
+Switzerland	St Moritz	+46.500	-009.850
+Switzerland	Wengen	+46.617	-007.933
+Switzerland	Zoug	+47.167	-008.517
+Switzerland	Zurich	+47.383	-008.550
+Syria	Abu Kemal	+34.483	-040.933
+Syria	Al Ladhiqiya	+35.517	-035.783
+Syria	As Suwayda	+32.717	-036.550
+Syria	Damascus	+33.500	-036.317
+Syria	Dayr az Zawr	+35.333	-040.133
+Syria	Halab	+36.233	-037.167
+Syria	Hama	+35.150	-036.733
+Syria	Hims	+34.733	-036.717
+Tadzhikistan	Dushanbe	+38.633	-068.850
+Tadzhikistan	Kanibadam	+40.333	-070.300
+Tadzhikistan	Khorog	+37.533	-071.533
+Tadzhikistan	Kulyab	+37.917	-069.783
+Tadzhikistan	Kurgan-Tyube	+37.867	-068.783
+Tadzhikistan	Leninabad	+40.233	-069.667
+Taiwan	Chilung	+25.167	-121.717
+Taiwan	Hsinchu	+24.800	-120.983
+Taiwan	Kaohsiung	+22.600	-120.283
+Taiwan	P'ingtung	+22.667	-120.500
+Taiwan	T'ainan	+23.017	-120.233
+Taiwan	T'aitung	+24.150	-120.667
+Taiwan	Taipei	+25.083	-121.533
+Tanzania	Arusha	-03.383	-036.667
+Tanzania	Dar es Salaam	-06.850	-039.300
+Tanzania	Dodoma	-06.167	-035.667
+Tanzania	Iringa	-07.817	-035.650
+Tanzania	Kigoma	-04.867	-029.600
+Tanzania	Kilindoni	-07.933	-039.667
+Tanzania	Kisiwani	-04.083	-037.917
+Tanzania	Kolo	-04.750	-035.817
+Tanzania	Mbeya	-08.900	-033.483
+Tanzania	Mkoma	-10.833	-039.233
+Tanzania	Morogoro	-06.817	-037.667
+Tanzania	Moshi	-03.350	-037.317
+Tanzania	Mtwara	-10.283	-040.183
+Tanzania	Musoma	-01.517	-033.817
+Tanzania	Mwanza	-02.517	-032.933
+Tanzania	Tabora	-05.017	-032.800
+Tanzania	Tanga	-05.117	-039.083
+Tanzania	Wete	-05.050	-039.683
+Tanzania	Zanzibar	-06.167	-039.200
+Thailand	Ayutthaya	+14.333	-100.583
+Thailand	Ban Hat Yai	+07.000	-100.467
+Thailand	Ban Khemmarat	+16.067	-105.167
+Thailand	Ban Pak Nam	+10.383	-099.250
+Thailand	Bangkok	+13.733	-100.500
+Thailand	Chaiyaphum	+15.767	-101.917
+Thailand	Chiang Mai	+18.800	-098.983
+Thailand	Chon Buri	+13.400	-100.983
+Thailand	Chumphon	+10.500	-099.183
+Thailand	Kamphaeng Phet	+16.467	-099.517
+Thailand	Krabi	+08.067	-098.867
+Thailand	Maha Sarakham	+16.133	-102.267
+Thailand	Muang Khon Kaen	+16.417	-102.833
+Thailand	Muang Lamphun	+18.600	-099.033
+Thailand	Muang Nan	+18.783	-100.833
+Thailand	Muang Phayao	+19.167	-099.917
+Thailand	Muang Phitsanulok	+16.833	-100.250
+Thailand	Muang Phrae	+18.117	-100.150
+Thailand	Nakhon Pathom	+13.833	-100.017
+Thailand	Nakhon Ratchasima	+15.000	-102.100
+Thailand	Nakkon Si Thammarat	+08.400	-099.967
+Thailand	Phet Buri	+13.083	-099.967
+Thailand	Rat Buri	+13.500	-099.833
+Thailand	Sawankhalok	+17.317	-099.833
+Thailand	Songkhla	+07.200	-100.583
+Thailand	Surat Thani	+09.150	-099.333
+Thailand	Ubon Ratchathani	+15.250	-104.833
+Thailand	Udon Thani	+17.417	-102.750
+Thailand	Uttaradit	+17.633	-100.083
+Togo	Anecho	+06.283	-001.667
+Togo	Atakpame	+07.567	-001.233
+Togo	Bafilo	+09.383	-001.333
+Togo	Bassar	+09.300	-000.883
+Togo	Kpalime	+06.917	-000.733
+Togo	Lome	+06.167	-001.350
+Togo	Mango	+10.383	-000.583
+Togo	Sokode	+08.983	-001.183
+Togo	Tabligbo	+06.583	-001.500
+Tunisia	Beja	+36.717	-009.217
+Tunisia	Bizerte	+37.300	-009.867
+Tunisia	Gabes	+33.867	-010.100
+Tunisia	Gafsa	+34.467	-008.717
+Tunisia	Kairouan	+35.700	-010.017
+Tunisia	Nabeul	+36.500	-010.733
+Tunisia	Sfax	+34.750	-010.717
+Tunisia	Sousse	+35.833	-010.633
+Tunisia	Tunis	+36.833	-010.217
+Turkey	Adana	+37.000	-035.317
+Turkey	Adapazari	+40.750	-030.383
+Turkey	Afyon	+38.767	-030.533
+Turkey	Aksaray	+38.367	-034.033
+Turkey	Akseki	+37.050	-031.767
+Turkey	Amasya	+40.617	-035.833
+Turkey	Ankara	+39.917	-032.833
+Turkey	Antakya	+36.200	-036.167
+Turkey	Antalya	+36.883	-030.700
+Turkey	Brousse	+40.200	-029.067
+Turkey	Cankiri	+40.583	-033.617
+Turkey	Diyarbakir	+37.917	-040.233
+Turkey	Erzincan	+39.733	-039.500
+Turkey	Erzurum	+39.950	-041.283
+Turkey	Eskisehir	+39.767	-030.500
+Turkey	Gaziantep	+37.067	-037.350
+Turkey	Giresun	+40.917	-038.417
+Turkey	Iskenderun	+36.617	-036.133
+Turkey	Isparta	+37.767	-030.533
+Turkey	Istanbul	+41.033	-028.950
+Turkey	Izmir	+38.417	-027.167
+Turkey	Karaman	+37.183	-033.217
+Turkey	Kayseri	+38.700	-035.467
+Turkey	Konya	+37.850	-032.500
+Turkey	Malatya	+38.367	-038.300
+Turkey	Manisa	+38.600	-027.483
+Turkey	Mersin	+36.783	-034.617
+Turkey	Mugla	+37.217	-028.367
+Turkey	Ordu	+41.000	-037.867
+Turkey	Rize	+41.050	-040.517
+Turkey	Samsun	+41.283	-036.367
+Turkey	Sinop	+42.033	-035.150
+Turkey	Sivas	+39.733	-037.017
+Turkey	Urfa	+37.133	-038.750
+Turkmenistan	Ashkhabad	+37.967	-058.400
+Turkmenistan	Chardzhou	+39.150	-063.567
+Turkmenistan	Krasnovodsk	+40.017	-053.000
+Turkmenistan	Mary	+37.700	-061.900
+Turkmenistan	Tashauz	+41.817	-059.967
+UAE	Abu Dhabi	+24.467	-054.417
+UAE	Ajman	+25.383	-055.433
+UAE	Dubai	+25.233	-055.283
+UAE	Ra's al Khaymah	+25.800	-055.933
+Uganda	Arua	+03.033	-030.933
+Uganda	Entebbe	+00.067	-032.450
+Uganda	Gulu	+02.767	-032.350
+Uganda	Jinja-Bugembe	+00.450	-033.233
+Uganda	Kampala	+00.317	-032.583
+Uganda	Masaka	-00.333	-031.767
+Uganda	Mbale	+01.067	-034.200
+Uganda	Mbarara	-00.600	-030.667
+Uganda	Soroti	+01.700	-033.617
+Uganda	Tororo	+00.700	-034.200
+UK	Aberdeen	+57.167	+002.067
+UK	Armagh	+54.350	+006.650
+UK	Ayr	+55.467	+004.633
+UK	Bath	+51.383	+002.367
+UK	Belfast	+54.583	+005.917
+UK	Birmingham	+52.500	+001.833
+UK	Bolton	+53.583	+002.433
+UK	Bournemouth	+50.717	+001.900
+UK	Brighton	+50.833	+000.167
+UK	Caernarvon	+53.133	+004.267
+UK	Cambridge	+52.200	-000.117
+UK	Canterbury	+51.283	-001.083
+UK	Cardiff	+51.500	+003.217
+UK	Carlisle	+54.900	+002.917
+UK	Chester	+53.200	+002.900
+UK	Derby	+52.917	+001.500
+UK	Douglas	+54.150	+004.483
+UK	Dundee	+56.467	+003.000
+UK	Durham	+54.783	+001.567
+UK	Edinburgh	+55.950	+003.217
+UK	Enniskillen	+54.350	+007.633
+UK	Exeter	+50.717	+003.517
+UK	Glasgow	+55.883	+004.250
+UK	Gloucester	+51.883	+002.233
+UK	Grimsby	+53.583	+000.083
+UK	Huddersfield	+53.650	+001.783
+UK	Hull	+53.750	+000.333
+UK	Inverness	+57.450	+004.250
+UK	Ipswich	+52.067	-001.167
+UK	Kirkwall	+58.983	+002.967
+UK	Leeds	+53.833	+001.583
+UK	Leicester	+52.633	+001.083
+UK	Lerwick	+60.150	+001.150
+UK	Lincoln	+53.233	+000.550
+UK	Liverpool	+53.417	+002.917
+UK	London	+51.500	+000.167
+UK	Londonderry	+55.000	+007.317
+UK	Manchester	+53.500	+002.250
+UK	Middlesbrough	+54.583	+001.233
+UK	Newcastle	+54.983	+001.583
+UK	Newport	+51.583	+003.000
+UK	Northampton	+52.233	+000.900
+UK	Norwich	+52.633	-001.300
+UK	Nottingham	+52.967	+001.167
+UK	Oban	+56.417	+005.483
+UK	Omagh	+54.600	+007.300
+UK	Oxford	+51.767	+001.250
+UK	Pembroke	+51.683	+004.917
+UK	Perth	+56.400	+003.467
+UK	Peterborough	+52.583	+000.250
+UK	Plymouth	+50.383	+004.167
+UK	Portree	+57.400	+006.200
+UK	Preston	+53.767	+002.700
+UK	Reading	+51.467	+000.983
+UK	Salisbury	+51.083	+001.800
+UK	Sheffield	+53.383	+001.500
+UK	Shrewsbury	+52.717	+002.750
+UK	Southampton	+50.917	+001.417
+UK	Southend	+51.550	-000.717
+UK	St Albans	+51.767	+000.350
+UK	Stirling	+56.117	+003.950
+UK	Stoke	+53.000	+002.167
+UK	Stratford	+52.200	+001.683
+UK	Swansea	+51.633	+003.950
+UK	Torquay	+50.467	+003.500
+UK	Wells	+51.217	+002.650
+UK	Wilmslow	+53.333	+002.250
+UK	York	+53.967	+001.083
+Ukraine	Belgorod Dnestrovskiy	+46.167	-030.317
+Ukraine	Berdichev	+49.900	-028.650
+Ukraine	Berdyansk	+46.750	-036.783
+Ukraine	Cherkassy	+49.450	-032.067
+Ukraine	Chernigov	+51.500	-031.300
+Ukraine	Chernobyl	+51.283	-030.250
+Ukraine	Chernovtsy	+48.317	-025.867
+Ukraine	Dnepropetrovsk	+48.483	-035.000
+Ukraine	Donetsk	+48.000	-037.833
+Ukraine	Feodosiya	+45.050	-035.383
+Ukraine	Gorlovka	+48.283	-038.083
+Ukraine	Ivano-Frankovsk	+48.667	-024.667
+Ukraine	Jdanov	+47.083	-037.567
+Ukraine	Kamenets Podolskiy	+48.667	-026.600
+Ukraine	Kerch	+45.367	-036.450
+Ukraine	Kharkov	+50.000	-036.250
+Ukraine	Kherson	+46.650	-032.633
+Ukraine	Khmelnitskiy	+49.417	-026.983
+Ukraine	Kiev	+50.417	-030.500
+Ukraine	Kirovograd	+48.517	-032.250
+Ukraine	Kovel	+51.200	-024.800
+Ukraine	Kramatorsk	+48.717	-037.550
+Ukraine	Kremenchug	+49.050	-033.417
+Ukraine	Krivoy Rog	+47.917	-033.400
+Ukraine	Lutsk	+50.700	-025.250
+Ukraine	Lvov	+49.833	-024.000
+Ukraine	Melitopol	+46.850	-035.367
+Ukraine	Mukachevo	+48.433	-022.750
+Ukraine	Nikolayev	+46.950	-032.000
+Ukraine	Nikopol	+47.567	-034.417
+Ukraine	Odessa	+46.500	-030.767
+Ukraine	Poltava	+49.583	-034.583
+Ukraine	Rovno	+50.650	-026.167
+Ukraine	Sebastopol	+44.600	-033.517
+Ukraine	Simferopol	+44.950	-034.083
+Ukraine	Sumy	+50.917	-034.817
+Ukraine	Ternopol	+49.583	-025.650
+Ukraine	Uman	+48.750	-030.167
+Ukraine	Uzhgorod	+48.633	-022.250
+Ukraine	Vinnitsa	+49.183	-028.500
+Ukraine	Voroshilovgrad	+48.583	-039.333
+Ukraine	Yalta	+44.500	-034.150
+Ukraine	Zaporozhye	+47.833	-035.167
+Ukraine	Zhitomir	+50.300	-028.667
+Uraguay	Artigas	-30.417	+056.467
+Uraguay	Bella Union	-30.300	+057.583
+Uraguay	Dolores	-33.567	+058.250
+Uraguay	Durazno	-33.367	+056.517
+Uraguay	Fray Bentos	-33.167	+058.333
+Uraguay	Las Piedras	-34.700	+056.233
+Uraguay	Maldonado	-34.950	+054.983
+Uraguay	Melo	-32.367	+054.167
+Uraguay	Mercedes	-34.250	+058.033
+Uraguay	Minas	-34.333	+055.250
+Uraguay	Montevideo	-34.917	+056.167
+Uraguay	Paysandu	-32.350	+058.083
+Uraguay	Rocha	-34.500	+054.367
+Uraguay	Salto	-31.450	+057.833
+Uraguay	Tacuarembo	-31.700	+056.000
+Uraguay	Treinta-y-Tres	-33.267	+054.283
+USA	AK: Anchorage	+61.167	+150.000
+USA	AK: Cordova	+60.500	+145.500
+USA	AK: Denali	+63.150	+150.300
+USA	AK: Fairbanks	+64.850	+147.720
+USA	AK: Haines	+59.230	+135.450
+USA	AK: Homer	+59.390	+151.330
+USA	AK: Juneau	+58.333	+134.333
+USA	AK: McCarthy	+61.400	+143.000
+USA	AK: Nome	+64.500	+165.500
+USA	AK: Seward	+60.060	+149.260
+USA	AK: Summit Lake	+63.100	+145.500
+USA	AK: Togiak	+59.040	+160.240
+USA	AK: Valdez	+61.110	+146.280
+USA	AK: Whittier	+60.800	+148.800
+USA	AL: Anniston	+33.650	+085.780
+USA	AL: Atmore	+31.020	+087.520
+USA	AL: Birmingham	+33.520	+086.810
+USA	AL: Dothan	+31.220	+085.380
+USA	AL: Florala	+31.020	+086.320
+USA	AL: Fort Payne	+34.430	+085.680
+USA	AL: Gadsden	+34.020	+086.010
+USA	AL: Huntsville	+34.730	+086.590
+USA	AL: Mobile	+30.690	+088.040
+USA	AL: Montgomery	+32.380	+086.310
+USA	AL: Selma	+32.420	+087.020
+USA	AL: Thomasville	+31.920	+087.720
+USA	AL: Tuscaloosa	+33.210	+087.570
+USA	AR: Arkadelphia	+34.100	+093.080
+USA	AR: Augusta	+35.270	+091.350
+USA	AR: El Dorado	+33.210	+092.670
+USA	AR: Fayetteville	+36.070	+094.160
+USA	AR: Harrison	+36.220	+093.100
+USA	AR: Jonesboro	+35.840	+090.710
+USA	AR: Lake Village	+33.330	+091.280
+USA	AR: Little Rock	+34.740	+092.280
+USA	AR: Mena	+34.580	+094.150
+USA	AR: Ozark	+35.480	+093.820
+USA	AR: Pine Bluff	+34.220	+092.020
+USA	AZ: Bisbee	+31.450	+109.920
+USA	AZ: Flagstaff	+35.200	+111.630
+USA	AZ: Gila Bend	+32.930	+112.700
+USA	AZ: Phoenix	+33.500	+112.050
+USA	AZ: Tucson	+32.250	+111.030
+USA	CA: Alturas	+41.500	+120.570
+USA	CA: Bakersfield	+35.330	+118.870
+USA	CA: Eureka	+40.820	+124.170
+USA	CA: Fossil	+45.010	+120.300
+USA	CA: Fresno	+36.680	+119.780
+USA	CA: Los Angeles	+34.050	+118.230
+USA	CA: Monterey	+36.580	+121.920
+USA	CA: Nipton	+35.500	+115.300
+USA	CA: Oakland	+37.830	+122.250
+USA	CA: Sacramento	+38.530	+121.500
+USA	CA: San Diego	+32.780	+117.070
+USA	CA: San Francisco	+37.770	+122.430
+USA	CA: San Jose	+37.330	+121.880
+USA	CA: Santa Barbara	+34.420	+119.680
+USA	CA: Santa Cruz	+36.970	+122.050
+USA	CA: Stockton	+37.980	+121.330
+USA	CA: Twentynine Palms	+34.000	+116.100
+USA	CA: Ukiah	+39.150	+123.200
+USA	CO: Alamosa	+37.470	+105.900
+USA	CO: Aspen	+39.250	+106.920
+USA	CO: Boulder	+40.010	+105.280
+USA	CO: Burlington	+39.280	+102.430
+USA	CO: Colorado Springs	+38.840	+104.820
+USA	CO: Cortez	+37.350	+108.580
+USA	CO: Denver	+39.750	+104.990
+USA	CO: Durango	+37.250	+107.920
+USA	CO: Fort Collins	+40.580	+105.080
+USA	CO: Glenwood Springs	+39.580	+107.330
+USA	CO: Grand Junction	+39.080	+108.580
+USA	CO: Greeley	+40.420	+104.690
+USA	CO: Kit Carson	+38.770	+102.800
+USA	CO: Lamar	+38.070	+102.730
+USA	CO: Loveland	+40.210	+105.060
+USA	CO: Pueblo	+38.270	+104.610
+USA	CO: Rifle	+39.580	+107.830
+USA	CO: Silverton	+37.800	+107.670
+USA	CO: Steamboat Springs	+40.500	+106.800
+USA	CO: Trinidad	+37.180	+104.520
+USA	CO: Yuma	+40.130	+102.830
+USA	CT: Manchester	+41.780	+072.520
+USA	CT: New Haven	+41.310	+072.930
+USA	CT: Waterbury	+41.550	+073.040
+USA	DC: Washington	+38.917	+077.000
+USA	DE: Milford	+38.920	+075.420
+USA	DE: Seaford	+38.640	+075.610
+USA	DE: Wilmington	+39.750	+075.550
+USA	FL: Daytona Beach	+29.180	+081.010
+USA	FL: Fort Lauderdale	+26.130	+080.130
+USA	FL: Jacksonville	+30.330	+081.670
+USA	FL: Key West	+24.570	+081.800
+USA	FL: Miami	+25.780	+080.200
+USA	FL: Orlando	+28.550	+081.350
+USA	FL: Pensacola	+30.430	+087.200
+USA	FL: Sanibel Island	+26.500	+082.000
+USA	FL: St Petersburg	+27.750	+082.670
+USA	FL: Tallahassee	+30.430	+084.320
+USA	FL: Tampa	+27.970	+082.630
+USA	GA: Albany	+31.580	+084.160
+USA	GA: Athens	+33.960	+083.380
+USA	GA: Atlanta	+33.750	+084.390
+USA	GA: Augusta	+33.470	+081.970
+USA	GA: Brunswick	+31.130	+081.500
+USA	GA: Columbus	+32.470	+084.990
+USA	GA: Gainesville	+34.270	+083.800
+USA	GA: Hilo	+19.700	+155.067
+USA	GA: Honolulu	+21.317	+157.833
+USA	GA: Kailua Kona	+19.820	+155.980
+USA	GA: Kalapana	+19.420	+155.000
+USA	GA: Kamuela	+20.020	+155.670
+USA	GA: Kapaa	+22.100	+159.330
+USA	GA: Kaunakakai	+21.100	+156.980
+USA	GA: La Grange	+33.020	+085.000
+USA	GA: Lanai City	+20.830	+156.930
+USA	GA: Lihue	+21.980	+159.370
+USA	GA: Louisville	+32.990	+082.390
+USA	GA: Macon	+32.840	+083.630
+USA	GA: Naalehu	+19.000	+155.580
+USA	GA: Savannah	+32.080	+081.090
+USA	GA: Valdosta	+30.830	+083.280
+USA	GA: Warner Robins	+32.62	+083.60
+USA	GA: Waycross	+31.18	+082.40
+USA	HI: Barking Sands Kauai	+22.06	+159.78
+USA	HI: Bradshaw AAF	+19.76	+155.56
+USA	HI: Dillingham	+21.58	+158.20
+USA	HI: Ewa	+21.33	+158.04
+USA	HI: Ford Island	+21.37	+157.96
+USA	HI: Haiku	+20.98	+156.28
+USA	HI: Hana	+20.72	+155.98
+USA	HI: Hauula	+21.62	+157.75
+USA	HI: Hilo	+19.73	+155.09
+USA	HI: Honolulu	+21.31	+157.86
+USA	HI: Kaena Point	+21.50	+158.20
+USA	HI: Kahului	+20.88	+156.47
+USA	HI: Kailua Kona	+19.82	+155.98
+USA	HI: Kalapana	+19.42	+155.00
+USA	HI: Kalaupapa	+21.21	+156.98
+USA	HI: Kamuela	+20.02	+155.67
+USA	HI: Kaneohe Bay	+21.45	+157.76
+USA	HI: Kapaa	+22.10	+159.33
+USA	HI: Kapalua	+20.97	+156.68
+USA	HI: Kaunakakai	+21.10	+156.98
+USA	HI: Keahole	+19.74	+156.05
+USA	HI: Kekaha	+21.95	+159.70
+USA	HI: Kohala	+20.00	+155.67
+USA	HI: Koko Head	+21.27	+157.71
+USA	HI: Koloa	+21.89	+159.45
+USA	HI: Kona	+19.66	+156.03
+USA	HI: Lanai City	+20.83	+156.93
+USA	HI: Lihue	+21.98	+159.37
+USA	HI: Mauna Kea	+19.82	+155.47
+USA	HI: Molokai	+21.16	+157.10
+USA	HI: Naalehu	+19.00	+155.58
+USA	HI: Paauilo	+20.05	+155.42
+USA	HI: Port Allen	+21.90	+159.61
+USA	HI: South Kauai VORTAC	+21.90	+159.53
+USA	HI: Tern Island	+23.87	+166.29
+USA	HI: Upolu	+20.27	+155.86
+USA	HI: Upolu Point	+20.20	+155.85
+USA	HI: Wahiawa	+21.50	+158.03
+USA	HI: Waialua	+21.55	+158.13
+USA	HI: Waikola	+19.87	+155.75
+USA	HI: Wailuku	+20.92	+156.50
+USA	HI: Waimea	+21.93	+159.63
+USA	HI: Waipahu	+21.33	+158.03
+USA	HI: Wheeler AFB	+21.48	+158.04
+USA	IA: Ames	+42.03	+093.62
+USA	IA: Bettendorf	+41.61	+090.59
+USA	IA: Cedar Falls	+42.530	+092.450
+USA	IA: Cedar Rapids	+41.970	+091.660
+USA	IA: Corning	+40.970	+094.670
+USA	IA: Davenport	+41.520	+090.580
+USA	IA: Des Moines	+41.590	+093.620
+USA	IA: Dubuque	+42.500	+090.680
+USA	IA: Mason City	+43.130	+093.230
+USA	IA: Ottumwa	+41.000	+092.430
+USA	IA: Sioux City	+42.500	+096.410
+USA	IA: Spencer	+43.150	+095.130
+USA	ID: Boise	+43.633	+116.200
+USA	ID: Grangeville	+45.930	+116.130
+USA	ID: Hailey	+43.520	+114.320
+USA	ID: Idaho Falls	+43.490	+112.030
+USA	ID: Lewiston	+46.410	+117.020
+USA	ID: Mackay	+43.920	+113.630
+USA	ID: Moscow	+46.730	+117.000
+USA	ID: New Meadows	+44.970	+116.330
+USA	ID: Pocatello	+42.870	+112.450
+USA	ID: Preston	+42.080	+111.900
+USA	ID: Rexburg	+43.820	+111.790
+USA	ID: Salmon	+45.500	+115.750
+USA	ID: Sandpoint	+48.280	+116.570
+USA	ID: Twin Falls	+42.560	+114.470
+USA	ID: Wallace	+47.450	+115.920
+USA	IL: Bloomington	+40.480	+088.990
+USA	IL: Carbondale	+37.700	+089.200
+USA	IL: Champaign	+40.120	+088.250
+USA	IL: Chicago	+41.833	+087.750
+USA	IL: Effingham	+39.080	+088.500
+USA	IL: Joliet	+41.530	+088.080
+USA	IL: Kankakee	+41.120	+087.880
+USA	IL: Paris	+39.580	+087.670
+USA	IL: Peoria	+40.690	+089.590
+USA	IL: Peru	+41.330	+089.170
+USA	IL: Rockford	+42.270	+089.100
+USA	IL: Springfield	+39.800	+089.650
+USA	IL: Waukegan	+42.360	+087.830
+USA	IN: Bloomington	+39.170	+086.530
+USA	IN: Evansville	+37.970	+087.570
+USA	IN: Fort Wayne	+41.070	+085.140
+USA	IN: Gary	+41.600	+087.340
+USA	IN: Indianapolis	+39.770	+086.160
+USA	IN: Lafayette	+40.420	+086.890
+USA	IN: Monticello	+40.080	+088.580
+USA	IN: Montpelier	+40.580	+085.330
+USA	IN: Muncie	+40.190	+085.390
+USA	IN: South Bend	+41.680	+086.250
+USA	KS: Dodge City	+37.750	+100.020
+USA	KS: Fort Scott	+37.830	+094.720
+USA	KS: Garden City	+37.970	+100.870
+USA	KS: Hutchinson	+38.080	+097.930
+USA	KS: Independence	+37.230	+095.700
+USA	KS: Kansas City	+39.120	+094.640
+USA	KS: Norton	+39.670	+099.900
+USA	KS: Oakley	+39.130	+100.820
+USA	KS: Osborne	+39.420	+098.700
+USA	KS: Pratt	+37.390	+098.440
+USA	KS: Salina	+38.830	+097.610
+USA	KS: Topeka	+39.050	+095.670
+USA	KS: Wichita	+37.690	+097.340
+USA	KY: Bowling Green	+36.990	+086.450
+USA	KY: Frankfort	+38.200	+084.860
+USA	KY: Hazard	+37.220	+083.170
+USA	KY: Hopkinsville	+36.860	+087.470
+USA	KY: Lebanon	+37.530	+085.250
+USA	KY: Lexington	+38.050	+084.500
+USA	KY: Louisville	+38.250	+085.760
+USA	KY: Maysville	+38.580	+083.750
+USA	KY: Morehead	+38.170	+083.420
+USA	KY: Owensboro	+37.770	+087.110
+USA	KY: Paducah	+37.090	+088.600
+USA	KY: Richmond	+37.750	+084.330
+USA	KY: Somerset	+37.040	+084.360
+USA	LA: Alexandria	+31.300	+092.450
+USA	LA: Baton Rouge	+30.450	+091.180
+USA	LA: Bogalusa	+30.800	+089.870
+USA	LA: Ferriday	+31.630	+091.550
+USA	LA: Fisher	+31.470	+093.500
+USA	LA: Houma	+29.600	+090.720
+USA	LA: Lafayette	+30.230	+092.020
+USA	LA: Lake Charles	+30.230	+093.220
+USA	LA: McNary	+30.970	+092.530
+USA	LA: Monroe	+32.500	+092.120
+USA	LA: New Orleans	+29.950	+090.070
+USA	LA: Shreveport	+32.510	+093.750
+USA	LA: Winnfield	+31.930	+092.650
+USA	MA: Boston	+42.333	+071.083
+USA	MA: New Bedford	+41.640	+070.930
+USA	MA: Springfield	+42.110	+072.590
+USA	MA: Worcester	+42.260	+071.800
+USA	MD: Aberdeen	+39.510	+076.160
+USA	MD: Baltimore	+39.300	+076.633
+USA	MD: Cumberland	+39.650	+078.760
+USA	MD: Hagerstown	+39.650	+077.720
+USA	MD: Salisbury	+38.330	+075.670
+USA	ME: Ashland	+46.620	+068.430
+USA	ME: Augusta	+44.310	+069.770
+USA	ME: Bangor	+44.800	+068.770
+USA	ME: Bar Harbor	+44.370	+068.220
+USA	ME: Brunswick	+43.910	+069.960
+USA	ME: Greenville	+45.430	+069.580
+USA	ME: Millinocket	+45.670	+068.730
+USA	ME: Monticello	+46.320	+067.880
+USA	ME: Oakfield	+46.130	+068.170
+USA	ME: Portland	+43.660	+070.260
+USA	ME: Rangeley	+45.000	+070.420
+USA	ME: Van Buren	+47.150	+067.970
+USA	MI: Ann Arbor	+42.280	+083.750
+USA	MI: Bay City	+43.600	+083.890
+USA	MI: Detroit	+42.383	+083.083
+USA	MI: Flint	+43.020	+083.680
+USA	MI: Hancock	+47.140	+088.620
+USA	MI: Iron River	+46.150	+088.650
+USA	MI: Kalamazoo	+42.290	+085.590
+USA	MI: Lansing	+42.733	+085.567
+USA	MI: Marquette	+46.530	+087.420
+USA	MI: Muskegon	+43.250	+086.330
+USA	MI: Port Huron	+43.000	+082.500
+USA	MI: Sault Ste. Marie	+46.480	+084.350
+USA	MI: Traverse City	+44.750	+085.670
+USA	MN: Aurora	+47.520	+092.280
+USA	MN: Duluth	+46.780	+092.110
+USA	MN: Granite Falls	+44.770	+095.570
+USA	MN: Madelia	+44.050	+094.380
+USA	MN: Minneapolis	+44.980	+093.260
+USA	MN: Park Rapids	+46.880	+095.080
+USA	MN: Pine City	+45.830	+093.020
+USA	MN: Rochester	+44.020	+092.470
+USA	MN: Saint Cloud	+45.570	+094.170
+USA	MN: Winona	+44.050	+091.670
+USA	MO: Chillicothe	+39.792	+093.554
+USA	MO: Columbia	+39.953	+092.327
+USA	MO: Jefferson City	+38.572	+092.190
+USA	MO: Joplin	+37.082	+094.503
+USA	MO: Kirksville	+40.195	+092.578
+USA	MO: Maryville	+40.343	+094.871
+USA	MO: Moberly	+39.420	+092.436
+USA	MO: Poplar Bluff	+36.764	+090.407
+USA	MO: Sikeston	+36.880	+089.581
+USA	MO: Springfield	+37.196	+093.286
+USA	MO: St Joseph	+39.759	+094.821
+USA	MO: St Louis	+38.667	+090.250
+USA	MO: West Plains	+36.741	+091.863
+USA	MS: Biloxi	+30.400	+088.880
+USA	MS: Clarksdale	+34.200	+090.570
+USA	MS: Columbus	+33.500	+088.420
+USA	MS: Corinth	+34.920	+088.500
+USA	MS: Greenwood	+33.520	+090.180
+USA	MS: Hattiesburg	+31.330	+089.290
+USA	MS: Jackson	+32.300	+090.180
+USA	MS: Laurel	+31.690	+089.130
+USA	MS: Meridian	+32.370	+088.700
+USA	MS: Oxford	+34.370	+089.500
+USA	MS: Tupelo	+34.230	+088.720
+USA	MT: Baker	+46.350	+104.200
+USA	MT: Billings	+45.780	+108.500
+USA	MT: Bozeman	+45.680	+111.040
+USA	MT: Butte	+46.020	+112.540
+USA	MT: Cut Bank	+48.630	+112.320
+USA	MT: Dillon	+45.200	+112.670
+USA	MT: Great Falls	+47.500	+111.290
+USA	MT: Havre	+48.550	+109.680
+USA	MT: Helena	+46.590	+112.040
+USA	MT: Kalispell	+48.190	+114.310
+USA	MT: Lewistown	+47.080	+109.420
+USA	MT: Missoula	+46.860	+114.010
+USA	MT: Opheim	+48.850	+106.320
+USA	MT: Poplar	+48.130	+105.170
+USA	NC: Asheville	+35.600	+082.560
+USA	NC: Boone	+36.200	+081.660
+USA	NC: Charlotte	+35.050	+080.833
+USA	NC: Elizabeth City	+36.250	+076.250
+USA	NC: Fayetteville	+35.060	+078.880
+USA	NC: Goldsboro	+35.380	+077.980
+USA	NC: Greensboro	+36.070	+079.790
+USA	NC: Oxford	+36.280	+078.580
+USA	NC: Raleigh	+35.780	+078.640
+USA	NC: Rocky Mount	+35.920	+077.780
+USA	NC: Wilmington	+34.240	+077.920
+USA	ND: Ashley	+46.050	+099.380
+USA	ND: Bismarck	+46.810	+100.790
+USA	ND: Devils Lake	+48.110	+098.860
+USA	ND: Dickinson	+46.880	+102.790
+USA	ND: Fargo	+46.880	+096.790
+USA	ND: Garrison	+47.630	+101.400
+USA	ND: Hankinson	+46.070	+096.900
+USA	ND: Hillsboro	+47.380	+097.080
+USA	ND: Minot	+48.240	+101.300
+USA	ND: Williston	+48.150	+103.620
+USA	NE: Alliance	+42.100	+102.880
+USA	NE: Atkinson	+42.530	+098.970
+USA	NE: Grand Island	+40.920	+098.350
+USA	NE: Humboldt	+40.170	+095.950
+USA	NE: Kearney	+40.700	+099.080
+USA	NE: Lincoln	+40.820	+096.700
+USA	NE: McCook	+40.220	+100.620
+USA	NE: Norfolk	+42.030	+097.420
+USA	NE: North Platte	+41.140	+100.760
+USA	NE: Omaha	+41.260	+095.940
+USA	NE: Sargent	+41.670	+099.630
+USA	NE: Valentine	+42.870	+100.570
+USA	NH: Berlin	+44.420	+071.170
+USA	NH: Concord	+43.217	+071.567
+USA	NH: Conway	+44.000	+071.170
+USA	NH: Lebanon	+43.670	+072.250
+USA	NH: Manchester	+42.990	+071.460
+USA	NH: Salem	+42.700	+071.250
+USA	NH: Weirs	+43.700	+071.250
+USA	NH: Winchester	+42.750	+072.420
+USA	NJ: Atlantic City	+39.360	+074.430
+USA	NJ: Cape May	+38.920	+074.830
+USA	NJ: New Brunswick	+40.480	+074.450
+USA	NJ: Trenton	+40.220	+074.770
+USA	NJ: Vineland	+39.490	+075.030
+USA	NM: Alamogordo	+32.900	+105.950
+USA	NM: Albuquerque	+35.080	+106.630
+USA	NM: Carlsbad	+32.420	+104.230
+USA	NM: Clovis	+34.230	+103.220
+USA	NM: Farmington	+36.720	+108.200
+USA	NM: Las Cruzes	+32.300	+106.780
+USA	NM: Los Alamos	+35.870	+106.320
+USA	NM: Santa Fe	+35.680	+105.950
+USA	NM: Silver City	+32.780	+108.270
+USA	NM: Tucumcari	+35.180	+103.730
+USA	NV: Caliente	+37.600	+114.520
+USA	NV: Carson City	+39.170	+119.770
+USA	NV: Goldfield	+37.700	+117.250
+USA	NV: Las Vegas	+36.170	+115.150
+USA	NV: McGill	+39.400	+114.780
+USA	NV: Reno	+39.530	+119.820
+USA	NV: Tonopah	+38.080	+117.250
+USA	NV: Wells	+41.130	+114.970
+USA	NV: Winnemucca	+40.970	+117.750
+USA	NY: Albany	+42.667	+073.817
+USA	NY: Binghamton	+42.100	+075.910
+USA	NY: Buffalo	+42.867	+078.917
+USA	NY: Elmira	+42.080	+076.830
+USA	NY: Glens Falls	+43.330	+073.670
+USA	NY: Malone	+44.830	+074.330
+USA	NY: Neponsit	+43.570	+073.870
+USA	NY: New York	+40.667	+073.833
+USA	NY: Olean	+42.080	+078.420
+USA	NY: Plattsburgh	+44.670	+073.500
+USA	NY: Poughkeepsie	+41.750	+073.920
+USA	NY: Rochester	+43.200	+077.617
+USA	NY: Southampton	+40.880	+072.400
+USA	NY: Stony Brook	+40.920	+073.130
+USA	NY: Syracuse	+43.050	+076.170
+USA	NY: Utica	+43.100	+075.230
+USA	NY: Watertown	+44.000	+075.920
+USA	NY: Yonkers	+40.930	+073.900
+USA	OH: Akron	+41.067	+081.517
+USA	OH: Amherst	+41.400	+082.220
+USA	OH: Barnesville	+40.000	+081.190
+USA	OH: Canton	+40.800	+081.380
+USA	OH: Chillicothe	+39.330	+083.000
+USA	OH: Cincinnati	+39.167	+084.500
+USA	OH: Cleveland	+41.500	+081.683
+USA	OH: Columbus	+39.983	+083.050
+USA	OH: Dayton	+39.760	+084.200
+USA	OH: Hamilton	+39.400	+084.560
+USA	OH: Lima	+40.740	+084.110
+USA	OH: Mansfield	+40.760	+082.520
+USA	OH: Portsmouth	+38.750	+083.000
+USA	OH: Springfield	+39.930	+083.810
+USA	OH: Toledo	+41.650	+083.540
+USA	OH: Youngstown	+41.100	+080.650
+USA	OH: Zanesville	+39.940	+082.010
+USA	OK: Afton	+36.700	+094.930
+USA	OK: Antlers	+24.230	+095.630
+USA	OK: Ardmore	+34.170	+097.130
+USA	OK: Boise City	+36.700	+102.500
+USA	OK: Cherokee	+36.730	+098.370
+USA	OK: Elk City	+35.380	+099.380
+USA	OK: Enid	+36.400	+097.880
+USA	OK: Guthrie	+35.870	+097.430
+USA	OK: Hooker	+36.820	+101.220
+USA	OK: Lawton	+34.610	+098.410
+USA	OK: Mangum	+34.900	+099.520
+USA	OK: McAlester	+34.920	+095.750
+USA	OK: Muskogee	+35.740	+095.370
+USA	OK: Norman	+35.220	+097.440
+USA	OK: Oklahoma City	+35.470	+097.550
+USA	OK: Ponca City	+36.710	+097.010
+USA	OK: Sallisaw	+35.450	+094.800
+USA	OK: Tulsa	+36.120	+095.970
+USA	OK: Woodward	+36.420	+099.400
+USA	OR: Albany	+44.630	+123.100
+USA	OR: Baker	+44.770	+117.830
+USA	OR: Bend	+44.070	+121.280
+USA	OR: Brookings	+42.070	+124.270
+USA	OR: Burns	+43.580	+119.080
+USA	OR: Condon	+45.230	+120.170
+USA	OR: Coos Bay	+43.380	+124.200
+USA	OR: Eugene	+44.050	+123.090
+USA	OR: Grants Pass	+42.430	+123.330
+USA	OR: Klamath Falls	+42.220	+121.820
+USA	OR: La Grande	+45.330	+118.100
+USA	OR: Medford	+42.320	+122.870
+USA	OR: Newport	+44.650	+124.030
+USA	OR: Pendleton	+45.680	+118.780
+USA	OR: Portland	+45.533	+122.667
+USA	OR: Roseburg	+43.220	+123.350
+USA	OR: Salem	+44.940	+123.030
+USA	OR: Vale	+43.980	+117.230
+USA	OR: Wallowa	+45.570	+117.530
+USA	OR: Wasco	+45.600	+120.700
+USA	PA: Allentown	+40.600	+075.470
+USA	PA: Altoona	+40.520	+078.400
+USA	PA: Erie	+42.120	+080.080
+USA	PA: Harrisburg	+40.300	+076.817
+USA	PA: Philadelphia	+40.000	+075.167
+USA	PA: Pittsburgh	+40.433	+080.000
+USA	PA: Reading	+40.340	+075.930
+USA	PA: Scranton	+41.410	+075.660
+USA	PA: Stroudsburg	+41.080	+075.220
+USA	PA: Warren	+41.830	+079.170
+USA	PA: York	+39.960	+076.730
+USA	RI: Newport	+41.480	+071.320
+USA	RI: Providence	+41.833	+071.467
+USA	RI: Westerly	+41.420	+071.830
+USA	SC: Anderson	+34.510	+082.650
+USA	SC: Charleston	+32.880	+080.000
+USA	SC: Columbia	+34.000	+081.030
+USA	SC: Florence	+34.200	+079.770
+USA	SC: Great Falls	+34.530	+080.880
+USA	SC: Myrtle Beach	+33.700	+078.880
+USA	SC: Orangeburg	+33.500	+080.830
+USA	SC: Spartanburg	+34.950	+081.930
+USA	SD: Aberdeen	+45.470	+098.480
+USA	SD: Brookings	+44.310	+096.790
+USA	SD: Faith	+45.030	+102.030
+USA	SD: Huron	+44.360	+098.220
+USA	SD: Lemmon	+45.920	+102.170
+USA	SD: Madison	+44.010	+097.110
+USA	SD: Mitchell	+43.540	+098.030
+USA	SD: Mobridge	+45.530	+100.430
+USA	SD: Pierre	+44.370	+100.350
+USA	SD: Rapid City	+44.080	+103.230
+USA	SD: Sioux Falls	+43.540	+096.730
+USA	SD: Watertown	+44.900	+097.110
+USA	SD: Winner	+43.370	+099.830
+USA	SD: Yankton	+42.880	+097.390
+USA	TN: Chattanooga	+35.036	+085.277
+USA	TN: Columbia	+35.616	+087.038
+USA	TN: Dyersburg	+36.044	+089.384
+USA	TN: Jackson	+35.647	+088.821
+USA	TN: Knoxville	+35.990	+083.953
+USA	TN: Memphis	+35.167	+090.000
+USA	TN: Nashville	+36.167	+086.833
+USA	TX: Abilene	+32.470	+099.710
+USA	TX: Amarillo	+35.210	+101.830
+USA	TX: Austin	+30.270	+097.740
+USA	TX: Beaumont	+30.090	+094.100
+USA	TX: Corpus Christi	+27.650	+097.380
+USA	TX: Dallas	+32.790	+096.790
+USA	TX: Del Rio	+29.370	+100.730
+USA	TX: El Paso	+31.760	+106.490
+USA	TX: Fort Worth	+32.750	+097.330
+USA	TX: Galveston	+29.300	+094.800
+USA	TX: Harlingen	+26.180	+097.700
+USA	TX: Houston	+29.760	+095.360
+USA	TX: Laredo	+27.510	+099.510
+USA	TX: Lubbock	+33.580	+101.840
+USA	TX: Marshall	+32.550	+094.380
+USA	TX: Mount Locke	+30.670	+104.020
+USA	TX: Odessa	+31.860	+102.370
+USA	TX: Palestine	+31.770	+095.630
+USA	TX: Plano	+33.020	+096.700
+USA	TX: Saginaw	+32.510	+097.220
+USA	TX: San Angelo	+31.460	+100.430
+USA	TX: San Antonio	+29.430	+098.490
+USA	TX: Texarkana	+33.430	+094.040
+USA	TX: Tyler	+32.350	+095.300
+USA	TX: Victoria	+28.810	+097.000
+USA	TX: Waco	+31.550	+097.130
+USA	TX: Waxahatchie	+32.330	+096.830
+USA	TX: Wichita Falls	+33.910	+098.490
+USA	UT: Brigham City	+41.500	+112.03
+USA	UT: Cedar City	+37.670	+113.07
+USA	UT: Jensen	+40.380	+109.35
+USA	UT: Provo	+40.250	+111.67
+USA	UT: Richfield	+38.750	+112.08
+USA	UT: Salt Lake City	+40.750	+111.53
+USA	VA: Charlottesville	+38.000	+078.420
+USA	VA: Danville	+36.590	+079.380
+USA	VA: Fredericksburg	+38.330	+077.500
+USA	VA: Harrisonburg	+38.500	+078.830
+USA	VA: Lynchburg	+37.420	+079.140
+USA	VA: Marion	+36.800	+081.550
+USA	VA: Norfolk	+36.900	+076.300
+USA	VA: Norton	+36.900	+082.600
+USA	VA: Paris	+38.930	+077.970
+USA	VA: Petersburg	+37.200	+077.500
+USA	VA: Richmond	+37.567	+077.450
+USA	VA: Roanoke	+37.270	+079.950
+USA	VT: Montpelier	+44.267	+072.567
+USA	WA: Mount Vernon	+48.420	+122.330
+USA	WA: Olympia	+47.050	+122.883
+USA	WA: Omak	+48.420	+119.500
+USA	WA: Pasco	+46.250	+119.120
+USA	WA: Port Angeles	+48.100	+123.430
+USA	WA: Seattle	+47.583	+122.333
+USA	WA: Spokane	+47.670	+117.420
+USA	WA: Tacoma	+47.270	+122.500
+USA	WA: Yakima	+46.620	+120.500
+USA	WI: Baraboo	+43.480	+089.730
+USA	WI: Barron	+45.400	+091.850
+USA	WI: Boscobel	+43.130	+090.730
+USA	WI: Delavan	+49.650	+088.630
+USA	WI: Eau Claire	+44.810	+091.500
+USA	WI: Green Bay	+44.510	+088.010
+USA	WI: Hurley	+46.430	+090.180
+USA	WI: Janesville	+42.680	+089.020
+USA	WI: La Crosse	+43.800	+091.250
+USA	WI: Milwaukee	+43.050	+087.933
+USA	WI: Oshkosh	+44.020	+088.540
+USA	WI: Racine	+42.730	+087.790
+USA	WI: Rhinelander	+45.650	+089.420
+USA	WI: Sheboygan	+43.760	+087.750
+USA	WI: Wausau	+44.970	+089.670
+USA	WV: Beckley	+37.780	+081.190
+USA	WV: Bluefield	+37.270	+081.220
+USA	WV: Charleston	+38.383	+081.667
+USA	WV: Clarksburg	+39.280	+080.350
+USA	WV: Elkins	+38.920	+079.830
+USA	WV: Gassaway	+38.670	+080.750
+USA	WV: Harpers Ferry	+39.330	+077.750
+USA	WV: Lewisburg	+37.830	+080.330
+USA	WV: Morgantown	+39.630	+079.950
+USA	WV: Parkersburg	+39.270	+081.560
+USA	WV: Weirton	+40.400	+080.590
+USA	WY: Afton	+42.700	+110.870
+USA	WY: Buffalo	+44.320	+106.700
+USA	WY: Casper	+42.850	+106.310
+USA	WY: Cheyenne	+41.140	+104.820
+USA	WY: Cody	+44.520	+109.030
+USA	WY: Evanston	+41.030	+111.030
+USA	WY: Gillette	+44.290	+105.500
+USA	WY: Laramie	+41.310	+105.580
+USA	WY: Rawlins	+41.790	+107.240
+USA	WY: Riverton	+43.030	+108.390
+USA	WY: Rock Springs	+41.580	+109.220
+USA	WY: Sheridan	+44.800	+106.960
+USA dependencies	Agana	+13.467	-144.750
+USA dependencies	Bikini	+11.583	-165.333
+USA dependencies	Koror	+07.350	-134.517
+USA dependencies	Kwajalein	+09.250	-167.500
+USA dependencies	Midway	+28.200	+177.400
+USA dependencies	Pago Pago	-14.267	+170.717
+USA dependencies	Saipan	+15.200	-145.717
+Uzbekistan	Andizhan	+40.800	-072.383
+Uzbekistan	Angren	+41.017	-070.167
+Uzbekistan	Bukhara	+39.783	-064.433
+Uzbekistan	Chirchik	+41.467	-069.517
+Uzbekistan	Fergana	+40.383	-071.317
+Uzbekistan	Karshi	+38.883	-065.750
+Uzbekistan	Kattakurgan	+39.900	-066.217
+Uzbekistan	Khiva	+41.417	-060.817
+Uzbekistan	Kokand	+40.550	-070.917
+Uzbekistan	Namangan	+40.983	-071.683
+Uzbekistan	Nukus	+42.467	-059.117
+Uzbekistan	Samarkand	+39.667	-066.950
+Uzbekistan	Shakhrisabz	+39.083	-066.817
+Uzbekistan	Tashkent	+41.267	-069.217
+Uzbekistan	Urgench	+41.583	-060.683
+Venezuela	Acarigua	+09.583	+069.200
+Venezuela	Barcelona	+10.133	+064.717
+Venezuela	Barquisimeto	+10.050	+069.300
+Venezuela	Cabimas	+10.433	+071.450
+Venezuela	Caracas	+10.583	+066.933
+Venezuela	Ciudad Bolivar	+08.100	+063.600
+Venezuela	Ciudad Guayana	+08.367	+062.617
+Venezuela	Coro	+11.450	+069.683
+Venezuela	Cumana	+10.483	+064.200
+Venezuela	El Tigre	+08.733	+064.300
+Venezuela	La Paragua	+06.883	+063.367
+Venezuela	Maracaibo	+10.733	+071.617
+Venezuela	Maracay	+10.333	+067.467
+Venezuela	Maturin	+09.750	+063.167
+Venezuela	Merida	+08.400	+071.133
+Venezuela	Puerto Cabello	+10.483	+068.033
+Venezuela	Puerto Paez	+06.233	+067.433
+Venezuela	Puerto la Cruz	+10.233	+064.667
+Venezuela	Punto Fijo	+11.833	+070.267
+Venezuela	San Cristobal	+07.767	+072.250
+Venezuela	San Fernando de Atabapo	+04.050	+067.750
+Venezuela	Santa Elena de Uairen	+04.617	+061.117
+Venezuela	Tucupita	+09.033	+062.067
+Venezuela	Valencia	+10.233	+067.983
+Venezuela	Valera	+09.350	+070.633
+Vietnam	Bac Kan	+22.150	-105.833
+Vietnam	Bac Ninh	+21.167	-106.067
+Vietnam	Bac Quang	+22.500	-104.867
+Vietnam	Ban Me Thuot	+12.683	-108.033
+Vietnam	Bien Hoa	+10.967	-106.833
+Vietnam	Cam Ranh	+11.900	-109.233
+Vietnam	Can Tho	+10.050	-105.767
+Vietnam	Cao Bang	+22.667	-106.267
+Vietnam	Chau Phu	+10.700	-105.050
+Vietnam	Da Lat	+11.933	-108.417
+Vietnam	Da Nang	+16.067	-108.233
+Vietnam	Dien Bien Phu	+21.383	-103.033
+Vietnam	Dong Hoi	+17.533	-106.583
+Vietnam	Ha Giang	+22.833	-104.967
+Vietnam	Ha Tien	+10.400	-104.500
+Vietnam	Ha Tinh	+18.350	-105.917
+Vietnam	Hai Duong	+20.933	-106.350
+Vietnam	Haiphong	+20.833	-106.683
+Vietnam	Hanoi	+21.017	-105.867
+Vietnam	Ho Chi Minh City	+10.767	-106.717
+Vietnam	Hue	+16.467	-107.583
+Vietnam	Hung Yen	+20.633	-106.083
+Vietnam	Kontum	+14.383	-108.000
+Vietnam	Lai Chau	+22.067	-103.167
+Vietnam	Lang Son	+21.833	-106.750
+Vietnam	Long Xuyen	+10.383	-105.417
+Vietnam	Mong Cai	+21.517	-108.000
+Vietnam	My Tho	+10.350	-106.350
+Vietnam	Nam Dinh	+20.417	-106.200
+Vietnam	Nha Trang	+12.250	-109.167
+Vietnam	Ninh Binh	+20.233	-106.000
+Vietnam	Phan Rang	+11.567	-109.000
+Vietnam	Phan Thiet	+10.933	-108.100
+Vietnam	Phu Tho	+21.383	-105.217
+Vietnam	Pleiku	+13.950	-108.017
+Vietnam	Quang Nam	+15.917	-108.233
+Vietnam	Quang Ngai	+15.150	-108.833
+Vietnam	Quang Tri	+16.767	-107.183
+Vietnam	Qui Nhon	+13.783	-109.183
+Vietnam	Rach Gia	+09.917	-105.083
+Vietnam	Sa Dec	+10.317	-105.750
+Vietnam	Son La	+21.333	-103.917
+Vietnam	Son Tay	+21.100	-105.533
+Vietnam	Tay Ninh	+11.350	-106.117
+Vietnam	Thai Nguyen	+21.517	-105.917
+Vietnam	Thanh Hoa	+19.817	-105.800
+Vietnam	Tuyen Quang	+21.800	-105.300
+Vietnam	Vinh	+18.700	-105.683
+Vietnam	Vinh Loi	+09.283	-105.733
+Vietnam	Vinh Long	+10.250	-105.983
+Vietnam	Vinh Yen	+21.300	-105.600
+Vietnam	Vung Tau	+10.350	-107.067
+Vietnam	Yen Bay	+21.717	-104.900
+Yemen, North	Al Mukalla	+14.567	-049.117
+Yemen, North	Al' Adan	+12.783	-045.050
+Yemen, North	Hajjah	+15.750	-043.567
+Yemen, North	Shibam	+15.967	-048.567
+Yemen, North	Shuqra	+13.383	-045.733
+Yemen, South	Al Bayda	+14.000	-045.650
+Yemen, South	Al Hudaydah	+14.833	-042.967
+Yemen, South	Al Mukha	+13.333	-043.267
+Yemen, South	Dhamar	+14.550	-044.500
+Yemen, South	Ibb	+14.050	-044.167
+Yemen, South	Sana'	+15.400	-044.233
+Yemen, South	Ta'izz	+13.583	-044.033
+Zaire	Bandundu	-03.333	-017.400
+Zaire	Bukavu	-02.500	-028.833
+Zaire	Gemena	+03.217	-019.800
+Zaire	Kananga	-05.883	-022.433
+Zaire	Kikwit	-05.033	-018.850
+Zaire	Kinshasa	-04.300	-015.300
+Zaire	Kisangani	+00.550	-025.233
+Zaire	Kolwezi	-10.750	-025.417
+Zaire	Likasi	-10.967	-026.783
+Zaire	Lubumbashi	-11.683	-027.483
+Zaire	Matadi	-05.833	-013.533
+Zaire	Mbandaka	+00.050	-018.467
+Zaire	Mbuji-Mayi	-06.167	-023.650
+Zambia	Chilabombwe	-12.333	-027.867
+Zambia	Chipata	-13.667	-032.700
+Zambia	Kabwe	-14.483	-028.417
+Zambia	Kalulushi	-12.833	-028.050
+Zambia	Livingstone	-17.833	-025.883
+Zambia	Luanshya	-13.150	-028.400
+Zambia	Lusaka	-15.433	-028.333
+Zambia	Mufulira	-12.500	-028.200
+Zambia	Ndola	-13.000	-028.650
+Zimbabwe	Bulawayo	-20.167	-028.717
+Zimbabwe	Chegutu	-18.167	-030.233
+Zimbabwe	Chinhoyi	-17.367	-030.200
+Zimbabwe	Chitungwiza	-18.000	-031.100
+Zimbabwe	Fort Victoria	-20.167	-030.817
+Zimbabwe	Gatooma	-18.267	-029.917
+Zimbabwe	Gwelo	-19.417	-029.833
+Zimbabwe	Harare	-17.717	-031.083
+Zimbabwe	Hwange	-18.333	-026.417
+Zimbabwe	Khami	-20.333	-028.500
+Zimbabwe	Mutare	-19.000	-032.667
+Zimbabwe	Que Que	-18.917	-029.850
+Zimbabwe	Shabani	-20.333	-030.083
+Zimbabwe	Zimbabwe	-20.267	-030.900

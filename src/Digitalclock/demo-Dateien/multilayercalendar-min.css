@@ -1,0 +1,18 @@
+.yui-calcontainer .layer
+{position:absolute;margin:0;border:0;padding:0;}
+.yui-calcontainer .layer table
+{width:100%;height:100%;margin:0;border:0;border-collapse:collapse;border-spacing:0;padding:0;table-layout:fixed;}
+.yui-calcontainer .layer table td{width:25%;text-align:center;white-space:nowrap;cursor:pointer;}
+.yui-skin-sam .yui-calendar .calheader .uplink:link,.yui-skin-sam .yui-calendar .calheader .uplink:active,.yui-skin-sam .yui-calendar .calheader .uplink:visited
+{text-decoration:none;color:black;}
+.yui-skin-sam .yui-calendar .calheader .uplink:hover
+{text-decoration:none;color:#0066cc;}
+.yui-skin-sam .yui-calendar .calheader .topuplink:link,.yui-skin-sam .yui-calendar .calheader .topuplink:active,.yui-skin-sam .yui-calendar .calheader .topuplink:visited,.yui-skin-sam .yui-calendar .calheader .topuplink:hover
+{text-decoration:none;cursor:default;}
+.yui-skin-sam .yui-calcontainer .layer
+{font-size:100%;font-weight:bold;}
+.yui-skin-sam .yui-calcontainer .layer table{height:131px;width:179px;}
+.yui-skin-sam .yui-calcontainer .layer table td{font-size:75%; font-family: Segoe UI; border:0px solid #ccc;;background:#fff;color:black;height:43px;width:44px;}
+.yui-skin-sam .yui-calcontainer .layer table td.current{color:#0066cc;}
+.yui-skin-sam .yui-calcontainer .layer table td.ood{background:white;}
+.yui-skin-sam .yui-calcontainer .layer table td.hover{background-image:url('images/month_hover.gif');color:#0066cc;}

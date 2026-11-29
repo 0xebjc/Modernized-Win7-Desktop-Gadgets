@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gadget>
+	<name>Earth Phase (Win11)</name>
+	<namespace>MarkCrossley.co.uk.win11</namespace>
+	<version>2.0.0</version>
+	<author name="Mark Crossley (Win11 rebuild)">
+		<info url="www.markcrossley.co.uk" />
+		<logo src="graphics/EarthPhaseIcon.png" />
+	</author>
+	<copyright>(c) 2009-2026 M Crossley. Rebuilt 2026 without Flash for Windows 11.</copyright>
+	<description>Displays the current phase of the Earth. This version draws the globe itself and does not need Adobe Flash.</description>
+	<icons>
+		<icon height="64" width="64" src="graphics/EarthPhaseIcon.png" />
+	</icons>
+	<hosts>
+		<host name="sidebar">
+			<autoscaleDPI>true</autoscaleDPI>
+			<base type="HTML" apiVersion="1.0.0" src="gadget.html" />
+			<permissions>full</permissions>
+			<platform minPlatformVersion="1.0" />
+		</host>
+	</hosts>
+</gadget>

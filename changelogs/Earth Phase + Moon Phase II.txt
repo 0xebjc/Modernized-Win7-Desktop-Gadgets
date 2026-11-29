@@ -1,0 +1,78 @@
+Earth Phase / Moon Phase II - Windows 11 rebuild
+Original gadgets (c) Mark Crossley. Modified copies, 2026-11.
+Host tested: Windows 11 23H2 + Desktop Gadgets Revived 2.0 (Microsoft sidebar.exe), Windows 10 1809.
+Both install beside the originals (new name and namespace).
+
+==============================================================================
+EarthPhase-Win11-NASA.gadget   v2.0.0   (base: Earth Phase v1.1.5)
+==============================================================================
+Changed
+- Adobe Flash removed. Earth3D.swf replaced by scripts/earth3d.js.
+  Globe is calculated per pixel in script, written to a .bmp in the gadget
+  folder (.png when the background is transparent) and shown in an <img>.
+  Reason: the host's page engine has no canvas while System.Gadget is in use.
+- earth3d.js keeps the movie's calls: setSunPosition, setLatLon,
+  setAmbientLightLevel, setQuality, setSurface.
+- Flash detection and the 32/64-bit Sidebar switch removed.
+- Transparent background: globe edge is fully opaque or fully transparent
+  (no half-transparent pixels, no magenta).
+- Earth pictures are text data files (textures/*.js) at 512, 1024 and 2048 wide.
+
+Added
+- Twelve daytime maps, one per month, picked from the system date
+  (NASA Blue Marble Next Generation).
+- City lights from the NASA 2012 night picture; point-like, graded by brightness.
+- Offline cloud layer from the NASA Blue Marble cloud picture; haze removed,
+  faded out towards the poles.
+- Shading: daylight falls off towards the terminator, darker limb, sun glint
+  on the sea, soft twilight band, blue-tinted night side.
+
+Not changed
+- Astronomy code, settings pages, location list, language files, update check.
+
+==============================================================================
+MoonPhaseII-Win11-NASA.gadget   v1.7.0   (base: Moon Phase II v1.6.0)
+==============================================================================
+Fixed
+- Start-up position: page started 130 px wide and shrank afterwards, so a
+  gadget at the screen edge was pushed inwards on every start. Box is now
+  never narrower than 130 px; a smaller moon is drawn in its top right corner.
+- Freeze when switching small <-> enlarged with an unchanged box size.
+  The existing one-pixel resize work-round is now applied to the box size
+  (two moon sizes can share one box).
+- Moon, shadow and dimming layers kept at one position and size (the host
+  does not scale pictures; each size has its own picture set).
+- masks-*/extinction.png was missing.
+- Calendar and data panels: each has its own exact-size frame picture (the
+  shared one was stretched unevenly). Calendar panel fits six-row months.
+
+Added
+- Sizes: enlarged 450 and 600; small 130, 96 or 64. 64 and 96 are also
+  offered as enlarged sizes (the host re-positions a small gadget at every
+  start but leaves an enlarged one where it was put).
+- Both sizes are also stored in the host's settings.ini
+  (System.Gadget.Settings), which wins over the gadget's Settings.ini.
+- Calendar: real moon picture for each day (one per 2 degrees of phase)
+  instead of rings on the quarter days.
+- Eclipses (new eclipse.js): Earth's shadow / red tint on the main moon
+  during a lunar eclipse; lunar and solar eclipses noted on the data page.
+- Special full moons: blue moon, honey moon, traditional monthly names; colour tint
+  in the calendar, name on the data page.
+- Data pages: phase name and that day's moon in the heading; colours for
+  labels, values, headings and UTC times; "back" arrow of page 2 in the
+  place of page 1's "next" arrow.
+
+Changed
+- Defaults: extinction off, dimming 0 (both still in the settings).
+- About line: "v1.7.0 - (c)2009-2026".
+
+Not changed
+- Astronomy code (moon.js, sun.js, planets.js, astro.js), location list,
+  language files, update check.
+
+==============================================================================
+Pictures
+- NASA Blue Marble Next Generation, Earth at Night 2012, Blue Marble clouds
+  (NASA Earth Observatory / Visible Earth).
+- Moon disc pictures: as in the original gadget, plus two sizes scaled from them.
+Source and build scripts: src/ and src/_build/ (Python 3, Pillow, numpy).

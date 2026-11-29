@@ -1,0 +1,40 @@
+World Sunlight Map - Windows 11 rebuild
+Original gadget (c) 2011 g/christensen. Modified copy, 2026-11.
+Host tested: Windows 11 23H2 + Desktop Gadgets Revived 2.0 (Microsoft sidebar.exe), Windows 10 1809.
+Installs beside the original (new name and namespace).
+
+WorldSunlightMap-Win11-NASA.gadget   v2.2.0   (base: World Sunlight Map v1.0.0.0)
+
+Fixed
+- Pink/magenta drawing on Windows 11 (seen with the gadget across two
+  monitors). The 50% black strip over a transparent gadget background is
+  gone: the map is an opaque picture and the night side is a second,
+  pre-darkened opaque picture shown in clipped pieces.
+- "Update every" is now in minutes (was seconds).
+- Freeze when switching small <-> enlarged at an unchanged size
+  (one-pixel resize and back).
+
+Added
+- Setting "Show": whole world, a preset region or a custom west/east
+  longitude range. A region is a cut-out of the world map.
+- Map "NASA w/Seasons": twelve NASA Blue Marble maps, picked by the system
+  month, with NASA city lights on the night side.
+- Sizes are widths of the whole-world map: small state 360; enlarged 400,
+  720, 1012, 1440, 2160, 2880. Each size has its own pictures made at that
+  exact size (the host does not scale pictures well).
+- v2.2.0: soft day/night edge. The night picture is laid over the solid day
+  picture in 5-10 alpha steps while the sun goes from 2 deg above to 10 deg
+  below the horizon; squared curve (25% night at mid-band).
+  Constants: TWILIGHT_TOP_DEG, TWILIGHT_BOTTOM_DEG, TWILIGHT_CURVE.
+- Rounded frame.
+
+Changed
+- Night edge is calculated in 2-3 pixel blocks on maps wider than 1350.
+
+Not changed
+- Astronomy code (calculations.js).
+
+Pictures
+- NASA Blue Marble Next Generation, Earth at Night 2012
+  (NASA Earth Observatory / Visible Earth).
+Source and build scripts: src/ and src/_build/ (Python 3, Pillow, numpy).

@@ -1,0 +1,134 @@
+﻿<html>
+<head>
+<style>
+body
+{
+	width: 498px;
+	height: 400px;
+	background-image: url('./images/ganzoben.png');
+	background-repeat:no-repeat;
+	font-family: trebuchet ms;
+	margin: 0px;
+	padding: 0px;
+	padding-top:7px;	
+}
+</style>
+<script>
+Sprache = Sprache = System.Gadget.Settings.read("Sprache");
+document.write("<script type=\"text/javascript\" src=\"languages/"+Sprache+"/help_"+Sprache+".js\"><\/script>");
+
+
+var online = "0"
+var systemversion = "2.3.1"
+var systemno = 231
+function zeit(variable)
+{
+    System.Shell.execute(variable);
+}
+function lol()
+{
+System.Gadget.Flyout.file = "flyout.html";
+System.Gadget.Flyout.show = true;
+}
+function load1() {
+		document.getElementById("1d").style.display = "inline";
+		document.getElementById("2d").style.display = "none";
+		document.getElementById("3d").style.display = "none";
+		document.getElementById("lol").innerHTML = "<a style=\"cursor: hand;\" onmousedown=\"alta()\">&nbsp;&nbsp;<font color=\"red\">"+hierklicken+"</font></a>";
+		document.getElementById("wow").innerHTML = " 1) "+calendar+".<br> 2) "+countup+".<br> 3) "+quickmenu+".<br> 4) "+help+".<br>  5) "+countdown+".<br> 6) "+uhrzeit+".<br>  7) "+datum+"<br><br><br><br><br><b>"+a1+")</b><br>"+aa1+"<br><br><b>"+a2+")</b><br>"+aa2+"<br><br><b>"+a3+")</b><br>"+aa3+"<br><br> <b>"+a4+")</b><br>"+aa4+"<br><br><b>"+a5+")</b><br>"+aa5+"<br><br><b>"+a6+")</b><br>"+aa6;
+		}
+function load2() {
+		document.getElementById("2d").style.display = "inline";
+		document.getElementById("1d").style.display = "none";
+		document.getElementById("3d").style.display = "none";
+	}
+function load3() {
+		document.getElementById("3d").style.display = "inline";
+		document.getElementById("2d").style.display = "none";
+		document.getElementById("1d").style.display = "none";
+	}
+</script>
+</head>
+<body>
+<div style="text-align: right; width: 494px; height: 50px;"><img src="./images/close3.gif" onclick="lol()" onmousedown="document.Bild4.src='./images/close2.gif';" onmouseup="document.Bild4.src='./images/close.gif';" onmouseover="document.Bild4.src='./images/close.gif';" onmouseout="document.Bild4.src='./images/close3.gif';" name="Bild4">&nbsp;</div>
+<center><div align="left" style="width: 494px; height: 30px; background-image: url('./images/oben.png'); background-repeat:no-repeat;">&nbsp;&nbsp;&nbsp;
+<img src="./images/help2.png" valign="middle" onclick="load1()" onmouseover="document.Bild1.src='./images/help3.png';" onmousedown="document.Bild1.src='./images/help.png';" onmouseup="document.Bild1.src='./images/help3.png';" onmouseout="document.Bild1.src='./images/help2.png';" name="Bild1" id="Bild1">
+&nbsp;&nbsp;
+<img onclick="load2()" onmousedown="document.Bild2.src='./images/info.png';" onmouseup="document.Bild2.src='./images/info3.png';" onmouseover="document.Bild2.src='./images/info3.png';" onmouseout="document.Bild2.src='./images/info2.png';" name="Bild2" id="Bild2" src="./images/info2.png">
+<img onclick="load3()" onmousedown="document.Bild5.src='./images/up2.png';" onmouseup="document.Bild5.src='./images/up3.png';" onmouseover="document.Bild5.src='./images/up3.png';" onmouseout="document.Bild5.src='./images/up.png';" name="Bild5" id="Bild5" src="./images/up.png">
+</span></div>
+	<div id="1d" style="text-align: left; overflow-x:hidden; overflow:scroll; width: 494px; height: 260px; background: #FCFCFC; border-right: 1px solid #707070; border-bottom: 1px solid #9CB6C5;border-left: 1px solid #707070;">
+<img src="./images/beschreibung.png" style="float:left; margin-left:20px;">
+	<div id="wow" style="margin-left:5px; ">
+	
+	</div>
+	</div>
+<div id="2d" style="text-align: left; overflow-x:hidden; overflow:scroll; width: 494px; height: 260px; background: #FCFCFC; border-right: 1px solid #707070; border-bottom: 1px solid #9CB6C5;border-left: 1px solid #707070;">
+<div style="margin-left:5px; ">
+<img src="./images/logo.png" height="100" width="100" style="float:left; margin-left:20px;">Digital Uhr<br>Version 2.3.1<br>Copyright by schnawel007<br><br>
+<br>Weitere Gadgets finden sie auf meiner Homepage.<br>
+Alle Grafiken und Quelltext copyright by <a href="javascript:zeit('http://schnawel007.bplaced.net')">schnawel007</a><br>
+Wenn sie Teile des Gadgets in einem anderen Programm oder ähnliches benutzen &nbsp;wollen, kontaktieren sie mich doch bitte per E-Mail oder über das Kontakt-Formular &nbsp;auf meiner Website.<br>
+Dieses Gadget ist kostenlos, trotzdem hat es viel Arbeit gemacht, also bitte &nbsp;behandelt sie es auch so!<br></div>
+</div>
+<div id="3d" style="text-align: left; overflow-x:hidden; overflow:scroll; width: 494px; height: 260px; background: #FCFCFC; border-right: 1px solid #707070; border-bottom: 1px solid #9CB6C5;border-left: 1px solid #707070;">
+<script type="text/javascript">
+function alta1(){
+document.getElementById("lol").innerHTML = updateswerden+"! (5)"
+setTimeout("alta3();",1000);
+}
+function alta3(){
+document.getElementById("lol").innerHTML = updateswerden+"! (4)"
+setTimeout("alta4();",1000);
+}
+function alta4(){
+document.getElementById("lol").innerHTML = updateswerden+"! (3)"
+setTimeout("alta5();",1000);
+}
+function alta5(){
+document.getElementById("lol").innerHTML = updateswerden+"! (2)"
+setTimeout("alta6();",1000);
+}
+function alta6(){
+document.getElementById("lol").innerHTML = updateswerden+"! (1)"
+setTimeout("alta2();",1000);
+}
+function alta(){
+var newScript=document.createElement("script");
+newScript.type = "text/javascript";
+newScript.src = "http://schnawel007.bplaced.net/updates/digitaluhr.js";
+document.getElementById('divSideContent').appendChild(newScript);
+alta1();
+}
+function alta2()
+{
+if (online == "0") {
+document.getElementById("lol").innerHTML = "&nbsp;&nbsp;"+upsof+"! "+spater+"!<br><br>&nbsp;&nbsp;<font style='style='font-size:8px;' color='gray'>Updatesystem copyright by schnawel007</font>"
+return;
+}
+if (systemno < aktuelleno)
+{
+document.getElementById("lol").innerHTML = "&nbsp;&nbsp;"+upsv+".<br><br>&nbsp;&nbsp;"+aktuellever+": "+ aktuelleversion +"<br>&nbsp;&nbsp;"+ihrever+": "+ systemversion +"<br><br>&nbsp;&nbsp;"+downloadlink+"<br><br>&nbsp;&nbsp;<b>Changelog:</b><br><br>"+ changelog +"<br><br>&nbsp;&nbsp;<font style='style='font-size:8px;' color='gray'>Updatesystem copyright by schnawel007</font>"
+}
+else if (systemno >= aktuelleno)
+{
+document.getElementById("lol").innerHTML = "&nbsp;&nbsp;"+ssadns+"! ("+ aktuellename +")<br><br>&nbsp;&nbsp;"+aktuellever+": "+ aktuelleversion +"<br>&nbsp;&nbsp;"+ihrever+": "+ systemversion +"<br><br>&nbsp;&nbsp;<b>Changelog:</b><br><br>"+ changelog +"<br><br>&nbsp;&nbsp;<font style='style='font-size:8px;' color='gray'>Updatesystem copyright by schnawel007</font>"
+} else {
+document.getElementById("lol").innerHTML = "Error."
+}
+}
+function openlink(){
+ksde = download
+zeit(ksde);
+}
+</script>
+<div id="divSideContent" class="side_content"></div>
+<div id="lol"></div>
+</div>
+
+<div style="width: 494px; height: 48px; background-image: url('./images/unten.png');"></div>
+</center>
+<script>load1()</script>
+</body>
+
+</html>

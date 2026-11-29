@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<gadget>
+   <name>Digitalclock</name>
+   <namespace><!--_locComment_text="{Locked}"-->DigiClock</namespace>
+   <version><!--_locComment_text="{Locked}"-->2.3.1</version>
+   <author name="schnawel007">
+     <info url="schnawel007.bplaced.net" />
+     <logo src="imagines/logo.png" />
+   </author>
+   <copyright><!--_locComment_text="{Locked}"-->&#169; 2008-2009</copyright>
+   <description>International  Version. Three Languages included.</description>
+   <icons>
+     <icon src="images/icon.png" />
+   </icons>
+  <hosts>
+    <host name="sidebar">
+      <base type="HTML" apiVersion="1.0.0" src="digitalclock.html" />
+      <permissions><!--_locComment_text="{Locked}"-->Full</permissions>
+      <platform minPlatformVersion="0.3" />
+      <autoscaleDPI>true</autoscaleDPI>
+    </host>
+  </hosts>
+</gadget>

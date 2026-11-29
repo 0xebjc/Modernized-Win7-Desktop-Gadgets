@@ -1,0 +1,101 @@
+﻿<html>
+<head>
+<style>
+body
+{
+	width: 40px;
+	height: 70px;
+	background: url('/images/flyout1bg.png');
+	margin: 0px;
+	padding: 0px;
+	padding-top:7px;
+}
+</style>
+<script>
+weck1 = 0;
+weck2 = 0;
+her1 = 0;
+her2 = 0;
+</script>
+<script type="text/javascript">
+function strat()
+{
+	document.getElementById("div8").style.display = "none";
+	Sprache = System.Gadget.Settings.read("Sprache");
+	if(Sprache == "") Sprache = 'deutsch';
+	var newScript=document.createElement("script");
+	newScript.type = "text/javascript";
+	newScript.src = "languages/"+Sprache+"/"+Sprache+".js";
+	document.getElementById('div8').appendChild(newScript);
+b1n = "<button style=\"width: 20px; height: 20px;\" title=\""+ brduhi+"\" onclick=\"help()\"><img src=\"images/frage.png\" height=\"11\" width=\"11\"></button>"
+b2n = "<button style=\"width: 20px; height: 20px;\" title=\""+widuwe+"\" onclick=\"wecker()\"><img src=\"images/glocke.png\" height=\"11\" width=\"11\"></button>"
+b3n = "<button style=\"width: 20px; height: 20px;\" title=\""+stuhan+"\" onclick=\"swak()\"><img src=\"images/sw.png\" height=\"11\" width=\"11\"></button>"
+b3m = "<button style=\"width: 20px; height: 20px;\" title=\""+stuham+"\" onclick=\"swak()\"><img src=\"images/sw2.png\" height=\"11\" width=\"11\"></button>"
+b4n = "<button style=\"width: 20px; height: 20px;\" title=\""+widuei+"\" onclick=\"countdown()\"><img src=\"images/ei.png\" height=\"11\" width=\"11\"></button>"
+b4m = "<button style=\"width: 20px; height: 20px;\" title=\""+widueu+"\" onclick=\"countdown()\"><img src=\"images/ei2.png\" height=\"11\" width=\"11\"></button>"
+b5n = "<button style=\"width: 20px; height: 20px;\" title=\""+widuka+"\" onclick=\"calendar()\"><img src=\"images/cal.png\" height=\"11\" width=\"11\"></button>"
+	neu = System.Gadget.Settings.read("statusänderung");
+	if (neu)
+	{
+	System.Gadget.Settings.write("statusänderung", "0");
+	eirennt = System.Gadget.Settings.read("eirennt");
+	stopprennt = System.Gadget.Settings.read("stopprennt");
+	if (stopprennt)
+	{
+	button3 = b3m
+	}else{
+	button3 = b3n
+	}
+	if (eirennt)
+	{
+	button4 = b4m
+	}else{
+	button4 = b4n
+	}
+	document.getElementById("1").innerHTML = b1n + button4 + "<br>" + b2n + b5n + "<br>" + button3;
+	}
+	setTimeout("strat()",2200)
+}
+function help()
+{
+	System.Gadget.Flyout.file = "help.html";
+	System.Gadget.Flyout.show = true;
+}
+function helponload()
+{
+System.Gadget.Settings.write("statusänderung", "1");
+strat()
+an = System.Gadget.Settings.read("startinfo")
+if (an == "")
+{
+System.Gadget.Settings.write("startinfo", "1");
+System.Gadget.Flyout.file = "flyout2.html";
+System.Gadget.Flyout.show = true;
+}
+}
+
+function swak()
+{
+System.Gadget.Settings.write("activsw", "1");
+}
+
+function wecker()
+{
+System.Gadget.Settings.write("showstatus", "1");
+}
+function countdown()
+{
+System.Gadget.Settings.write("stowcountdown", "1");
+}
+function calendar()
+{
+System.Gadget.Flyout.file = "flyout3.html";
+System.Gadget.Flyout.show = true;
+}
+</script>
+</head>
+
+<body onload="helponload()">
+<div id="1"></div>
+<div id="div8"></div></body>
+</html>

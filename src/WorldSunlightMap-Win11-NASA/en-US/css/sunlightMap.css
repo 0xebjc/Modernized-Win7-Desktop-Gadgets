@@ -1,0 +1,47 @@
+/* The map and its night side are opaque on purpose. The original drew a
+   half-transparent shadow over a transparent gadget background, which is what
+   turned pink when the gadget sat across two monitors on Windows 11.
+   Only the pixels outside the rounded corners are left undrawn (see-through). */
+body
+{
+	margin: 0px;
+	padding: 0px;
+	border: 0px none;
+	overflow: hidden;
+}
+#sunlightMapBg
+{
+	position: absolute;
+	left: 0px;
+	top: 0px;
+	z-index: -1;
+}
+#frame, #corners
+{
+	position: absolute;
+	left: 0px;
+	top: 0px;
+}
+/* One black rectangle of the frame */
+div.edge
+{
+	position: absolute;
+	overflow: hidden;
+	font-size: 0px;
+	line-height: 0px;
+	background-color: #000000;
+}
+#view
+{
+	position: absolute;
+	left: 1px;
+	top: 1px;
+	overflow: hidden;
+	background-color: #000000;
+}
+#world
+{
+	position: absolute;
+	top: 0px;
+	overflow: hidden;
+}

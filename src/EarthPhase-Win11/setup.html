@@ -1,0 +1,273 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html>
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+	<link href="css/EarthPhase.css" type="text/css" rel="stylesheet" />
+	<script src="scripts/setup.js" type="text/javascript"></script>
+	<script src="scripts/datetime.js" type="text/javascript"></script>
+	<script src="scripts/SettingsManager.js" type="text/javascript"></script>
+	<script src="scripts/language.js" type="text/javascript"></script>
+	<script src="scripts/update.js" type="text/javascript"></script>
+	<script src="scripts/preferences.js" type="text/javascript"></script>
+	<script src="scripts/slider.js" type="text/javascript"></script>
+	<style type="text/css">
+		.style1 {
+			text-align: center;
+		}
+	</style>
+</head>
+
+<body id="setupBody" onload="Setup_Init()">
+	<div id="tabs" class="tabs">
+		<table class="tabs" cellspacing="0" cellpadding="0" style="width: 100%">
+			<tr align="center">
+				<td id="tabLocation" onclick="showTab1()" class="selTab" style="height: 21px; width: 25%"></td>
+				<td id="tabView" onclick="showTab2()" class="unSelTab" style="height: 21px; width: 25%"></td>
+				<td id="tabDateTime" onclick="showTab3()" class="unSelTab" style="height: 21px; width: 25%">	</td>
+				<td id="tabAbout" onclick="showTab4()" class="unSelTab" style="height: 21px; width: 25%"></td>
+			</tr>
+		</table>
+	</div>
+
+	<div id="setupLocation" class="setupDivVisible">
+
+		<fieldset id="Group1a" class="setupFieldSet">
+			<legend id="settingLocation" class="setupLegend"></legend>
+			<div id="settingLatitude" style="display:inline"></div>&nbsp;
+			<select id="lat_ns" tabindex="1" name="D1" style="width: 40px">
+			</select>&nbsp;
+			<input id="lat_deg" type="text" style="width: 28px" tabindex="2"/>&nbsp;
+			<div id="settingTDegree" style="display:inline"></div>&nbsp;
+			<input id="lat_min" type="text" style="width: 30px" tabindex="3"/>&nbsp;
+			<div id="settingTMinute" style="display:inline"></div><br/>
+			<div id="settingLongitude" style="display:inline"></div>
+			<select id="lon_we" tabindex="4" name="D2" style="width: 40px">
+			</select>
+			<input id="lon_deg" type="text" style="width: 31px" tabindex="5"/>&nbsp;
+			<div id="settingNDegree" style="display:inline"></div>&nbsp;
+			<input id="lon_min" type="text" style="width: 30px" tabindex="6"/>&nbsp;
+			<div id="settingNMinute" style="display:inline"></div><br/>
+			<div class="style1">
+				<br/>
+				<input id="btnGetHome" type="button" value="Get Home" onclick="getHome()" tabindex="7" />&nbsp;
+				<input id="btnSetHome" type="button" value="Set Home" onclick="setHome()" tabindex="8" />
+			</div>
+		</fieldset>
+
+		<fieldset id="Group1b" class="setupFieldSet">
+			<legend id="settingLocList" class="setupLegend"></legend>
+			<div style="padding-top: 5px;" class="style1">
+				<div id="setupSelLoc" style="float:left;"></div>
+				<select id="selCountry" style="width: 248px" onchange="setCity()" tabindex="9"></select><br/>
+				<select id="selCity" style="width: 248px" onchange="setLocation()" tabindex="10"></select>
+			</div>
+		</fieldset>
+
+		<fieldset id="Goup1c" class="setupFieldSet" style="height:80px">
+			<legend id="settingMapType" class="setupLegend"></legend>
+			<fieldset style="position:absolute; width:40%; padding:0px">
+				<input name="map" id="map_1" type="radio" value="1"/><label id="settingMap1" for="map_1"></label><br/>
+				<input name="map" id="map_2" type="radio" value="0"/><label id="settingMap2" for="map_2"></label><br/>
+				<input name="map" id="map_3" type="radio" value="0"/><label id="settingMap3" for="map_3"></label>
+			</fieldset>
+			<fieldset style="position:absolute; top:15px; left:40%; width:58%; padding:0px">
+				<input id="clouds" type="checkbox" onclick="clouds_clicked()"/><label id="settingCloud" for="clouds"></label><br/>
+				<input name="cloudType" id="cloudsStatic" type="radio"/><label id="settingCloudStatic" for="cloudsStatic"></label><br/>
+				<input name="cloudType" id="cloudsReal" type="radio"/><label id="settingCloudReal" for="cloudsReal"></label>
+			</fieldset>
+		</fieldset>
+			<fieldset id="Group1d" class="setupFieldSet">
+				<legend id="settingLightsLeg" class="setupLegend"></legend>
+				<input id="lights" type="checkbox"/><label id="settingLights" for="lights"></label>
+			</fieldset>
+	</div>
+
+	<div id="setupView" class="setupDivHidden">
+		<br/>
+		<fieldset id="display" class="setupFieldSet">
+			<legend id="settingDisplay" class="setupLegend"></legend>
+			<input name="popup" id="popup" type="checkbox" tabindex="13"/><label id="settingPopup" for="popup"></label>
+		</fieldset>
+		<fieldset id="view" class="setupFieldSet">
+			<legend id="SettingSizeShadow" class="setupLegend"></legend>
+			<span id="settingSize" style="display:inline"></span>: 
+			<input style="width:25px" name="slider1" id="slider-size" type="text" title="131 - 600" class="fd_slider fd_tween fd_range_131_600" value="350" maxlength="3"/>
+			<div id="settingMask" style="display:inline"></div>&nbsp;
+			<select id="opacity" name="D5" tabindex="21">
+				<option>Off</option>
+				<option>1</option>
+				<option>2</option>
+				<option>3</option>
+				<option>4</option>
+				<option>5</option>
+				<option>6</option>
+				<option>7</option>
+				<option>8</option>
+				<option>9</option>
+				<option>10</option>
+			</select>
+		</fieldset>
+		<fieldset id="backgnd" class="setupFieldSet">
+			<legend id="Settingbackgnd" class="setupLegend"></legend>
+			<input name="back" id="back-t" type="radio" checked="checked" value="T"/><label id="settingBackT" for="back-t"></label>
+			<input name="back" id="back-d" type="radio" checked="checked" value="D"/><label id="settingBackD" for="back-d"></label><br />
+			<input name="back" id="back-u" type="radio" checked="checked" value="U"/><label id="settingBackU" for="back-u"></label>
+			<div id="backPrev" ondblclick="backPicker()" style="position:absolute; height:15px; width:25px; border:1px solid black; background:#208020" />
+		</fieldset>
+		<fieldset id="Group2d" class="setupFieldSet">
+			<legend id="settingView" class="setupLegend"></legend>
+			<input name="viewFrom" id="view_sun" type="radio" onclick="viewFrom_clicked()" />
+				<label id="settingViewSun" for="view_sun" onclick="viewFrom_clicked()"></label>
+			<input name="viewFrom" id="view_home" type="radio" onclick="viewFrom_clicked()" />
+				<label id="settingViewHome" for="view_home" onclick="viewFrom_clicked()"></label>
+			<input name="viewFrom" id="view_custom" type="radio" onclick="viewFrom_clicked()" />
+				<label id="settingViewCust" for="view_custom" onclick="viewFrom_clicked()"></label><br/>
+			<div id="settingViewLatitude" style="display:inline"></div>&nbsp;
+			<select id="view_lat_ns" style="width: 40px">
+			</select>&nbsp;
+			<input id="view_lat_deg" type="text" style="width: 28px"/>&nbsp;
+			<div id="settingVDegree" style="display:inline"></div>&nbsp;
+			<input id="view_lat_min" type="text" style="width: 30px"/>&nbsp;
+			<div id="settingVMinute" style="display:inline"></div><br/>
+			<div id="settingViewLongitude" style="display:inline"></div>
+			<select id="view_lon_we" tabindex="4" name="V2" style="width: 40px">
+			</select>
+			<input id="view_lon_deg" type="text" style="width: 31px" />&nbsp;
+			<div id="settingWDegree" style="display:inline"></div>&nbsp;
+			<input id="view_lon_min" type="text" style="width: 30px" />&nbsp;
+			<div id="settingWMinute" style="display:inline"></div><br/>
+			
+			<div id="settingOffsetLatitude" style="display:inline"></div>&nbsp;
+			<select id="view_offset_ns" style="width: 40px">
+			</select>&nbsp;
+			<input id="view_offset_lat" type="text" style="width:28px"/>&nbsp;
+			<div id="settingXDegree" style="display:inline"></div><br/>
+			<div id="settingOffsetLongitude" style="display:inline"></div>
+			<select id="view_offset_we" tabindex="4" name="V2" style="width: 40px">
+			</select>
+			<input id="view_offset_lon" type="text" style="width: 31px" />&nbsp;
+			<div id="settingYDegree" style="display:inline"></div>
+		</fieldset>
+	</div>
+
+	<div id="setupDateTime" class="setupDivHidden">
+		<br/>
+		<fieldset id="Group3a" class="setupFieldSet">
+			<legend id="settingDateTime" class="setupLegend"></legend>
+			<input name="realtime" type="radio" checked="checked" id="realtime_r" onclick="realtime_clicked()" tabindex="24"/>
+			<label id="settingRealTime" for="realtime_r"></label><br/>
+			<input name="realtime" type="radio" id="realtime_u" onclick="realtime_clicked()" tabindex="25"/>
+			<label id="settingUserTime" for="realtime_u"></label>
+		</fieldset>
+		<br/>
+		<fieldset id="Group3b" class="setupFieldSet">
+			<legend id="settingUserDate" class="setupLegend"></legend><br/>
+			<div id="settingYear" style="display:inline"></div>
+			<input id="u_year" name="Text1" type="text" style="width: 45px" value="2008" onchange="checkYear()" tabindex="25"/>
+			<div id="settingMonth" style="display:inline"></div>
+			<select id="u_month" name="Select3" onchange="checkMonth()" onmouseout="checkMonth()" tabindex="26">
+			</select>
+			<div id="settingDay" style="display:inline"></div>
+			<select id="u_day" name="Select4" tabindex="27">
+				<option value="1">1</option>
+				<option value="2">2</option>
+				<option value="3">3</option>
+				<option value="4">4</option>
+				<option value="5">5</option>
+				<option value="6">6</option>
+				<option value="7">7</option>
+				<option value="8">8</option>
+				<option value="9">9</option>
+				<option value="10">10</option>
+				<option value="11">11</option>
+				<option value="12">12</option>
+				<option value="13">13</option>
+				<option value="14">14</option>
+				<option value="15">15</option>
+				<option value="16">16</option>
+				<option value="17">17</option>
+				<option value="18">18</option>
+				<option value="19">19</option>
+				<option value="20">20</option>
+				<option value="21">21</option>
+				<option value="22">22</option>
+				<option value="23">23</option>
+				<option value="24">24</option>
+				<option value="25">25</option>
+				<option value="26">26</option>
+				<option value="27">27</option>
+				<option value="28">28</option>
+				<option value="29">29</option>
+				<option value="30">30</option>
+				<option value="31">31</option>
+			</select>
+			<br/><br />
+			<div id="settingHour" style="display:inline"></div>
+			<select id="u_hour" name="Select1" tabindex="28">
+				<option value="0">00</option>
+				<option value="1">01</option>
+				<option value="2">02</option>
+				<option value="3">03</option>
+				<option value="4">04</option>
+				<option value="5">05</option>
+				<option value="6">06</option>
+				<option value="7">07</option>
+				<option value="8">08</option>
+				<option value="9">09</option>
+				<option value="10">10</option>
+				<option value="11">11</option>
+				<option value="12">12</option>
+				<option value="13">13</option>
+				<option value="14">14</option>
+				<option value="15">15</option>
+				<option value="16">16</option>
+				<option value="17">17</option>
+				<option value="18">18</option>
+				<option value="19">19</option>
+				<option value="20">20</option>
+				<option value="21">21</option>
+				<option value="22">22</option>
+				<option value="23">23</option>
+			</select>
+			<div id="settingMin" style="display:inline"></div>
+			<select id="u_minute" name="Select5" tabindex="29">
+				<option value="0">00</option>
+				<option value="5">05</option>
+				<option value="10">10</option>
+				<option value="15">15</option>
+				<option value="20">20</option>
+				<option value="25">25</option>
+				<option value="30">30</option>
+				<option value="35">35</option>
+				<option value="40">40</option>
+				<option value="45">45</option>
+				<option value="50">50</option>
+				<option value="55">55</option>
+			</select>
+			<div id="settingUTC" style="display:inline"></div><br/><br/>
+			<input id="btnToday" type="button" value="Today" onclick="setToday()" tabindex="30"/>
+		</fieldset>
+	</div>
+
+	<div id="setupAbout" class="setupDivHidden">
+		<fieldset id="Group4a" class="setupFieldSet">
+			<legend class="setupLegend">Information</legend>
+            <br />
+			<div class="style1">Version <div id="divVersion" style="display: inline"></div>&nbsp;- ©2009-2026 <a href="http://www.wilmslowastro.com/">Mark Crossley</a><br />
+				<a href="" onclick="readMe()" >View Read Me file</a><br /><br />
+				Designed and written by Mark Crossley, based on Moon Phase III.<br /><br />
+				If you like this Gadget, why not make a small donation to encourage the author?<br/>
+				<a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=KHNUWAD393HMG">
+					<img src="graphics/btn_donate_SM.gif" style="border-width: 0" alt="" />
+				</a><br /><br />
+				Want to see this gadget translated into your language? <a href="mailto:public@wilmslowastro.com">Drop me an email</a> and I will tell you how you can help.<br /><br />
+				<button type="button" onclick="newVerCheck()">Check for updated version</button>
+			</div>
+			<div id="aboutUpdate" class="style1"><br/>
+				'Natural' bitmap and 'thin clouds' from Tom Patterson, www.shadedrelief.com
+			</div>
+		</fieldset>
+	</div>
+</body>
+
+</html>

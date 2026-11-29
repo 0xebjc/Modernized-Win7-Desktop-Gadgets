@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gadget>
+  <name>World Sunlight Map NASA (Win11)</name>
+  <namespace>gchristnsn.sunlightmap.win11.nasa</namespace>
+  <version>2.2.0</version>
+  <author name="g/christensen (Win11 rebuild)">
+    <info url="mailto:gchristnsn@gmail.com" text="Original gadget by g/christensen, 2011"/>
+  </author>
+  <copyright>(c) 2011 g/christensen. Rebuilt 2026 for Windows 11.</copyright>
+  <description>Displays sunlight shadow on a world map. Rebuilt with fully opaque drawing (no pink across monitors) and a setting to show only part of the map, plus NASA maps that change with the seasons.</description>
+  <icons>
+    <icon height="34" width="64" src="icon.png"/>
+  </icons>
+  <hosts>
+    <host name="sidebar">
+      <autoscaleDPI>true</autoscaleDPI>
+      <base type="HTML" apiVersion="1.0.0" src="sunlightMap.html"/>
+      <permissions>Full</permissions>
+      <platform minPlatformVersion="1.0"/>
+      <defaultImage src="drag.png"/>
+    </host>
+  </hosts>
+</gadget>

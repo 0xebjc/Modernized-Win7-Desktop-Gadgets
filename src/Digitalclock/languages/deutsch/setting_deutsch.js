@@ -1,0 +1,30 @@
+﻿
+
+textfarbe = "Textfarbe";
+textgroße = "Textgröße";
+weiß = "Weiß";
+rot = "Rot";
+grün = "Grün";
+schwarz = "Schwarz";
+gelb = "Gelb";
+spracheee = "Sprache";
+quick = ">Optionen schließen, und Doppelklick auf Uhr um Quick-Menü zu öffnen<";
+sean = "Sekunden anzeigen?";
+alta = "Alternative Sekunden Anzeige verwenden";
+vs12 = "12 anstelle von 24 Stunden? ";
+updates = "Automatisch nach Updatessuchen?";
+alta2 = "Alternative Datums-Anzeige verwenden?";
+nodata = "Datumszeile ausblenden?";
+timeline = "Zeitzonenverschiebung";
+su = "Stunden und";
+m = "Minuten";
+signalton = "Signalton alle ";
+txtanstelle = "Text anstelle von Datum anzeigen?";
+wa = "Wecker aktivieren?";
+ha = "Herunterfahren aktivieren?";
+ohnen = " ohne Nachfrage herunterfahren";
+wecka = "Für <input style=\"font-size:9px;\" id=\"wecker1\" value=\"00\" maxlength=\"2\" style='font-size:9px;' onblur=\"if (wecker1.value > 23) { wecker1.value = '23';}\" size=\"2\"> : <input value=\"00\" style='font-size:9px;' id=\"wecker2\" onblur=\"if (wecker2.value > 59) { wecker2.value = '59';}\" maxlength=\"2\" size=\"2\"> Uhr Wecker stellen";
+hera = "Für <input style=\"font-size:9px;\" id=\"down1\" value=\"00\" style='font-size:9px;' onblur=\"if (down1.value > 23) { down1.value = '23';}\" maxlength=\"2\" size=\"2\"> : <input value=\"00\" style='font-size:9px;' id=\"down2\" onblur=\"if (down2.value > 59) { down2.value = '59';}\" maxlength=\"2\" size=\"2\"> Uhr Shutdown stellen";
+weckerev="Jeden Tag wecken!";
+ssetd="Immer Datum anzeigen, auch wenn Wecker aktiv ist!";
+jjthf="Jeden Tag Herunterfahren";

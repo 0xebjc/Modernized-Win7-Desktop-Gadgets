@@ -1,0 +1,51 @@
+﻿<html>
+<head>
+<style>
+body
+{
+	width: 275px;
+	height: 70px;
+	margin: 0px;
+	padding: 0px;
+	padding-top:7px;
+}
+</style>
+<script>
+Sprache = System.Gadget.Settings.read("Sprache");
+if(Sprache == "deutsch")
+{
+document.write("<link rel=\"stylesheet\" type=\"text/css\" href=\"1.css\">");
+}
+else
+{
+document.write("<link rel=\"stylesheet\" type=\"text/css\" href=\"2.css\">");
+}
+</script>
+<script>
+function close()
+{
+System.Gadget.Flyout.show = false;
+}
+function ja()
+{
+System.Gadget.Flyout.file = "help.html";
+System.Gadget.Flyout.show = true;
+}
+function nein()
+{
+System.Gadget.Flyout.file = "flyout.html";
+System.Gadget.Flyout.show = true;
+}
+</script>
+</head>
+
+<body>
+<br><br>
+<center>
+<script>
+if(Sprache == "deutsch"){document.write("<input type=\"button\" style=\"width: 60px;\" name=\"nö\" value=\"Nein\" onclick=\"nein()\">&nbsp;&nbsp;&nbsp;<input type=\"button\" style=\"width: 60px;\" name=\"jo\" value=\"Ja\" onclick=\"ja()\">")}
+else{document.write("<input type=\"button\" style=\"width: 60px;\" name=\"nö\" value=\"No\" onclick=\"nein()\">&nbsp;&nbsp;&nbsp;<input type=\"button\" style=\"width: 60px;\" name=\"jo\" value=\"Yes\" onclick=\"ja()\">")};
+</script></center>
+</body>
+
+</html>

@@ -1,0 +1,574 @@
+﻿<html>
+<head>
+<style>
+body
+{
+font-family:Trebuchet MS;
+width:300;
+height:320;
+}
+.lol
+{ 
+width: 297px; border:1px solid silver; vertical-align:top; overflow:hidden;
+}
+</style>
+<script>
+Sprache5 = System.Gadget.Settings.read("Sprache");
+if(Sprache5 == "") Sprache5 = 'deutsch';
+document.write("<script type=\'text/javascript\' src=\'languages/"+Sprache5+"/setting_"+Sprache5+".js\'><\/script>");
+</script>
+<script src="liste.js"></script>
+<script>
+function gmrt()
+{
+if(System.Gadget.Settings.read("firstgmts")=="a")
+{
+var d=new Date()
+var gmtHours = -d.getTimezoneOffset()/60;
+gmtHours = gmtHours+"";
+gmtHours = gmtHours.replace(".", "#");
+gmtHours = gmtHours.replace("25", "15")
+gmtHours = gmtHours.replace("#5", "#30")
+gmtHours = gmtHours.replace("75", "45")
+if(gmtHours.length<2)
+{
+gmtHours=gmtHours+"#0";
+}
+gmt.value=gmtHours;
+}
+System.Gadget.Settings.write("firstgmts", "b");
+}
+
+function load1() {
+		document.getElementById("1").style.display = "inline";
+		document.getElementById("2").style.display = "none";
+		document.getElementById("3").style.display = "none";
+	}
+function load2() {
+		document.getElementById("2").style.display = "inline";
+		document.getElementById("1").style.display = "none";
+		document.getElementById("3").style.display = "none";
+	}
+function load3() {
+		document.getElementById("3").style.display = "inline";
+		document.getElementById("1").style.display = "none";
+		document.getElementById("2").style.display = "none";
+	}
+function load4() {
+		document.getElementById("4").style.display = "inline";
+		document.getElementById("5").style.display = "none";
+	}
+function load5() {
+		document.getElementById("5").style.display = "inline";
+		document.getElementById("4").style.display = "none";
+	}
+	
+
+var sskin = 1;
+
+function zeit(variable)
+{
+    System.Shell.execute(variable);
+}
+
+function initskinner(){
+var bgnummer = System.Gadget.Settings.read("bgNr");
+if (bgnummer != ""){
+bg.src = "./bg/bg" + bgnummer + ".png";
+sskin = bgnummer;
+
+var currentCheckBox = System.Gadget.Settings.read("showsec");
+		if (currentCheckBox == "1"){
+			showsec.checked = true;
+			showsec.value = "1"}
+		else{
+			showsec.checked = false;
+			showsec.value = "0"}
+			
+var currentCheckBox = System.Gadget.Settings.read("showdate");
+		if (currentCheckBox == "1"){
+			showdate.checked = true;
+			showdate.value = "1"}
+		else{
+			showdate.checked = false;
+			showdate.value = "0"}
+			
+var currentCheckBox = System.Gadget.Settings.read("datealter");
+		if (currentCheckBox == "1"){
+			datealter.checked = true;
+			datealter.value = "1"}
+		else{
+			datealter.checked = false;
+			datealter.value = "0"}
+			
+var currentCheckBox = System.Gadget.Settings.read("herje");
+		if (currentCheckBox == "1"){
+			jthf.checked = true;
+			jthf.value = "1"}
+		else{
+			jthf.checked = false;
+			jthf.value = "0"}
+
+
+var currentCheckBox = System.Gadget.Settings.read("wecker");
+		if (currentCheckBox == "1"){
+			wecker.checked = true;
+			wecker.value = "1"}
+		else{
+			wecker.checked = false;
+			wecker.value = "0"}
+			
+var currentCheckBox = System.Gadget.Settings.read("weckerev");
+		if (currentCheckBox == "1"){
+			weckerevv.checked = true;
+			weckerevv.value = "1"}
+		else{
+			weckerevv.checked = false;
+			weckerevv.value = "0"}
+			
+var currentCheckBox = System.Gadget.Settings.read("shutdown");
+		if (currentCheckBox == "1"){
+			shutdown.checked = true;
+			shutdown.value = "1"}
+		else{
+			shutdown.checked = false;
+			shutdown.value = "0"}
+			
+var currentCheckBox = System.Gadget.Settings.read("ohne");
+		if (currentCheckBox == "1"){
+			ohne.checked = true;
+			ohne.value = "1"}
+		else{
+			ohne.checked = false;
+			ohne.value = "0"}
+			
+var currentCheckBox = System.Gadget.Settings.read("zwolf");
+		if (currentCheckBox == "1"){
+			zvv.checked = true;
+			zvv.value = "1"}
+		else{
+			zvv.checked = false;
+			zvv.value = "0"}
+			
+var currentCheckBox = System.Gadget.Settings.read("kleinesec");
+		if (currentCheckBox == "1"){
+			showsecklein.checked = true;
+			showsecklein.value = "1"}
+		else{
+			showsecklein.checked = false;
+			showsec.value = "0"}
+			
+var currentCheckBox = System.Gadget.Settings.read("evd");
+		if (currentCheckBox == "1"){
+			setd.checked = true;
+			setd.value = "1"}
+		else{
+			setd.checked = false;
+			setd.value = "0"}
+			
+var currentCheckBox = System.Gadget.Settings.read("checkonan");
+		if (currentCheckBox == "1"){
+			anas.checked = true;
+			anas.value = "1"}
+		else{
+			anas.checked = false;
+			anas.value = "0"}
+			
+var currentCheckBox = System.Gadget.Settings.read("shownw");
+		if (currentCheckBox == "1"){
+			showtzz.checked = true;
+			showtzz.value = "1"
+			document.getElementById("5").style.display = "inline";}
+		else{
+			showtzz.checked = false;
+			showtzz.value = "0"
+			document.getElementById("5").style.display = "none";}
+						
+
+var currentText = System.Gadget.Settings.read("wecker1");
+if(currentText!=null)
+wecker1.value=currentText;
+
+var currentText = System.Gadget.Settings.read("wecker2");
+if(currentText!=null)
+wecker2.value=currentText;
+
+var currentText = System.Gadget.Settings.read("down1");
+if(currentText!=null)
+down1.value=currentText;
+
+var currentText = System.Gadget.Settings.read("down2");
+if(currentText!=null)
+down2.value=currentText;
+
+var currentText = System.Gadget.Settings.read("zeitzone");
+if(currentText!=null)
+gmt.value=currentText;
+
+var currentText = System.Gadget.Settings.read("color");
+if(currentText!=null)
+color.value=currentText;
+
+var currentText = System.Gadget.Settings.read("groeße");
+if(currentText!=null)
+groeße.value=currentText;
+
+var currentText = System.Gadget.Settings.read("sprache");
+if(currentText!=null)
+sprachwahl.value=currentText;
+if(currentText=="")
+{
+sprachwahl.value='deutsch';
+System.Gadget.Settings.write("Sprache", "deutsch");
+}
+
+
+var currentText = System.Gadget.Settings.read("azzt");
+if(currentText!="Text der angezeigt werden soll")
+azzt.value=currentText;
+else
+azzt.value="Text der angezeigt werden soll";
+}
+}
+
+function showtz()
+{
+if (showtzz.checked)
+document.getElementById("6").style.display = "inline";
+else
+document.getElementById("6").style.display = "none";
+}
+
+function sprung(nummer){
+sskin = nummer;
+setTheme();
+}
+
+function f()
+{
+if (sskin >= 20){
+sskin = 1;
+}
+else{
+sskin += 1;
+}
+setTheme();
+}
+
+function zu(){
+sskin -= 1;
+if (sskin <= 0) 
+sskin = 20;
+setTheme();
+}
+
+function setTheme(){
+bg.src = "./bg/bg" + sskin + ".png";
+}
+System.Gadget.onSettingsClosing = SettingsClosing;
+function SettingsClosing(event) 
+{
+
+if (showsec.checked)
+showsec_1 = "1";
+else
+showsec_1 = "0";
+
+if (datealter.checked)
+datealter_1 = "1";
+else
+datealter_1 = "0";
+
+if (showdate.checked)
+showdate_1 = "1";
+else
+showdate_1 = "0";
+
+if (wecker.checked)
+wecker_1 = "1";
+else
+wecker_1 = "0";
+
+if (weckerevv.checked)
+wecker_3 = "1";
+else
+wecker_3 = "0";
+
+if (setd.checked)
+wecker_4 = "1";
+else
+wecker_4 = "0";
+
+if (shutdown.checked)
+shutdown_1 = "1";
+else
+shutdown_1 = "0";
+
+if (ohne.checked)
+ohne_1 = "1";
+else
+ohne_1 = "0";
+
+if (zvv.checked)
+z_1 = "1";
+else
+z_1 = "0";
+
+if (showtzz.checked)
+showtzz_1 = "1";
+else
+showtzz_1 = "0";
+
+if (showsecklein.checked)
+showsecklein_1 = "1";
+else
+showsecklein_1 = "0";
+
+if (anas.checked)
+anas_1 = "1";
+else
+anas_1 = "0";
+
+if (jthf.checked)
+jjjthf = "1";
+else
+jjjthf = "0";
+
+if (event.closeAction == event.Action.commit) {
+System.Gadget.Settings.write("showsec", showsec_1);
+System.Gadget.Settings.write("showdate", showdate_1);
+System.Gadget.Settings.write("datealter", datealter_1);
+System.Gadget.Settings.write("wecker", wecker_1);
+System.Gadget.Settings.write("weckerev", wecker_3);
+System.Gadget.Settings.write("evd", wecker_4);
+System.Gadget.Settings.write("shutdown", shutdown_1);
+System.Gadget.Settings.write("ohne", ohne_1);
+System.Gadget.Settings.write("zwolf", z_1);
+System.Gadget.Settings.write("shownw", showtzz_1);
+System.Gadget.Settings.write("kleinesec", showsecklein_1);
+System.Gadget.Settings.write("checkonan", anas_1);
+System.Gadget.Settings.write("herje", jjjthf);
+
+bgnummer = sskin;
+System.Gadget.Settings.write ("bgNr", bgnummer);
+}
+variableName = wecker1.value;
+System.Gadget.Settings.write("wecker1", variableName);
+variableName = wecker2.value;
+System.Gadget.Settings.write("wecker2", variableName);
+variableName = down1.value;
+System.Gadget.Settings.write("down1", variableName);
+variableName = down2.value;
+System.Gadget.Settings.write("down2", variableName);
+if (azzt.value == "" || azzt.value == "Text der angezeigt werden soll") {
+System.Gadget.Settings.write("shownw", "0");
+variableName = "Text der angezeigt werden soll"
+} else {
+variableName = azzt.value;
+}
+System.Gadget.Settings.write("azzt", variableName);
+variableName = color.value;
+System.Gadget.Settings.write("color", variableName);
+variableName = sprachwahl.value;
+System.Gadget.Settings.write("Sprache", variableName);
+variableName = groeße.value;
+System.Gadget.Settings.write("groeße", variableName);
+variableName = gmt.value;
+System.Gadget.Settings.write("zeitzone", variableName);
+event.cancel = false;
+}
+</script>
+</head>
+<Body onLoad="initskinner();" onclick="gmrt()">
+<div id="ccscc" style="visibility:hidden;position:absolute; height:1; width:1; top:50; left:50;">
+<table width="200" height="150" bgcolor="red"><tr><td>
+<table width="195" height="145" bgcolor="white"><tr><td align="center" valign="middle">
+
+<!--*****EDIT THIS MESSAGE*****-->
+
+Bitte schließen sie die Optionen, und öffnen sie diese wieder, um die Sprachdatei zu laden!<br><br>
+Please close the Options and open them again, to load the Language-file!
+
+<!--*****EDIT THE ABOVE MESSAGE*****-->
+</td></tr></table></td></tr></table>
+</div>
+<div style="z-index:2; ">
+<img src="setting/design.png" onclick="load1()" onmouseover="this.src = 'setting/design2.png'" onmouseout="this.src = 'setting/design.png'" onmouseup="this.src = 'setting/design2.png'" onmousedown="this.src = 'setting/design3.png'"><img src="setting/einstellungen.png" onclick="load2()" onmouseover="this.src = 'setting/einstellungen2.png'" onmouseout="this.src = 'setting/einstellungen.png'" onmouseup="this.src = 'setting/einstellungen2.png'" onmousedown="this.src = 'setting/einstellungen3.png'"><img src="setting/info.png" onclick="load3()" onmouseover="this.src = 'setting/info2.png'" onmouseout="this.src = 'setting/info.png'" onmouseup="this.src = 'setting/info2.png'" onmousedown="this.src = 'setting/info3.png'"><br>
+<div id="1">
+<table cellspacing="0">
+<tr><td class="lol" style="background-image:url('setting/bg.png'); height: 30px; border-bottom: 0px;"><img src="setting/eer/Design.png"></td></tr>
+<tr><td class="lol" style="background-image:url('setting/bgg.png'); height: 210px;">
+<br>
+<center><img onclick="zu()" onmouseup="document.Bild.src='./images/z2.png';" onMouseOver="document.Bild.src='./images/z2.png';" onmousedown="document.Bild.src='./images/z1.png';" onMouseOut="document.Bild.src='./images/z.png';" name="Bild" src="./images/z.png"></a>&nbsp;<img id="bg" src="./bg/bg1.png" width="93" height="50">&nbsp;<img id="z" onMouseOver="document.Bild2.src='./images/f2.png';" name="Bild2" onmousedown="document.Bild2.src='./images/f1.png';" onMouseOut="document.Bild2.src='./images/f.png';" onmouseup="document.Bild2.src='./images/f2.png';" onclick="f()" src="./images/f.png"></center>
+	<table CELLSPACING="2" border="1" align="center">
+	<tr>
+	<td><a onclick="sprung(1)"><img src="img/1.png" style="cursor: hand;" alt="Schwarz (Vista)" title="Schwarz (Vista)" border="1" height="19" width="19"></td>
+	<td><a onclick="sprung(2)"><img src="img/2.png" style="cursor: hand;" alt="Grün (Vista)" title="Grün (Vista)" border="1" height="19" width="19"></td>
+	<td><a onclick="sprung(3)"><img src="img/3.png" style="cursor: hand;" alt="Blau (Vista)" title="Blau (Vista)" border="1" height="19" width="19"></td>
+	<td><a onclick="sprung(4)"><img src="img/4.png" style="cursor: hand;" alt="Orange (Vista)" title="Orange (Vista)" border="1" height="19" width="19"></td>
+	<td><a onclick="sprung(5)"><img src="img/5.png" style="cursor: hand;" alt="Rot (Vista)" title="Rot (Vista)" border="1" height="19" width="19"></td>
+	<td><a onclick="sprung(6)"><img src="img/6.png" style="cursor: hand;" alt="Minze (Vista)" title="Minze (Vista)" border="1" height="19" width="19"></td>
+	<td><a onclick="sprung(7)"><img src="img/7.png" style="cursor: hand;" alt="Pink (Vista)" title="Pink (Vista)" border="1" height="19" width="19"></td>
+	<td><a onclick="sprung(8)"><img src="img/8.png" style="cursor: hand;" alt="Gelb (Vista)" title="Gelb (Vista)" border="1" height="19" width="19"></td>
+    <td><a onclick="sprung(9)"><img src="img/9.png" style="cursor: hand;" alt="Lila (Vista)" title="Lila (Vista)" border="1" height="19" width="19"></td>
+	<td><a onclick="sprung(10)"><img src="img/10.png" style="cursor: hand;" alt="Vista Ultimate" title="Vista Ultimate" border="1" height="19" width="19"></td>
+	</tr>
+	<tr>
+	<td><a onclick="sprung(11)"><img src="img/11.png" style="cursor: hand;" alt="Schwarz" title="Schwarz" border="1" height="19" width="19"></td>
+	<td><a onclick="sprung(12)"><img src="img/12.png" style="cursor: hand;" alt="Grün" title="Grün" border="1" height="19" width="19"></td>
+	<td><a onclick="sprung(13)"><img src="img/13.png" style="cursor: hand;" alt="Blau" title="Blau" border="1" height="19" width="19"></td>
+	<td><a onclick="sprung(14)"><img src="img/14.png" style="cursor: hand;" alt="Orange" title="Orange" border="1" height="19" width="19"></td>
+	<td><a onclick="sprung(15)"><img src="img/15.png" style="cursor: hand;" alt="Rot" title="Rot" border="1" height="19" width="19"></td>
+	<td><a onclick="sprung(16)"><img src="img/16.png" style="cursor: hand;" alt="Minze" title="Minze" border="1" height="19" width="19"></td>
+	<td><a onclick="sprung(17)"><img src="img/17.png" style="cursor: hand;" alt="Pink" title="Pink" border="1" height="19" width="19"></td>
+	<td><a onclick="sprung(18)"><img src="img/18.png" style="cursor: hand;" alt="Vista Blue" title="Eigener Hexadezimalwert" border="1" height="19" width="19"></td>
+    <td><a onclick="sprung(19)"><img src="img/19.png" style="cursor: hand;" alt="Vista Red" title="Eigener Hexadezimalwert" border="1" height="19" width="19"></td>
+	<td><a onclick="sprung(20)"><img src="img/20.png" style="cursor: hand;" alt="Vista Green" title="Eigener Hexadezimalwert" border="1" height="19" width="19"></td>
+	</tr>
+	</table>
+	<center>
+	<font style="font-size:9px;">
+	<script>document.write(textfarbe);</script>: 	
+	<select name="color" id="color" style="font-size:9px;" size="1">
+      <option value="0" style="background-color:wight;"><script>document.write(weiß);</script></option>
+      <option value="1" style="background-color:red;"><script>document.write(rot);</script></option>
+      <option value="2" style="background-color:green;"><script>document.write(grün);</script></option>
+      <option value="3" style="background-color:yellow;"><script>document.write(gelb);</script></option>
+      <option value="4" style="background-color:silver;"><script>document.write(schwarz);</script></option>
+	</select>
+	<script>document.write(textgroße);</script>: 	
+	<select name="groeße" id="groeße" style="font-size:9px;" size="1">
+      <option value="-1">90%</option>
+      <option value="0" selected>100%</option>
+      <option value="1">110%</option>
+      <option value="2">120%</option>
+      <option value="3">130%</option>
+	</select><br>
+	<script>document.write(spracheee);</script>: <select onchange="document.getElementById('ccscc').style.visibility='visible';" id="sprachwahl" style="font-size:9px;">
+<script>
+ausgabe = "";
+for (var i = 0; i <= Sprachen-1; i++)
+{
+ausgabe=ausgabe+"<option value=\'"+sprache[i].substring(0,sprache[i].length-1)+"\'>"+sprache[i]+"</option>"
+}
+document.write(ausgabe);
+</script>
+</select>
+</font>
+	<br><br>
+	
+<span style='font-size:9px;color:red;'><script>document.write(quick);</script></span>
+	</center>
+</td></tr>
+</table>
+</div>
+<div id="2" style="display: none;">
+<div  id="4">
+<table cellspacing="0">
+<tr><td class="lol" style="background-image:url('setting/bg.png'); height: 25px; border-bottom: 0px;">
+<img src="setting/eer/Einstellungen2.png" onclick="load4()" onmouseover="this.src = 'setting/eer/Einstellungen2.png'" onmouseout="this.src = 'setting/eer/Einstellungen2.png'" onmouseup="this.src = 'setting/eer/Einstellungen2.png'" onmousedown="this.src = 'setting/eer/Einstellungen3.png'">
+<img src="setting/eer/wecker.png" onclick="load5()" onmouseover="this.src = 'setting/eer/wecker2.png'" onmouseout="this.src = 'setting/eer/wecker.png'" onmouseup="this.src = 'setting/eer/wecker2.png'" onmousedown="this.src = 'setting/eer/wecker3.png'">
+</td></tr>
+<tr><td class="lol" style="background-image:url('setting/bgg.png'); font-size: 12px; height: 205px;">
+
+<div id="feld">
+<input style="font-size:9px;" type=checkbox name="showsec" id='showsec'>
+		<label for="showsec"><script>document.write(sean);</script></label><br>
+<input style="font-size:9px;" type=checkbox id='showsecklein'>
+		<label for="showsecklein"><script>document.write(alta);</script></label><br>
+<input style="font-size:9px;" type=checkbox id='zvv'>
+		<label for="zvv"><script>document.write(vs12);</script></label><br>
+<input style="font-size:9px;" type=checkbox id='anas'>
+		<label for="anas"><script>document.write(updates);</script></label><br>
+<input style="font-size:9px;" type=checkbox id='datealter'>
+		<label for="datealter"><script>document.write(alta2)</script></label><br>
+<input style="font-size:9px;" type=checkbox id='showdate'>
+		<label for="showdate"><script>document.write(nodata)</script></label>
+	<br>&nbsp;&nbsp;<script>document.write(timeline)</script>: 
+	<select style="font-size:9px;" name="gmt" id="gmt" size="1">
+      <option value="12#0">GMT +12</option>
+      <option value="11#0">GMT +11</option>
+      <option value="10#30">GMT +10,5</option>	  
+      <option value="10#0">GMT +10</option>
+      <option value="9#30">GMT +9,5</option>
+      <option value="9#0">GMT +9</option>
+      <option value="8#0">GMT +8</option>
+      <option value="7#0">GMT +7</option>
+      <option value="6#0">GMT +6</option>
+      <option value="5#45">GMT +5,75</option>
+      <option value="5#30">GMT +5,5</option>
+      <option value="5#0">GMT +5</option>
+      <option value="4#0">GMT +4</option>
+      <option value="3#30">GMT +3,5</option>
+      <option value="3#0">GMT +3</option>
+      <option value="2#0">GMT +2</option>
+      <option value="1#0">GMT +1</option>
+      <option value="0#0">GMT 0</option>
+      <option value="-1#0">GMT-1</option>
+      <option value="-2#0">GMT-2</option>
+      <option value="-3#0">GMT-3</option>
+      <option value="-3#30">GMT-3,5</option>
+      <option value="-4#0">GMT-4</option>
+      <option value="-5#0">GMT-5</option>
+      <option value="-6#0">GMT-6</option>
+      <option value="-7#0">GMT-7</option>
+      <option value="-8#0">GMT-8</option>
+      <option value="-9#0">GMT-9</option>
+      <option value="-10#0">GMT-10</option>
+      <option value="-11#0">GMT-11</option>
+      <option value="-12#0">GMT-12</option>
+    </select>
+	<br>
+<input style="font-size:9px;" type=checkbox onclick='showtz()' id='showtzz'><label for="showtzz"><script>document.write(txtanstelle)</script></label>
+<div id="6" style="display : none;">&nbsp;&nbsp;<input size='45' style='font-size:9px;' type='text' id='azzt' value='Text der angezeigt werden soll'></div>
+</div>
+</td></tr>
+</table>
+</div>
+<div id="5" style="display: none;" >
+<table cellspacing="0">
+<tr><td class="lol" style="background-image:url('setting/bg.png'); height: 25px; border-bottom: 0px;">
+<img src="setting/eer/Einstellungen.png" onclick="load4()" onmouseover="this.src = 'setting/eer/Einstellungen2.png'" onmouseout="this.src = 'setting/eer/Einstellungen.png'" onmouseup="this.src = 'setting/eer/Einstellungen2.png'" onmousedown="this.src = 'setting/eer/Einstellungen3.png'">
+<img src="setting/eer/wecker2.png" onclick="load5()" onmouseover="this.src = 'setting/eer/wecker2.png'" onmouseout="this.src = 'setting/eer/wecker2.png'" onmouseup="this.src = 'setting/eer/wecker2.png'" onmousedown="this.src = 'setting/eer/wecker3.png'">
+</td></tr>
+<tr><td class="lol" style="background-image:url('setting/bgg.png'); height: 205px;">
+<font size="-1">
+<input type=checkbox id='wecker' style="font-size:9px;">
+		<label for="wecker"><script>document.write(wa)</script></label><br>
+		<script>document.write(wecka)</script><br>
+<input type=checkbox id='weckerevv' style="font-size:9px;"><label for="weckerevv"><script>document.write(weckerev)</script>	</label>
+<br>		
+<input type=checkbox id='setd' style="font-size:9px;"><label for="setd"><script>document.write(ssetd)</script></label>
+<br>
+<input type=checkbox id='shutdown'>
+		<label for="shutdown"><script>document.write(ha)</script></label><br>
+			<script>document.write(hera)</script><br>
+<input type=checkbox style="font-size:9px;" id='ohne'><label for="ohne"><script>document.write(ohnen)</script></label><br>
+<input type=checkbox style="font-size:9px;" id='jthf'><label for="jthf"><script>document.write(jjthf)</script></label><br>
+</font>
+<span style='font-size:11px;color:red;'><script>document.write(quick)</script></span>
+</td></tr>
+</table>
+</div>
+</div>
+<div id="3" style="display: none;">
+<table cellspacing="0">
+<tr><td class="lol" style="background-image:url('setting/bg.png'); height: 30px; border-bottom: 0px;"><img src="setting/eer/Info.png"></td></tr>
+<tr><td class="lol" style="background-image:url('setting/bgg.png'); height: 210px;">
+
+<img src="./images/logo.png" style="float: left; margin-left: 5px; margin-top: 5px;" height="100" width="100">Digital Uhr<br>Version 2.3.1<br>Copyright by schnawel007<br>
+<br>
+<font size="-2">Weitere Gadgets finden sie auf meiner Homepage.
+Alle Grafiken und Quelltext copyright by <a href="javascript:zeit('http://schnawel007.bplaced.net')">schnawel007</a><br>
+Language files:<br>
+<img alt="" src="img/deutsch.jpg">Deutsch by me<br>
+<img alt="" src="img/english.gif">English by me<br>
+<img alt="" src="img/italian.png">Italian by Giovanni Boschini<br></font>
+</td></tr>
+</table>
+</div>
+</div>
+<font size="-1">Digital Uhr 2.3.1 | Copyright by <a href="javascript:zeit('http://schnawel007.bplaced.net')">schnawel007</a></font>
+
+</body>
+</html>

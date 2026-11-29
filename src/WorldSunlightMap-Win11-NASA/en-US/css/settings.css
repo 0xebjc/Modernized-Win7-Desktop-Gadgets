@@ -1,0 +1,33 @@
+body
+{
+	width: 260px;
+	height: 300px;
+	margin: 0px;
+	padding: 0px;
+	font-size: 12px;
+	font-family: Segoe UI, Tahoma, sans-serif;
+}
+.titleHeader
+{
+	font-size: 12px;
+	font-family: Segoe UI, Tahoma, sans-serif;
+	padding-top: 7px;
+}
+.field
+{
+	padding-top: 3px;
+}
+.normal
+{
+	font-size: 12px;
+}
+.hint
+{
+	font-size: 11px;
+	color: #555555;
+	padding-top: 3px;
+}
+select, input
+{
+	font-size: 12px;
+}

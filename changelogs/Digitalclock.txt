@@ -19,7 +19,8 @@ Fixed
   that way earlier is also read correctly now.
 - Colour tooltips on the Design tab were fixed German text (three of them
   wrong: "Eigener Hexadezimalwert"). Now from setting_<language>.js
-  (farbnamen).
+  (farbnamen). Names corrected: Cyan (was Minze/mint), Ultimate
+  Black/Blue/Red/Green (were Vista Ultimate, Vista Blue/Red/Green).
 - English texts: spelling and wording (White, hours, minutes, alarm time,
   ...); two status texts said "activated" for "deactivated"; short day name
   "So" -> "Su".

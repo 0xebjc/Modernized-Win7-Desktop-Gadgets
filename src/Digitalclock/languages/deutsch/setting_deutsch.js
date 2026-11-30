@@ -35,4 +35,4 @@ infocopy="Alle Grafiken und Quelltext copyright by";
 infolang="Sprachdateien";
 infobyme="von mir";
 infoby="von";
-farbnamen = new Array("Schwarz (Vista)", "Grün (Vista)", "Blau (Vista)", "Orange (Vista)", "Rot (Vista)", "Minze (Vista)", "Pink (Vista)", "Gelb (Vista)", "Lila (Vista)", "Vista Ultimate", "Schwarz", "Grün", "Blau", "Orange", "Rot", "Minze", "Pink", "Vista Blue", "Vista Red", "Vista Green");
+farbnamen = new Array("Schwarz (Vista)", "Grün (Vista)", "Blau (Vista)", "Orange (Vista)", "Rot (Vista)", "Cyan (Vista)", "Pink (Vista)", "Gelb (Vista)", "Lila (Vista)", "Ultimate Schwarz", "Schwarz", "Grün", "Blau", "Orange", "Rot", "Cyan", "Pink", "Ultimate Blau", "Ultimate Rot", "Ultimate Grün");

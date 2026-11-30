@@ -33,4 +33,4 @@ infocopy="All graphics and source code copyright by";
 infolang="Language files";
 infobyme="by me";
 infoby="by";
-farbnamen = new Array("Black (Vista)", "Green (Vista)", "Blue (Vista)", "Orange (Vista)", "Red (Vista)", "Mint (Vista)", "Pink (Vista)", "Yellow (Vista)", "Purple (Vista)", "Vista Ultimate", "Black", "Green", "Blue", "Orange", "Red", "Mint", "Pink", "Vista Blue", "Vista Red", "Vista Green");
+farbnamen = new Array("Black (Vista)", "Green (Vista)", "Blue (Vista)", "Orange (Vista)", "Red (Vista)", "Cyan (Vista)", "Pink (Vista)", "Yellow (Vista)", "Purple (Vista)", "Ultimate Black", "Black", "Green", "Blue", "Orange", "Red", "Cyan", "Pink", "Ultimate Blue", "Ultimate Red", "Ultimate Green");

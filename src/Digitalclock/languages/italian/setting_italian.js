@@ -33,4 +33,4 @@ infocopy="Tutta la grafica e il codice sorgente: copyright by";
 infolang="File di lingua";
 infobyme="dell'autore";
 infoby="di";
-farbnamen = new Array("Nero (Vista)", "Verde (Vista)", "Blu (Vista)", "Arancione (Vista)", "Rosso (Vista)", "Menta (Vista)", "Rosa (Vista)", "Giallo (Vista)", "Viola (Vista)", "Vista Ultimate", "Nero", "Verde", "Blu", "Arancione", "Rosso", "Menta", "Rosa", "Vista Blue", "Vista Red", "Vista Green");
+farbnamen = new Array("Nero (Vista)", "Verde (Vista)", "Blu (Vista)", "Arancione (Vista)", "Rosso (Vista)", "Ciano (Vista)", "Rosa (Vista)", "Giallo (Vista)", "Viola (Vista)", "Ultimate Nero", "Nero", "Verde", "Blu", "Arancione", "Rosso", "Ciano", "Rosa", "Ultimate Blu", "Ultimate Rosso", "Ultimate Verde");

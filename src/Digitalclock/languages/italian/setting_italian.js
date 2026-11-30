@@ -26,3 +26,11 @@ hera = "Spegni computer alle  <input style=\"font-size:9px;\" id=\"down1\" value
 weckerev="Allarme giornaliero";
 ssetd="Mostra la data se l'allarme o lo spegnimento automatico sono attivi!";
 jjthf="Spegnere il computer ogni giorno?";
+infoname="Orologio digitale";
+infoversion="Versione";
+infomore="Altri gadget sono disponibili sulla mia homepage.";
+infocopy="Tutta la grafica e il codice sorgente: copyright by";
+infolang="File di lingua";
+infobyme="dell'autore";
+infoby="di";
+farbnamen = new Array("Nero (Vista)", "Verde (Vista)", "Blu (Vista)", "Arancione (Vista)", "Rosso (Vista)", "Menta (Vista)", "Rosa (Vista)", "Giallo (Vista)", "Viola (Vista)", "Vista Ultimate", "Nero", "Verde", "Blu", "Arancione", "Rosso", "Menta", "Rosa", "Vista Blue", "Vista Red", "Vista Green");

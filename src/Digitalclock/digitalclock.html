@@ -190,7 +190,9 @@ SettingsClosed()
 	gmtHours = gmtHours.replace("25", "15")
 	gmtHours = gmtHours.replace("#5", "#30")
 	gmtHours = gmtHours.replace("75", "45")
-	if(gmtHours.length<2)
+	// Fix 2026-11-30: was "length<2", which left "-8", "10" etc. without the
+	// minutes part, so a new clock showed no minutes and no date.
+	if(gmtHours.indexOf("#")<0)
 	{
 	gmtHours=gmtHours+"#0";
 	}
@@ -221,6 +223,7 @@ SettingsClosed()
 	var Unterschied = jetzt.getTimezoneOffset() / 60;
 	zwischen = Math.floor(Unterschied);
 	zwischen2 = (Unterschied-zwischen)*60
+	if(zeitzz.length<2) zeitzz[1]=0;
 	zeitz1= zeitzz[0]*1 + zwischen;
 	zeitz2= zeitzz[1]*1 + zwischen2;
 	}

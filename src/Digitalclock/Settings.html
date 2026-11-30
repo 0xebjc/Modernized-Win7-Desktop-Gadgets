@@ -30,7 +30,7 @@ gmtHours = gmtHours.replace(".", "#");
 gmtHours = gmtHours.replace("25", "15")
 gmtHours = gmtHours.replace("#5", "#30")
 gmtHours = gmtHours.replace("75", "45")
-if(gmtHours.length<2)
+if(gmtHours.indexOf("#")<0)
 {
 gmtHours=gmtHours+"#0";
 }
@@ -203,7 +203,11 @@ down2.value=currentText;
 
 var currentText = System.Gadget.Settings.read("zeitzone");
 if(currentText!=null)
+{
+currentText=currentText+"";
+if(currentText!="" && currentText.indexOf("#")<0) currentText=currentText+"#0";
 gmt.value=currentText;
+}
 
 var currentText = System.Gadget.Settings.read("color");
 if(currentText!=null)
@@ -402,30 +406,37 @@ Please close the Options and open them again, to load the Language-file!
 <center><img onclick="zu()" onmouseup="document.Bild.src='./images/z2.png';" onMouseOver="document.Bild.src='./images/z2.png';" onmousedown="document.Bild.src='./images/z1.png';" onMouseOut="document.Bild.src='./images/z.png';" name="Bild" src="./images/z.png"></a>&nbsp;<img id="bg" src="./bg/bg1.png" width="93" height="50">&nbsp;<img id="z" onMouseOver="document.Bild2.src='./images/f2.png';" name="Bild2" onmousedown="document.Bild2.src='./images/f1.png';" onMouseOut="document.Bild2.src='./images/f.png';" onmouseup="document.Bild2.src='./images/f2.png';" onclick="f()" src="./images/f.png"></center>
 	<table CELLSPACING="2" border="1" align="center">
 	<tr>
-	<td><a onclick="sprung(1)"><img src="img/1.png" style="cursor: hand;" alt="Schwarz (Vista)" title="Schwarz (Vista)" border="1" height="19" width="19"></td>
-	<td><a onclick="sprung(2)"><img src="img/2.png" style="cursor: hand;" alt="Grün (Vista)" title="Grün (Vista)" border="1" height="19" width="19"></td>
-	<td><a onclick="sprung(3)"><img src="img/3.png" style="cursor: hand;" alt="Blau (Vista)" title="Blau (Vista)" border="1" height="19" width="19"></td>
-	<td><a onclick="sprung(4)"><img src="img/4.png" style="cursor: hand;" alt="Orange (Vista)" title="Orange (Vista)" border="1" height="19" width="19"></td>
-	<td><a onclick="sprung(5)"><img src="img/5.png" style="cursor: hand;" alt="Rot (Vista)" title="Rot (Vista)" border="1" height="19" width="19"></td>
-	<td><a onclick="sprung(6)"><img src="img/6.png" style="cursor: hand;" alt="Minze (Vista)" title="Minze (Vista)" border="1" height="19" width="19"></td>
-	<td><a onclick="sprung(7)"><img src="img/7.png" style="cursor: hand;" alt="Pink (Vista)" title="Pink (Vista)" border="1" height="19" width="19"></td>
-	<td><a onclick="sprung(8)"><img src="img/8.png" style="cursor: hand;" alt="Gelb (Vista)" title="Gelb (Vista)" border="1" height="19" width="19"></td>
-    <td><a onclick="sprung(9)"><img src="img/9.png" style="cursor: hand;" alt="Lila (Vista)" title="Lila (Vista)" border="1" height="19" width="19"></td>
-	<td><a onclick="sprung(10)"><img src="img/10.png" style="cursor: hand;" alt="Vista Ultimate" title="Vista Ultimate" border="1" height="19" width="19"></td>
+	<td><a onclick="sprung(1)"><img src="img/1.png" id="farbe1" style="cursor: hand;" border="1" height="19" width="19"></td>
+	<td><a onclick="sprung(2)"><img src="img/2.png" id="farbe2" style="cursor: hand;" border="1" height="19" width="19"></td>
+	<td><a onclick="sprung(3)"><img src="img/3.png" id="farbe3" style="cursor: hand;" border="1" height="19" width="19"></td>
+	<td><a onclick="sprung(4)"><img src="img/4.png" id="farbe4" style="cursor: hand;" border="1" height="19" width="19"></td>
+	<td><a onclick="sprung(5)"><img src="img/5.png" id="farbe5" style="cursor: hand;" border="1" height="19" width="19"></td>
+	<td><a onclick="sprung(6)"><img src="img/6.png" id="farbe6" style="cursor: hand;" border="1" height="19" width="19"></td>
+	<td><a onclick="sprung(7)"><img src="img/7.png" id="farbe7" style="cursor: hand;" border="1" height="19" width="19"></td>
+	<td><a onclick="sprung(8)"><img src="img/8.png" id="farbe8" style="cursor: hand;" border="1" height="19" width="19"></td>
+    <td><a onclick="sprung(9)"><img src="img/9.png" id="farbe9" style="cursor: hand;" border="1" height="19" width="19"></td>
+	<td><a onclick="sprung(10)"><img src="img/10.png" id="farbe10" style="cursor: hand;" border="1" height="19" width="19"></td>
 	</tr>
 	<tr>
-	<td><a onclick="sprung(11)"><img src="img/11.png" style="cursor: hand;" alt="Schwarz" title="Schwarz" border="1" height="19" width="19"></td>
-	<td><a onclick="sprung(12)"><img src="img/12.png" style="cursor: hand;" alt="Grün" title="Grün" border="1" height="19" width="19"></td>
-	<td><a onclick="sprung(13)"><img src="img/13.png" style="cursor: hand;" alt="Blau" title="Blau" border="1" height="19" width="19"></td>
-	<td><a onclick="sprung(14)"><img src="img/14.png" style="cursor: hand;" alt="Orange" title="Orange" border="1" height="19" width="19"></td>
-	<td><a onclick="sprung(15)"><img src="img/15.png" style="cursor: hand;" alt="Rot" title="Rot" border="1" height="19" width="19"></td>
-	<td><a onclick="sprung(16)"><img src="img/16.png" style="cursor: hand;" alt="Minze" title="Minze" border="1" height="19" width="19"></td>
-	<td><a onclick="sprung(17)"><img src="img/17.png" style="cursor: hand;" alt="Pink" title="Pink" border="1" height="19" width="19"></td>
-	<td><a onclick="sprung(18)"><img src="img/18.png" style="cursor: hand;" alt="Vista Blue" title="Eigener Hexadezimalwert" border="1" height="19" width="19"></td>
-    <td><a onclick="sprung(19)"><img src="img/19.png" style="cursor: hand;" alt="Vista Red" title="Eigener Hexadezimalwert" border="1" height="19" width="19"></td>
-	<td><a onclick="sprung(20)"><img src="img/20.png" style="cursor: hand;" alt="Vista Green" title="Eigener Hexadezimalwert" border="1" height="19" width="19"></td>
+	<td><a onclick="sprung(11)"><img src="img/11.png" id="farbe11" style="cursor: hand;" border="1" height="19" width="19"></td>
+	<td><a onclick="sprung(12)"><img src="img/12.png" id="farbe12" style="cursor: hand;" border="1" height="19" width="19"></td>
+	<td><a onclick="sprung(13)"><img src="img/13.png" id="farbe13" style="cursor: hand;" border="1" height="19" width="19"></td>
+	<td><a onclick="sprung(14)"><img src="img/14.png" id="farbe14" style="cursor: hand;" border="1" height="19" width="19"></td>
+	<td><a onclick="sprung(15)"><img src="img/15.png" id="farbe15" style="cursor: hand;" border="1" height="19" width="19"></td>
+	<td><a onclick="sprung(16)"><img src="img/16.png" id="farbe16" style="cursor: hand;" border="1" height="19" width="19"></td>
+	<td><a onclick="sprung(17)"><img src="img/17.png" id="farbe17" style="cursor: hand;" border="1" height="19" width="19"></td>
+	<td><a onclick="sprung(18)"><img src="img/18.png" id="farbe18" style="cursor: hand;" border="1" height="19" width="19"></td>
+    <td><a onclick="sprung(19)"><img src="img/19.png" id="farbe19" style="cursor: hand;" border="1" height="19" width="19"></td>
+	<td><a onclick="sprung(20)"><img src="img/20.png" id="farbe20" style="cursor: hand;" border="1" height="19" width="19"></td>
 	</tr>
 	</table>
+	<script>
+	for (var i = 1; i <= 20; i++)
+	{
+	document.getElementById("farbe"+i).title = farbnamen[i-1];
+	document.getElementById("farbe"+i).alt = farbnamen[i-1];
+	}
+	</script>
 	<center>
 	<font style="font-size:9px;">
 	<script>document.write(textfarbe);</script>: 	
@@ -556,19 +567,19 @@ document.write(ausgabe);
 <tr><td class="lol" style="background-image:url('setting/bg.png'); height: 30px; border-bottom: 0px;"><img src="setting/eer/Info.png"></td></tr>
 <tr><td class="lol" style="background-image:url('setting/bgg.png'); height: 210px;">
 
-<img src="./images/logo.png" style="float: left; margin-left: 5px; margin-top: 5px;" height="100" width="100">Digital Uhr<br>Version 2.3.1<br>Copyright by schnawel007<br>
+<img src="./images/logo.png" style="float: left; margin-left: 5px; margin-top: 5px;" height="100" width="100"><script>document.write(infoname)</script><br><script>document.write(infoversion)</script> 2.3.2<br>Copyright by schnawel007<br>
 <br>
-<font size="-2">Weitere Gadgets finden sie auf meiner Homepage.
-Alle Grafiken und Quelltext copyright by <a href="javascript:zeit('http://schnawel007.bplaced.net')">schnawel007</a><br>
-Language files:<br>
-<img alt="" src="img/deutsch.jpg">Deutsch by me<br>
-<img alt="" src="img/english.gif">English by me<br>
-<img alt="" src="img/italian.png">Italian by Giovanni Boschini<br></font>
+<font size="-2"><script>document.write(infomore)</script>
+<script>document.write(infocopy)</script> <a href="javascript:zeit('http://schnawel007.bplaced.net')">schnawel007</a><br>
+<script>document.write(infolang)</script>:<br>
+<img alt="" src="img/deutsch.jpg">Deutsch <script>document.write(infobyme)</script><br>
+<img alt="" src="img/english.gif">English <script>document.write(infobyme)</script><br>
+<img alt="" src="img/italian.png">Italiano <script>document.write(infoby)</script> Giovanni Boschini<br></font>
 </td></tr>
 </table>
 </div>
 </div>
-<font size="-1">Digital Uhr 2.3.1 | Copyright by <a href="javascript:zeit('http://schnawel007.bplaced.net')">schnawel007</a></font>
+<font size="-1"><script>document.write(infoname)</script> 2.3.2 | Copyright by <a href="javascript:zeit('http://schnawel007.bplaced.net')">schnawel007</a></font>
 
 </body>
 </html>

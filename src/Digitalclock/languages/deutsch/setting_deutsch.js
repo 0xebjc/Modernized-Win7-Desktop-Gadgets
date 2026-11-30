@@ -28,3 +28,11 @@ hera = "Für <input style=\"font-size:9px;\" id=\"down1\" value=\"00\" style='fo
 weckerev="Jeden Tag wecken!";
 ssetd="Immer Datum anzeigen, auch wenn Wecker aktiv ist!";
 jjthf="Jeden Tag Herunterfahren";
+infoname="Digital Uhr";
+infoversion="Version";
+infomore="Weitere Gadgets finden sie auf meiner Homepage.";
+infocopy="Alle Grafiken und Quelltext copyright by";
+infolang="Sprachdateien";
+infobyme="von mir";
+infoby="von";
+farbnamen = new Array("Schwarz (Vista)", "Grün (Vista)", "Blau (Vista)", "Orange (Vista)", "Rot (Vista)", "Minze (Vista)", "Pink (Vista)", "Gelb (Vista)", "Lila (Vista)", "Vista Ultimate", "Schwarz", "Grün", "Blau", "Orange", "Rot", "Minze", "Pink", "Vista Blue", "Vista Red", "Vista Green");

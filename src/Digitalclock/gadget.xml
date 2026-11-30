@@ -2,7 +2,7 @@
 <gadget>
    <name>Digitalclock</name>
    <namespace><!--_locComment_text="{Locked}"-->DigiClock</namespace>
-   <version><!--_locComment_text="{Locked}"-->2.3.1</version>
+   <version><!--_locComment_text="{Locked}"-->2.3.2</version>
    <author name="schnawel007">
      <info url="schnawel007.bplaced.net" />
      <logo src="imagines/logo.png" />

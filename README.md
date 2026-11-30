@@ -77,30 +77,40 @@ repository; `build_sunlightmap_nasa.py` makes them from the NASA originals in
 
 ## Where to get gadgets and gadget hosts
 
-Windows 10 and 11 no longer include the gadget program. These restore it:
+Windows 10 and 11 no longer include the gadget program.
 
-- Desktop Gadgets Revived (Microsoft's original program, repackaged): https://gadgetsrevived.com/
-  - Winaero, the site that presents the project:
-    - Windows 7 Desktop Gadgets for Windows 11: https://winaero.com/windows-7-desktop-gadgets-for-windows-11
-    - Gadgets Revived, installer and gadget gallery: https://winaero.com/gadgets-revived-the-best-desktop-gadgets-package-gadgets-gallery
-  - Mirror of the installer at MajorGeeks: https://www.majorgeeks.com/files/details/desktop_gadgets_revived.html
-- 8GadgetPack / GadgetPack (the same program plus a helper and about 40 gadgets): https://gadgetpack.net/
+### Gadget hosts
 
-Gadget collections and authors:
+| Host | What it is | Links |
+|---|---|---|
+| Desktop Gadgets Revived | Microsoft's original gadget program, repackaged. Used for testing here. | [Site](https://gadgetsrevived.com/) · [MajorGeeks mirror](https://www.majorgeeks.com/files/details/desktop_gadgets_revived.html) |
+| 8GadgetPack / GadgetPack | The same program plus a helper and about 40 bundled gadgets | [Site](https://gadgetpack.net/) · [Change log](https://gadgetpack.net/changelog.html) |
 
-- Gadgets Revived gallery (over 900 gadgets, per Winaero): https://gadgetsrevived.com/
-- Win7Gadgets: http://win7gadgets.com/
-- Igor Bushyn's monitor gadgets (System Monitor II, Network Monitor II, Drives Monitor, GPU Monitor, Top Process Monitor): https://windows10gadgets.pro/
-- Mark Crossley (Earth Phase, Moon Phase II): http://www.wilmslowastro.com/
+Background from Winaero, the site that presents Desktop Gadgets Revived:
+[Desktop Gadgets for Windows 11](https://winaero.com/windows-7-desktop-gadgets-for-windows-11) ·
+[Installer and gadget gallery](https://winaero.com/gadgets-revived-the-best-desktop-gadgets-package-gadgets-gallery)
 
-NASA pictures used here:
+### Gadget collections and authors
 
-- Blue Marble Next Generation: https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/
-- Blue Marble collection: https://visibleearth.nasa.gov/collection/1484/blue-marble
-- Earth at Night: https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps
+| Source | What you find there |
+|---|---|
+| [Gadgets Revived gallery](https://gadgetsrevived.com/) | Over 900 gadgets, per Winaero |
+| [Win7Gadgets](http://win7gadgets.com/) | General gadget collection |
+| [Igor Bushyn](https://windows10gadgets.pro/) | System Monitor II, Network Monitor II, Drives Monitor, GPU Monitor, Top Process Monitor |
+| [Mark Crossley](http://www.wilmslowastro.com/) | Earth Phase, Moon Phase II (originals) |
 
-Gadgets run with full user rights and many old download sites are unmaintained.
-Install gadgets only from sources you trust.
+### NASA pictures used here
+
+| Pictures | Source |
+|---|---|
+| Monthly daytime maps | [Blue Marble Next Generation](https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/) |
+| Clouds | [Blue Marble collection](https://visibleearth.nasa.gov/collection/1484/blue-marble) |
+| City lights | [Earth at Night](https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps) |
+
+Full list with file names: [docs/sources.md](docs/sources.md).
+
+> Gadgets run with full user rights, and many old download sites are unmaintained.
+> Install gadgets only from sources you trust.
 
 ## Licence
 

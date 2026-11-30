@@ -175,14 +175,14 @@ def solar_picture(size, kind, step=0):
         rgba[..., 3] = glow * 235
         dark_moon((moon - d) / edge + 0.5, 0, 0, moon)
     elif kind == "ring":
-        moon, sun = 0.74, 0.86
+        moon, sun = 0.80, 0.93
         glow = np.clip(1 - (d - sun) / (1.0 - sun), 0, 1) ** 2
         rgba[..., :3] = (255, 150, 40)
         rgba[..., 3] = glow * 200
         put((sun - d) / edge + 0.5, (255, 230, 130))
         dark_moon((moon - d) / edge + 0.5, 0, 0, moon)
     else:
-        sun = 0.86
+        sun = 0.93
         covered = [0.20, 0.40, 0.60, 0.80, 0.95][step - 1]
         glow = np.clip(1 - (d - sun) / (1.0 - sun), 0, 1) ** 2
         rgba[..., :3] = (255, 170, 50)
@@ -225,7 +225,9 @@ def make_calendar_tints():
     # solar eclipses seen from here: a small picture of the Sun over the day's (dark) moon
     for name, kind, step in SOLAR_PICTURES:
         cell = Image.new("RGBA", (CAL_CELL, CAL_CELL), (0, 0, 0, 0))
-        cell.paste(solar_picture(CAL_MOON + 4, kind, step), (CAL_OFFSET[0] - 2, CAL_OFFSET[1] - 2))
+        # same size and place as the moon under it, so nothing is cut off at the cell's edge
+        # (until v1.8 it was 4 pixels larger and lost 2 pixels on the right and at the bottom)
+        cell.paste(solar_picture(CAL_MOON, kind, step), CAL_OFFSET)
         cell.save(os.path.join(out_dir, name + ".png"), optimize=True)
 
 

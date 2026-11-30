@@ -491,11 +491,11 @@ edit("MoonPhaseII.css", "utf-8-sig", [
 ])
 # ---- Version shown on the About tab and in the gadget gallery ----
 edit("gadget.xml", "utf-8", [
-    ("<version>1.6.0</version>", "<version>1.7.0</version>"),
+    ("<version>1.6.0</version>", "<version>1.8.0</version>"),
     ("<copyright>©2009 M Crossley</copyright>", "<copyright>©2009-2026 M Crossley</copyright>"),
 ])
 edit("setup.html", "utf-16", [
-    # "Version 1.6.0 - (c)2009" becomes "v1.7.0 - (c)2009-2026": the shorter "v" keeps the
+    # "Version 1.6.0 - (c)2009" becomes "v1.8.0 - (c)2009-2026": the shorter "v" keeps the
     # line from wrapping; the author's name and link after it are left exactly as they were
     ('Version <div id="divVersion" style="display: inline"></div>&nbsp;- ©2009 <a href=',
      'v<div id="divVersion" style="display: inline"></div>&nbsp;- ©2009-2026 <a href='),
@@ -622,5 +622,319 @@ edit("moon_phase_ii.js", "utf-8", [
 	gLastBoxSize = boxSize;
 """),
     ("var MIN_GADGET_BOX = 130;\n", "var MIN_GADGET_BOX = 130;\nvar gLastBoxSize = 0;\t\t//the box size set last time (see resizeImages)\n"),
+])
+# ---- v1.8.0: calendar info panel for special days ----
+# While the mouse is over a special day (lunar or solar eclipse seen from here,
+# blue moon, honey moon) the calendar's grid is covered by a panel that names
+# the day and gives its times (computer's local time, gadget's location). The
+# month name and the two arrows stay visible. The panel stays until the mouse
+# leaves it. The text comes from eclipse.js
+# (dayInfoHtml). The calendar is drawn by the gadget host as pictures, which
+# cannot notice the mouse, so every special day gets an invisible picture
+# element on top of it - the same kind of element as the two arrow buttons.
+import base64
+open(os.path.join(G, "graphics", "Clear.png"), "wb").write(base64.b64decode(
+    "iVBORw0KGgoAAAANSUhEUgAAAAQAAAAECAYAAACp8Z5+AAAADElEQVR4nGNgoBwAAABEAAHX40j9AAAAAElFTkSuQmCC"))
+edit("calendar.js", "ascii", [
+    ("""		this.Background.removeObjects();
+""", """		this.Background.removeObjects();
+		clearDayInfo();
+"""),
+    ("""		var specialMarks = specialDayMarks(System.Gadget.document.parentWindow.moons(dispYear), placeLat, placeLonEast);
+""", """		var specialDetails = specialDayDetails(System.Gadget.document.parentWindow.moons(dispYear), placeLat, placeLonEast);
+"""),
+    ("""					var specialMark = specialMarks[dayKey(stepDate)];
+					if (specialMark)
+						var oSpecial = this.Background.addImageObject("calendar/" + specialMark + ".png", iLeft, vTop);
+""", """					var specialDetail = specialDetails[dayKey(stepDate)];
+					if (specialDetail)
+					{
+						var oSpecial = this.Background.addImageObject("calendar/" + specialDetail.picture + ".png", iLeft, vTop);
+						//v1.8: info panel while the mouse is over this day
+						//the day's moon with its tint for the panel's heading, as in the data
+						//pages (those pictures exist near full and near new moon only)
+						var phase3 = imgName.substring(10, 13);
+						var fromPeak = (specialDetail.picture.substring(0, 4) == "sol_") ? Math.abs(phase3 - 180) : Math.min(+phase3, 360 - phase3);
+						var headMoon = (fromPeak <= 14) ? "calendar/c_" + specialDetail.picture + "_" + phase3 + ".png" : imgName;
+						addDayHover(iLeft, vTop, this.ImageWidth, this.ImageHeight, specialDetail, stepDate, placeLat, placeLonEast, headMoon);
+					}
+"""),
+    ("""function calendar_Initialize()
+""", """// ---- v1.8: info panel for special days ----
+var gDayInfoPanel = null;       //the panel, made the first time it is needed
+var gDayHoverAreas = [];        //the invisible mouse areas of the month on show
+var gDayInfoCache = {};         //dayKey -> panel text, so a day is worked out once
+
+//takes the mouse areas of the previous month away and hides the panel
+function clearDayInfo()
+{
+	for (var i = 0; i < gDayHoverAreas.length; i++)
+		document.body.removeChild(gDayHoverAreas[i]);
+	gDayHoverAreas = [];
+	gDayInfoCache = {};
+	hideDayInfo();
+}
+
+//puts an invisible mouse area over one day of the calendar
+function addDayHover(left, top, width, height, detail, day, lat, lonEast, headMoon)
+{
+	var theDay = new Date(day.getTime());
+	var area = document.createElement("img");
+	area.src = "graphics/Clear.png";
+	area.style.position = "absolute";
+	area.style.left = left + "px";
+	area.style.top = top + "px";
+	area.style.width = width + "px";
+	area.style.height = height + "px";
+	area.style.border = "0";
+	area.style.zIndex = 20;
+	area.onmouseover = function () { showDayInfo(detail, theDay, lat, lonEast, headMoon); };
+	document.body.appendChild(area);
+	gDayHoverAreas[gDayHoverAreas.length] = area;
+}
+
+function showDayInfo(detail, day, lat, lonEast, headMoon)
+{
+	if (!gDayInfoPanel)
+	{
+		//solid black over the day names and the grid, out to the frame; the month
+		//name and the arrows above it stay visible
+		var panel = document.createElement("div");
+		panel.style.position = "absolute";
+		panel.style.left = "5px";
+		panel.style.top = "26px";
+		panel.style.width = "198px";
+		panel.style.height = "191px";
+		panel.style.padding = "2px 8px";
+		panel.style.overflow = "hidden";
+		panel.style.backgroundColor = "#000000";
+		panel.style.color = "#DCDCDC";
+		panel.style.fontFamily = "Arial,Helvetica,sans-serif";
+		panel.style.fontSize = "xx-small";
+		panel.style.zIndex = 10;
+		panel.style.display = "none";
+		//once shown, the panel stays until the mouse leaves the panel itself
+		panel.onmouseleave = hideDayInfo;
+		document.body.appendChild(panel);
+		gDayInfoPanel = panel;
+	}
+	var key = dayKey(day);
+	if (!gDayInfoCache[key])
+		gDayInfoCache[key] = dayInfoHtml(detail, day, lat, lonEast, LANG.Weekdays, LANG.Months, headMoon);
+	gDayInfoPanel.innerHTML = gDayInfoCache[key];
+	//the mouse areas are put away while the panel shows: the mouse is then over
+	//the panel, wherever in the grid the day was, and other special days under
+	//the panel cannot switch its text
+	setDayHoverAreas("none");
+	gDayInfoPanel.style.display = "block";
+}
+
+function hideDayInfo()
+{
+	if (gDayInfoPanel)
+		gDayInfoPanel.style.display = "none";
+	setDayHoverAreas("");
+}
+
+function setDayHoverAreas(display)
+{
+	for (var i = 0; i < gDayHoverAreas.length; i++)
+		gDayHoverAreas[i].style.display = display;
+}
+
+function calendar_Initialize()
+"""),
+])
+# ---- v1.8.0: "go to month" ----
+# A calendar button left of the two arrows opens a small panel with a text
+# box: type a month and year (1/2029, 01 2029, 2029-01, Jan 2029, or just 2029
+# for the month on show in that year) and press Enter or Go. "Today" returns
+# to the current month. The button is the gadget's own calendar button picture
+# and changes under the mouse like the arrows. To make room for it the month
+# name is drawn a little smaller (15 instead of 18), so the longest names
+# ("September 2028") still end before the buttons.
+edit("calendar.js", "ascii", [
+    ("""		this.Background.addTextObject(LANG.Months[dispMonth] + " " + dispYear, "Arial", 18, "White", 5, 4);
+""", """		this.Background.addTextObject(LANG.Months[dispMonth] + " " + dispYear, "Arial", 15, "White", 5, 7);
+"""),
+    ("""	this.NextMonth = function()
+""", """	//v1.8: straight to a month (0-11) of a year
+	this.GoTo = function(month, year)
+	{
+		this.Date = new Date(year, month, 1);
+		this.MakeCalendar(month, year);
+	}
+
+	//v1.8: back to the month of today (or of the date set in the gadget's settings)
+	this.Today = function()
+	{
+		this.Date = new Date(this.nowDate.getFullYear(), this.nowDate.getMonth(), 1);
+		this.MakeCalendar(this.Date.getMonth(), this.Date.getFullYear());
+	}
+
+	this.NextMonth = function()
+"""),
+    ("""function clearDayInfo()
+{
+""", """function clearDayInfo()
+{
+	hideGoto();
+"""),
+    ("""function calendar_Initialize()
+{
+	gCalendar = new Calendar(CalendarBackground);
+""", """// ---- v1.8: "go to month" ----
+var gGotoPanel = null;          //the panel, made the first time it is needed
+var YEAR_FIRST = 1583, YEAR_LAST = 2499;     //the range the gadget's own date setting accepts
+
+//the calendar button, left of the two arrows; made once
+function addGotoButton()
+{
+	var button = document.createElement("img");
+	button.src = "graphics/ButtonCalendar.png";
+	button.style.position = "absolute";
+	button.style.left = "139px";
+	button.style.top = "9px";
+	button.style.width = "20px";         //the picture is 25 x 25; shown at the arrows' size
+	button.style.height = "20px";
+	button.style.border = "0";
+	button.style.zIndex = 40;
+	button.onmouseover = function () { this.src = "graphics/ButtonCalendarPressed.png"; };
+	button.onmouseout = function () { this.src = "graphics/ButtonCalendar.png"; };
+	button.onmousedown = function () { if (gotoShown()) hideGoto(); else showGoto(); };
+	document.body.appendChild(button);
+}
+
+function gotoShown()
+{
+	return gGotoPanel !== null && gGotoPanel.style.display != "none";
+}
+
+function showGoto()
+{
+	hideDayInfo();
+	if (!gGotoPanel)
+	{
+		var panel = document.createElement("div");
+		panel.style.position = "absolute";
+		panel.style.left = "5px";
+		panel.style.top = "26px";
+		panel.style.width = "198px";
+		panel.style.height = "191px";
+		panel.style.padding = "6px 8px";
+		panel.style.overflow = "hidden";
+		panel.style.backgroundColor = "#000000";
+		panel.style.color = "#DCDCDC";
+		panel.style.fontFamily = "Arial,Helvetica,sans-serif";
+		panel.style.fontSize = "xx-small";
+		panel.style.zIndex = 30;         //above the special days' mouse areas
+		panel.style.display = "none";
+		var gap = "<div style='height:5px;font-size:1px;overflow:hidden'></div>";
+		var button = "font-family:Arial,Helvetica,sans-serif;font-size:11px;height:21px;";
+		panel.innerHTML = "<span style='color:#FFFFFF;font-size:x-small;font-weight:bold'>Go to month</span><br>" + gap
+			+ "Month and year<br>"
+			+ "<input type='text' id='gotoText' maxlength='16' onkeydown='gotoKey()' style='width:104px;height:21px;font-family:Arial,Helvetica,sans-serif;font-size:11px'> "
+			+ "<input type='button' value='Go' onclick='gotoGo()' style='" + button + "width:36px'><br>" + gap
+			+ "<span style='color:#A0A0A0'>1/2029 &nbsp; Jan 2029 &nbsp; 2029-01 &nbsp; 2029</span><br>"
+			+ "<div id='gotoError' style='color:#FF6A4A;height:26px'></div>"
+			+ "<input type='button' value='Today' onclick='gotoToday()' style='" + button + "width:60px'> "
+			+ "<input type='button' value='Cancel' onclick='hideGoto()' style='" + button + "width:60px'>";
+		document.body.appendChild(panel);
+		gGotoPanel = panel;
+	}
+	document.getElementById("gotoError").innerHTML = "";
+	document.getElementById("gotoText").value = (gCalendar.Date.getMonth() + 1) + "/" + gCalendar.Date.getFullYear();
+	gGotoPanel.style.display = "block";
+	try
+	{
+		document.getElementById("gotoText").focus();
+		document.getElementById("gotoText").select();
+	}
+	catch (e) { }
+}
+
+function hideGoto()
+{
+	if (gGotoPanel)
+		gGotoPanel.style.display = "none";
+}
+
+//Enter = go, Esc = cancel
+function gotoKey()
+{
+	if (event.keyCode == 13)
+	{
+		gotoGo();
+		return false;
+	}
+	if (event.keyCode == 27)
+		hideGoto();
+}
+
+function gotoToday()
+{
+	hideGoto();
+	gCalendar.Today();
+}
+
+function gotoGo()
+{
+	var target = gotoParse(document.getElementById("gotoText").value, gCalendar.Date.getMonth());
+	if (target === null)
+	{
+		document.getElementById("gotoError").innerHTML = "Not understood. Try 1/2029 or Jan 2029.";
+		return;
+	}
+	if (target.year < YEAR_FIRST || target.year > YEAR_LAST)
+	{
+		document.getElementById("gotoError").innerHTML = "Year must be " + YEAR_FIRST + " to " + YEAR_LAST + ".";
+		return;
+	}
+	hideGoto();
+	gCalendar.GoTo(target.month, target.year);
+}
+
+//Reads "1/2029", "01 2029", "1-2029", "2029-01", "2029/1", "Jan 2029",
+//"January, 2029", "2029 Jan" or "2029" (then: shownMonth of that year).
+//Returns { month: 0-11, year } or null.
+function gotoParse(text, shownMonth)
+{
+	var t = ("" + text).replace(/^\\s+|\\s+$/g, "");
+	var m;
+	if ((m = /^(\\d{4})$/.exec(t)) !== null)
+		return { month: shownMonth, year: +m[1] };
+	if ((m = /^(\\d{1,2})\\s*[\\/\\-\\.\\s]\\s*(\\d{4})$/.exec(t)) !== null)
+		return (+m[1] >= 1 && +m[1] <= 12) ? { month: +m[1] - 1, year: +m[2] } : null;
+	if ((m = /^(\\d{4})\\s*[\\/\\-\\.\\s]\\s*(\\d{1,2})$/.exec(t)) !== null)
+		return (+m[2] >= 1 && +m[2] <= 12) ? { month: +m[2] - 1, year: +m[1] } : null;
+	var name = null, year = 0;
+	if ((m = /^([^\\d\\s\\.,]+)\\.?\\s*,?\\s*(\\d{4})$/.exec(t)) !== null)
+	{
+		name = m[1];
+		year = +m[2];
+	}
+	else if ((m = /^(\\d{4})\\s*,?\\s*([^\\d\\s\\.,]+)\\.?$/.exec(t)) !== null)
+	{
+		name = m[2];
+		year = +m[1];
+	}
+	if (name === null || name.length < 3)
+		return null;
+	//month names: the gadget's language first, then English
+	var english = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+	var lists = [LANG.Months, english];
+	name = name.toLowerCase();
+	for (var l = 0; l < lists.length; l++)
+		for (var i = 0; i < 12; i++)
+			if (("" + lists[l][i]).toLowerCase().substring(0, name.length) == name)
+				return { month: i, year: year };
+	return null;
+}
+
+function calendar_Initialize()
+{
+	gCalendar = new Calendar(CalendarBackground);
+	addGotoButton();
+"""),
 ])
 print("code changes applied")

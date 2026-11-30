@@ -363,7 +363,21 @@ function dayKey(d)
 // All days are local days of the computer's time zone.
 function specialDayMarks(mfn, lat, lonEast)
 {
+	var details = specialDayDetails(mfn, lat, lonEast);
 	var marks = {};
+	for (var key in details)
+		marks[key] = details[key].picture;
+	return marks;
+}
+
+// The same days with what is needed to describe them (v1.8: calendar day info).
+// Returns an object: dayKey -> { picture, kind, ... }
+//   kind "lunar"   ecl = result of lunarEclipseNear
+//   kind "solar"   sole = result of solarEclipseNear, here = result of solarEclipseAt
+//   kind "blue" / "honey"   jdFull = Julian date (UT) of the full moon
+function specialDayDetails(mfn, lat, lonEast)
+{
+	var details = {};
 	var i, j;
 	for (i = 1; i < mfn.length; i += 2)
 	{
@@ -371,7 +385,8 @@ function specialDayMarks(mfn, lat, lonEast)
 		var ecl = lunarEclipseNear(mfn[i]);
 		if (ecl.type > 0 && lunarEclipseVisibleAt(ecl, lat, lonEast))
 		{
-			marks[dayKey(jdToDate(ecl.jdMax))] = (ecl.type == 2) ? "tint_blood" : "tint_partial";
+			details[dayKey(jdToDate(ecl.jdMax))] = { picture: (ecl.type == 2) ? "tint_blood" : "tint_partial",
+				kind: "lunar", ecl: ecl, monthIndex: full.getMonth() };
 			continue;
 		}
 		var second = false;
@@ -382,9 +397,9 @@ function specialDayMarks(mfn, lat, lonEast)
 				second = true;
 		}
 		if (second)
-			marks[dayKey(full)] = "tint_blue";
+			details[dayKey(full)] = { picture: "tint_blue", kind: "blue", jdFull: mfn[i], monthIndex: full.getMonth() };
 		else if (full.getMonth() == 5)
-			marks[dayKey(full)] = "tint_honey";
+			details[dayKey(full)] = { picture: "tint_honey", kind: "honey", jdFull: mfn[i], monthIndex: 5 };
 	}
 	for (i = 0; i < mfn.length; i += 2)
 	{
@@ -393,8 +408,207 @@ function specialDayMarks(mfn, lat, lonEast)
 		{
 			var here = solarEclipseAt(sole, lat, lonEast);
 			if (here.type > 0)
-				marks[dayKey(jdToDate(here.jdMax))] = solarPictureName(here.type, here.magnitude);
+				details[dayKey(jdToDate(here.jdMax))] = { picture: solarPictureName(here.type, here.magnitude),
+					kind: "solar", sole: sole, here: here };
 		}
 	}
-	return marks;
+	return details;
+}
+
+// ---------------------------------------------------------------- day info
+// v1.8: text for the calendar's info panel, shown while the mouse is over a
+// special day. Times are the computer's local time, for the gadget's location.
+
+// Julian date (UT) of a JavaScript Date
+function dateToJd(d)
+{
+	return d.getTime() / 86400000 + 2440587.5;
+}
+
+// Height of the Moon above the horizon in degrees at a Julian date (UT), from
+// the gadget's own Moon calculation (needs observer.js, moon.js, datetime.js).
+function moonHeightAt(jd, lat, lonEast)
+{
+	var d = jdToDate(jd);
+	var obs = new observatory(d.getFullYear(), d.getMonth() + 1, d.getDate(), d.getHours(), d.getMinutes(),
+		d.getSeconds(), d.getTimezoneOffset(), lat, lonEast);
+	return MoonPos(obs)[3];
+}
+
+// The stretch of time the Moon is above the horizon around a moment: the
+// stretch that contains the moment, otherwise the nearest one within 20 hours.
+// Returns { rise, set } as Julian dates (UT); either is null when it lies
+// outside the 20 hours searched (far north or south the Moon can stay up or
+// down for days). Returns null when the Moon is not up at all in that time.
+function moonUpAround(jdCentre, lat, lonEast)
+{
+	var STEP = 5 / 1440, SPAN = 20 / 24;
+	var best = null, bestGap = 99;
+	var prevJd = jdCentre - SPAN, prevH = moonHeightAt(prevJd, lat, lonEast);
+	var rise = (prevH > 0) ? null : undefined;       // undefined = not in an "up" stretch
+	var cross;
+	for (var jd = prevJd + STEP; jd <= jdCentre + SPAN + STEP / 2; jd += STEP)
+	{
+		var h = moonHeightAt(jd, lat, lonEast);
+		var ended = false, set = null;
+		if (prevH <= 0 && h > 0)
+			rise = prevJd + STEP * (0 - prevH) / (h - prevH);
+		else if (prevH > 0 && h <= 0)
+		{
+			set = prevJd + STEP * prevH / (prevH - h);
+			ended = true;
+		}
+		if (!ended && jd + STEP > jdCentre + SPAN + STEP / 2 && h > 0)
+			ended = true;                            // still up at the end of the search
+		if (ended && rise !== undefined)
+		{
+			var from = (rise === null) ? jdCentre - SPAN : rise;
+			var to = (set === null) ? jdCentre + SPAN : set;
+			var gap = (jdCentre < from) ? from - jdCentre : ((jdCentre > to) ? jdCentre - to : 0);
+			if (gap < bestGap)
+			{
+				bestGap = gap;
+				best = { rise: rise, set: set };
+			}
+			rise = undefined;
+		}
+		prevJd = jd;
+		prevH = h;
+	}
+	return best;
+}
+
+// First and last moment a solar eclipse shows from one place (the Sun being up).
+// Returns { begin, end } as Julian dates (UT), to the nearest minute.
+function solarEclipseSpanAt(e, lat, lonEast)
+{
+	var begin = null, end = null;
+	for (var minutes = -240; minutes <= 240; minutes++)
+	{
+		var jd = e.jdMax + minutes / 1440;
+		if (solarEclipseMoment(e, jd, lat, lonEast).type > 0)
+		{
+			if (begin === null) begin = jd;
+			end = jd;
+		}
+	}
+	return { begin: begin, end: end };
+}
+
+function twoDigits(n)
+{
+	return ((n < 10) ? "0" : "") + n;
+}
+
+// "17:26", or "Wed 17:26" when the moment is not on the given local day.
+// weekdays: the gadget's list of short day names, Sunday first.
+function dayInfoTime(jd, day, weekdays)
+{
+	var d = new Date(Math.round((jd - 2440587.5) * 1440) * 60000);     // to the nearest minute
+	var text = twoDigits(d.getHours()) + ":" + twoDigits(d.getMinutes());
+	if (!sameLocalDay(d, day))
+		text = weekdays[d.getDay()] + " " + text;
+	return text;
+}
+
+// The info panel's text (HTML) for one special day.
+//   detail    an entry of specialDayDetails
+//   day       the local calendar day (a Date)
+//   weekdays, months   the gadget's language lists
+//   headMoon  picture of that day's moon for the heading
+// Laid out like the gadget's data pages: a white heading with the day's moon,
+// labels light grey, values soft yellow, section headings light blue and
+// underlined, eclipse names red / orange, moon names amber.
+var DAY_NAMES = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+
+function dayInfoHtml(detail, day, lat, lonEast, weekdays, months, headMoon)
+{
+	function value(t)   { return "<b style='color:#FFE08A'>" + t + "</b>"; }
+	function heading(t) { return "<b><u style='color:#8FC7FF'>" + t + "</u></b><br>"; }
+	function named(t, colour) { return "<b style='color:" + colour + "'>" + t + "</b><br>"; }
+	// indented grey line; a line that wraps keeps the indent
+	function note(t)    { return "<div style='margin-left:10px;color:#A0A0A0'>" + t + "</div>"; }
+	function when(jd)   { return dayInfoTime(jd, day, weekdays); }
+	var GAP = "<div style='height:5px;font-size:1px;overflow:hidden'></div>";
+	// a time during which the Moon is below the horizon is shown greyed
+	function moonTime(jd)
+	{
+		if (moonHeightAt(jd, lat, lonEast) > 0)
+			return value(when(jd));
+		return "<span style='color:#A0A0A0'>" + when(jd) + " (Moon down)</span>";
+	}
+	function moonUpLine(jd)
+	{
+		var up = moonUpAround(jd, lat, lonEast);
+		if (up === null)
+			return "Moon stays below the horizon<br>";
+		if (up.rise === null && up.set === null)
+			return "Moon stays above the horizon<br>";
+		return "Moon rise " + value(up.rise === null ? "--:--" : when(up.rise)) + "<br>"
+			+ "Moon set " + value(up.set === null ? "--:--" : when(up.set)) + "<br>";
+	}
+
+	var title, body;
+	var m = 1 / 1440;
+
+	if (detail.kind == "lunar")
+	{
+		var e = detail.ecl;
+		if (e.type == 2)
+		{
+			title = "Blood Moon";
+			body = heading("Total lunar eclipse") + named("Blood Moon", "#FF6A4A") + note("The Moon turns red in Earth's shadow");
+		}
+		else
+		{
+			title = "Partial Eclipse";
+			body = heading("Partial lunar eclipse") + named(Math.round(e.magnitude * 100) + "% in shadow", "#FF6A4A");
+		}
+		body += GAP + "Shadow begins " + moonTime(e.jdMax - e.semiPartial * m) + "<br>";
+		if (e.type == 2)
+		{
+			body += "Totality begins " + moonTime(e.jdMax - e.semiTotal * m) + "<br>";
+			body += "Totality ends " + moonTime(e.jdMax + e.semiTotal * m) + "<br>";
+		}
+		else
+			body += "Greatest " + moonTime(e.jdMax) + "<br>";
+		body += "Shadow ends " + moonTime(e.jdMax + e.semiPartial * m) + "<br>";
+		body += moonUpLine(e.jdMax);
+	}
+	else if (detail.kind == "solar")
+	{
+		var here = detail.here;
+		var kinds = ["", "Partial, " + Math.round(here.magnitude * 100) + "% of the Sun's width", "Annular (ring)", "Total"];
+		title = "Solar Eclipse";
+		body = heading("Solar eclipse") + named(kinds[here.type], "#FFB13B") + GAP;
+		var span = solarEclipseSpanAt(detail.sole, lat, lonEast);
+		if (span.begin !== null)
+		{
+			body += "Begins " + value(when(span.begin)) + "<br>";
+			body += "Greatest " + value(when(here.jdMax)) + "<br>";
+			body += "Ends " + value(when(span.end)) + "<br>";
+		}
+		body += GAP + note("Times within a few minutes.") + note("Never look at the Sun unprotected.");
+	}
+	else
+	{
+		body = heading("Full Moon");
+		if (detail.kind == "blue")
+		{
+			title = "Blue Moon";
+			body += named("Blue Moon", "#8FB8FF") + note("The second full moon of " + months[detail.monthIndex]);
+		}
+		else
+		{
+			title = "Honey Moon";
+			body += named("Honey Moon", "#FFC56B") + note("The full moon of June");
+		}
+		body += GAP + "Full at " + value(when(detail.jdFull)) + "<br>";
+		body += moonUpLine(detail.jdFull);
+	}
+
+	return "<span style='color:#FFFFFF;font-size:x-small;font-weight:bold'>" + title + "</span>"
+		+ "<img src='" + headMoon + "' width='28' height='28' alt='' style='vertical-align:middle;margin-left:3px;border:0'><br>"
+		+ "Day " + value(day.getDate() + " " + months[day.getMonth()] + " (" + DAY_NAMES[day.getDay()] + ")") + "<br>"
+		+ GAP + body;
 }

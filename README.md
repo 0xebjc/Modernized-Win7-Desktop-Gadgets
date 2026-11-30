@@ -29,7 +29,7 @@ Download the `.gadget` files from the [Releases](../../releases) page.
 | Gadget | File | Version | Based on | Main changes |
 |---|---|---|---|---|
 | Earth Phase NASA | `EarthPhase-Win11-NASA.gadget` | 2.0.0 | Earth Phase 1.1.5, Mark Crossley | Flash removed, globe drawn in script; NASA monthly maps, city lights, clouds |
-| Moon Phase II NASA | `MoonPhaseII-Win11-NASA.gadget` | 1.7.0 | Moon Phase II 1.6.0, Mark Crossley | Start-up position and freeze fixes; more sizes; moon pictures in the calendar; eclipses; special full moons |
+| Moon Phase II NASA | `MoonPhaseII-Win11-NASA.gadget` | 1.8.0 | Moon Phase II 1.6.0, Mark Crossley | Start-up position and freeze fixes; more sizes; moon pictures in the calendar; eclipses; special full moons; info panel for special days |
 | World Sunlight Map NASA | `WorldSunlightMap-Win11-NASA.gadget` | 2.2.0 | World Sunlight Map 1.0.0.0, g/christensen | Pink drawing fixed; show a region; NASA monthly maps and city lights; sizes up to 2880 wide; soft day/night edge |
 | Digitalclock | `Digital.gadget` | 2.3.1 | Digitalclock 2.3, schnawel007 | 12-hour mode fix for time zones behind local time |
 

@@ -1,0 +1,35 @@
+Earth Phase - Windows 11 rebuild
+Original gadget (c) Mark Crossley. Modified copy, 2026-11.
+Host tested: Windows 11 23H2 + Desktop Gadgets Revived 2.0 (Microsoft sidebar.exe), Windows 10 1809.
+Installs beside the original (new name and namespace).
+
+EarthPhase-Win11-NASA.gadget   v2.0.0   (base: Earth Phase v1.1.5)
+
+Changed
+- Adobe Flash removed. Earth3D.swf replaced by scripts/earth3d.js.
+  Globe is calculated per pixel in script, written to a .bmp in the gadget
+  folder (.png when the background is transparent) and shown in an <img>.
+  Reason: the host's page engine has no canvas while System.Gadget is in use.
+- earth3d.js keeps the movie's calls: setSunPosition, setLatLon,
+  setAmbientLightLevel, setQuality, setSurface.
+- Flash detection and the 32/64-bit Sidebar switch removed.
+- Transparent background: globe edge is fully opaque or fully transparent
+  (no half-transparent pixels, no magenta).
+- Earth pictures are text data files (textures/*.js) at 512, 1024 and 2048 wide.
+
+Added
+- Twelve daytime maps, one per month, picked from the system date
+  (NASA Blue Marble Next Generation).
+- City lights from the NASA 2012 night picture; point-like, graded by brightness.
+- Offline cloud layer from the NASA Blue Marble cloud picture; haze removed,
+  faded out towards the poles.
+- Shading: daylight falls off towards the terminator, darker limb, sun glint
+  on the sea, soft twilight band, blue-tinted night side.
+
+Not changed
+- Astronomy code, settings pages, location list, language files, update check.
+
+Pictures
+- NASA Blue Marble Next Generation, Earth at Night 2012, Blue Marble clouds
+  (NASA Earth Observatory / Visible Earth).
+Source and build scripts: src/ and src/_build/ (Python 3, Pillow, numpy).

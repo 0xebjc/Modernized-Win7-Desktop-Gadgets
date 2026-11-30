@@ -98,6 +98,7 @@ Background from Winaero, the site that presents Desktop Gadgets Revived:
 | [Win7Gadgets](http://win7gadgets.com/) | General gadget collection |
 | [Igor Bushyn](https://windows10gadgets.pro/) | System Monitor II, Network Monitor II, Drives Monitor, GPU Monitor, Top Process Monitor |
 | [Mark Crossley](http://www.wilmslowastro.com/) | Earth Phase, Moon Phase II (originals) |
+| [g/christensen](https://github.com/GChristensen/sunligth-world-map-gadget) | World Sunlight Map (original) |
 
 ### NASA pictures used here
 

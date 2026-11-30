@@ -7,7 +7,7 @@ reviewed or endorsed the copies here.
 | Gadget | Original author | Original site |
 |---|---|---|
 | Earth Phase, Moon Phase II | Mark Crossley | http://www.wilmslowastro.com/ ([contact](https://www.wilmslowastro.com/contact/index.htm)) |
-| World Sunlight Map | g/christensen | (no longer online) |
+| World Sunlight Map | g/christensen | https://github.com/GChristensen/sunligth-world-map-gadget |
 | Digitalclock | schnawel007 | (no longer online) |
 
 - Location database in the Crossley gadgets: Chris Marriott (SkyMap Pro), as credited in the originals.

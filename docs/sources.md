@@ -7,7 +7,7 @@ Where the original gadgets and the pictures came from.
 | Gadget | Author | Links |
 |---|---|---|
 | Earth Phase, Moon Phase II | Mark Crossley | Site: http://www.wilmslowastro.com/ <br> Contact: https://www.wilmslowastro.com/contact/index.htm <br> Also: http://www.markcrossley.co.uk/ (named in the gadgets) |
-| World Sunlight Map | g/christensen | No site found. The original gadget's `gadget.xml` carries the author's contact address. |
+| World Sunlight Map | g/christensen | Repository: https://github.com/GChristensen/sunligth-world-map-gadget <br> Author on GitHub: https://github.com/GChristensen |
 | Digitalclock | schnawel007 | schnawel007.bplaced.net (named in the gadget; no longer online) |
 
 Third-party parts inside the originals, as credited by their authors:

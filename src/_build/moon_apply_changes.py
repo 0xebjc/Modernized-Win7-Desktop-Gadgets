@@ -495,10 +495,10 @@ edit("gadget.xml", "utf-8", [
     ("<copyright>©2009 M Crossley</copyright>", "<copyright>©2009-2026 M Crossley</copyright>"),
 ])
 edit("setup.html", "utf-16", [
-    # "Version 1.6.0 - (c)2009" becomes "v1.8.0 - (c)2009-2026": the shorter "v" keeps the
-    # line from wrapping; the author's name and link after it are left exactly as they were
+    # "Version 1.6.0 - (c)2009" becomes "Version 1.8.0 - (c)2009-2026" (same wording as
+    # Earth Phase); the author's name and link after it are left exactly as they were
     ('Version <div id="divVersion" style="display: inline"></div>&nbsp;- ©2009 <a href=',
-     'v<div id="divVersion" style="display: inline"></div>&nbsp;- ©2009-2026 <a href='),
+     'Version <div id="divVersion" style="display: inline"></div>&nbsp;- ©2009-2026 <a href='),
 ])
 # ---- Default small size: 64, for a compact first install ----
 edit("Settings.ini", "latin-1", [

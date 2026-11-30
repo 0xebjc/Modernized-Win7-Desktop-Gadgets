@@ -34,6 +34,11 @@ https://svs.gsfc.nasa.gov/vis/a000000/a004700/a004720/lroc_color_poles_4k.tif
 ## Gadget hosts and collections
 
 - Desktop Gadgets Revived: https://gadgetsrevived.com/
+  - Winaero articles on the project:
+    https://winaero.com/windows-7-desktop-gadgets-for-windows-11
+    https://winaero.com/gadgets-revived-the-best-desktop-gadgets-package-gadgets-gallery
+  - Installer mirror at MajorGeeks: https://www.majorgeeks.com/files/details/desktop_gadgets_revived.html
+  - History (Neowin, Windows 8.1): https://www.neowin.net/news/desktop-gadgets-unofficially-comes-to-windows-81
 - 8GadgetPack / GadgetPack: https://gadgetpack.net/ (change log: https://gadgetpack.net/changelog.html)
 - Win7Gadgets: http://win7gadgets.com/
 - Igor Bushyn's gadgets: https://windows10gadgets.pro/

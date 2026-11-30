@@ -80,10 +80,15 @@ repository; `build_sunlightmap_nasa.py` makes them from the NASA originals in
 Windows 10 and 11 no longer include the gadget program. These restore it:
 
 - Desktop Gadgets Revived (Microsoft's original program, repackaged): https://gadgetsrevived.com/
+  - Winaero, the site that presents the project:
+    - Windows 7 Desktop Gadgets for Windows 11: https://winaero.com/windows-7-desktop-gadgets-for-windows-11
+    - Gadgets Revived, installer and gadget gallery: https://winaero.com/gadgets-revived-the-best-desktop-gadgets-package-gadgets-gallery
+  - Mirror of the installer at MajorGeeks: https://www.majorgeeks.com/files/details/desktop_gadgets_revived.html
 - 8GadgetPack / GadgetPack (the same program plus a helper and about 40 gadgets): https://gadgetpack.net/
 
 Gadget collections and authors:
 
+- Gadgets Revived gallery (over 900 gadgets, per Winaero): https://gadgetsrevived.com/
 - Win7Gadgets: http://win7gadgets.com/
 - Igor Bushyn's monitor gadgets (System Monitor II, Network Monitor II, Drives Monitor, GPU Monitor, Top Process Monitor): https://windows10gadgets.pro/
 - Mark Crossley (Earth Phase, Moon Phase II): http://www.wilmslowastro.com/

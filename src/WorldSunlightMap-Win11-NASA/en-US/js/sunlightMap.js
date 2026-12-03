@@ -120,14 +120,15 @@ function toNumber(text, fallback)
 }
 
 // Settings of a freshly added gadget (before anything is changed in its
-// settings page): NASA map with seasons, the Americas only, normal size,
+// settings page): NASA map with seasons, the whole world (as the original), normal size,
 // updated every minute, Sun and Moon shown.
 function GetSunlightMapSettings()
 {
 	this.mapImage = readSetting("mapImage", "nasa");
 	this.updateEvery = readSetting("updateEvery", "1");
 	this.showLocations = readSetting("showLocations", "checked");
-	this.region = readSetting("region", "americas");
+	this.showLights = readSetting("showLights", "checked");
+	this.region = readSetting("region", "world");
 	this.lonWest = toNumber(readSetting("lonWest", "-170.5"), -170.5);
 	this.lonEast = toNumber(readSetting("lonEast", "-25"), -25);
 	this.size = readSetting("size", DEFAULT_SIZE);
@@ -147,7 +148,7 @@ function GetSunlightMapSettings()
 	if (isNaN(parseInt(this.updateEvery, 10)) || parseInt(this.updateEvery, 10) < 1)
 		this.updateEvery = "1";
 	if (findRegion(this.region) < 0)
-		this.region = "americas";
+		this.region = "world";
 }
 
 function SetSunlightMapSettings(settings)
@@ -155,6 +156,7 @@ function SetSunlightMapSettings(settings)
 	System.Gadget.Settings.write("mapImage", settings.mapImage);
 	System.Gadget.Settings.write("updateEvery", settings.updateEvery);
 	System.Gadget.Settings.write("showLocations", settings.showLocations);
+	System.Gadget.Settings.write("showLights", settings.showLights);
 	System.Gadget.Settings.write("region", settings.region);
 	System.Gadget.Settings.write("lonWest", "" + settings.lonWest);
 	System.Gadget.Settings.write("lonEast", "" + settings.lonEast);
@@ -252,18 +254,29 @@ function pixelYofDec(dec)
 
 // Soft edge of the night (v2.2): the night fades in while the sun goes from
 // this many degrees above the horizon to this many below it.
-var TWILIGHT_TOP_DEG = 2;
+// (About the width of the band on the Earth Phase II globe.)
+var TWILIGHT_TOP_DEG = 8;
 var TWILIGHT_BOTTOM_DEG = 10;
-// How the fade runs across that band: 1 = even; 2 = slow at first, so half way
-// through the band the night picture (and its city lights) shows at only 25%
-// and most of the darkening happens on the night half.
-var TWILIGHT_CURVE = 2;
+// "Show city lights at night" switched off (NASA map): the night side is the
+// day picture darkened by this much (percent), which is how the night
+// pictures themselves are made before the lights are added (NIGHT_LEVEL 0.3125
+// in build_sunlightmap_nasa.py; those also get a slight blue cast).
+var NIGHT_DARKNESS = 69;
 
 function nightPieceHtml(src, offsetX, xStart, xEnd, yTop, yBottom)
 {
 	return '<img src="' + src + '" width="' + mapWidth + '" height="' + mapHeight + '" '
 		+ 'style="position:absolute;left:' + offsetX + 'px;top:0px;-ms-interpolation-mode:bicubic;'
 		+ 'clip:rect(' + yTop + 'px ' + xEnd + 'px ' + yBottom + 'px ' + xStart + 'px);" />';
+}
+
+// One piece of the night side without city lights: a plain black rectangle. Its
+// layer is part-transparent, so the day picture shows through darkened.
+function darkPieceHtml(offsetX, xStart, xEnd, yTop, yBottom)
+{
+	return '<div style="position:absolute;overflow:hidden;font-size:0px;line-height:0px;background-color:#000000;'
+		+ 'left:' + (offsetX + xStart) + 'px;top:' + yTop + 'px;width:' + (xEnd - xStart) + 'px;height:'
+		+ (yBottom - yTop) + 'px;"></div>';
 }
 
 function markerHtml(name, x, y)
@@ -314,6 +327,19 @@ function drawFrame(w, h)
 	html.push(blackBox(w - 3, h - 2, 2, 1));
 	html.push(blackBox(w - 2, h - 3, 1, 1));
 	byId("corners").innerHTML = html.join("");
+}
+
+// Transparency of one night layer (class c of the twilight bands; bands + 1 is
+// full night). With the night picture, full night is drawn solid. Without city
+// lights every layer is black at a share of NIGHT_DARKNESS.
+function layerFilter(c, bands, lightsOff)
+{
+	// a smooth S-shaped fade (slow, quicker, slow), as on the Earth Phase II globe
+	var t = c / (bands + 1);
+	var share = (c <= bands) ? t * t * (3 - 2 * t) : 1;
+	if (lightsOff)
+		return 'filter:alpha(opacity=' + Math.round(NIGHT_DARKNESS * share) + ');';
+	return (c <= bands) ? 'filter:alpha(opacity=' + Math.round(100 * share) + ');' : '';
 }
 
 function drawSunlightMap()
@@ -368,7 +394,7 @@ function drawSunlightMap()
 	// picture in a few steps ("bands"), so the edge of the night is soft like on
 	// the Earth Phase globe. Every block of the map gets a class:
 	//   0 = day, 1 .. bands = twilight (1 is the lightest), bands + 1 = full night.
-	var bands = (W <= 400) ? 5 : ((W <= 720) ? 8 : 10);
+	var bands = (W <= 400) ? 10 : ((W <= 720) ? 14 : 18);
 	var topV = Math.sin(TWILIGHT_TOP_DEG * dtr);
 	var bottomV = Math.sin(-TWILIGHT_BOTTOM_DEG * dtr);
 	var bandScale = bands / (topV - bottomV);
@@ -445,6 +471,8 @@ function drawSunlightMap()
 	var dayImage = imagePath(mapName, "day");
 	var nightImage = imagePath(mapName, "night");
 	var html = [];
+	// Only the NASA night pictures carry city lights
+	var lightsOff = (theSettings.mapImage == "nasa" && theSettings.showLights != "checked");
 
 	for (t = 0; t < view.tiles; t++)
 	{
@@ -462,13 +490,15 @@ function drawSunlightMap()
 	{
 		html[html.length] = '<div style="position:absolute;left:' + view.x0 + 'px;top:0px;width:'
 			+ view.width + 'px;height:' + H + 'px;overflow:hidden;'
-			+ (c <= bands ? 'filter:alpha(opacity=' + Math.round(100 * Math.pow(c / (bands + 1), TWILIGHT_CURVE)) + ');' : '')
+			+ layerFilter(c, bands, lightsOff)
 			+ '">';
 		for (t = 0; t < view.tiles; t++)
 			for (var p = 0; p < pieces.length; p++)
 				if (pieces[p][4] == c)
-					html[html.length] = nightPieceHtml(nightImage, t * W - view.x0,
-						pieces[p][0], pieces[p][1], pieces[p][2], pieces[p][3]);
+					html[html.length] = lightsOff
+						? darkPieceHtml(t * W - view.x0, pieces[p][0], pieces[p][1], pieces[p][2], pieces[p][3])
+						: nightPieceHtml(nightImage, t * W - view.x0,
+							pieces[p][0], pieces[p][1], pieces[p][2], pieces[p][3]);
 		html[html.length] = '</div>';
 	}
 
@@ -573,9 +603,22 @@ function loadSettings()
 	byId("lonWest").value = theSettings.lonWest;
 	byId("lonEast").value = theSettings.lonEast;
 	byId("showLocations").checked = (theSettings.showLocations == "checked");
+	byId("showLights").checked = (theSettings.showLights == "checked");
+
+	// Version shown on the About tab
+	try { byId("aboutVersion").innerText = System.Gadget.version; } catch (e) { }
 
 	regionChanged();
 	System.Gadget.onSettingsClosing = settingsClosing;
+}
+
+// The two tabs of the settings page: 0 = Settings, 1 = About
+function showSettingsTab(index)
+{
+	byId("pageSettings").style.display = (index == 0) ? "block" : "none";
+	byId("pageAbout").style.display = (index == 1) ? "block" : "none";
+	byId("tabSettings").className = (index == 0) ? "selTab" : "unSelTab";
+	byId("tabAbout").className = (index == 1) ? "selTab" : "unSelTab";
 }
 
 // Shows the edges of the chosen region; the two boxes can only be typed in
@@ -608,6 +651,7 @@ function settingsClosing(event)
 		theSettings.mapImage = byId("mapImage").value;
 		theSettings.updateEvery = byId("updateEvery").value;
 		theSettings.showLocations = byId("showLocations").checked ? "checked" : "unchecked";
+		theSettings.showLights = byId("showLights").checked ? "checked" : "unchecked";
 		theSettings.region = byId("region").value;
 		theSettings.size = byId("size").value;
 

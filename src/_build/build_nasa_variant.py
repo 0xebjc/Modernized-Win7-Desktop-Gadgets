@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builds a second copy of the Earth Phase (Win11) gadget that uses NASA pictures:
+"""Builds the released copy of the Earth Phase II gadget, which uses NASA pictures:
 one daytime map per month, NASA city lights and a reworked NASA cloud layer.
 The normal gadget (EarthPhase-Win11) is not changed.
 
@@ -11,7 +11,7 @@ maps, twice as wide as high, 180 West at the left edge):
 Run:   python3 build_nasa_variant.py
 
 Result:  ../EarthPhase-Win11-NASA/         the gadget's files
-         ../EarthPhase-Win11-NASA.gadget   the installable gadget
+         ../EarthPhaseII.gadget            the installable gadget
 """
 import base64, os, shutil, sys, zipfile
 import numpy as np
@@ -24,12 +24,23 @@ NASA = os.path.join(HERE, "nasa")
 ROOT = os.path.join(HERE, "..")
 BASE = os.path.join(ROOT, "EarthPhase-Win11")
 OUT = os.path.join(ROOT, "EarthPhase-Win11-NASA")
+ABOUT_CREDIT = (b'<br/>\r\n\t\t\t\tClouds from <a href="https://github.com/matteason/live-cloud-maps">Live Cloud Maps</a><br/>'
+                b'\r\n\t\t\t\tHigh res images from <a href="https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/">NASA</a> and thanks to<br/>'
+                b'\r\n\t\t\t\t<a href="https://github.com/0xebjc">0xebjc</a> for Win10/11 updates.')
 WIDTHS = [512, 1024]               # small globes use 512, large ones 1024
 
 # ---- cloud settings (change and re-run to taste) ----
 CLOUD_LOW = 95       # grey level (0-255) below which there is no cloud at all (removes haze)
 CLOUD_HIGH = 235     # grey level that counts as solid cloud
 CLOUD_AMOUNT = 0.80  # overall strength, 1 = as solid as the source allows
+# The cloud picture the gadget carries is a real one (see make_clouds); the
+# NASA picture above is only used near the poles. Same values as LIVE_... in earth3d.js.
+REAL_CLOUDS = "clouds_real_2026-12-03.jpg"   # 1024 x 512, from https://clouds.matteason.co.uk/images/1024x512/clouds.jpg
+REAL_LOW = 200       # grey level below which there is no cloud at all
+REAL_HIGH = 252      # grey level that counts as solid cloud
+REAL_AMOUNT = 0.65   # overall strength
+REAL_FADE_FROM = 48  # the real clouds fade out towards the poles from this latitude...
+REAL_FADE_TO = 60    # ...and are gone by this one
 POLE_FADE_FROM = 62  # clouds fade out towards the poles from this latitude...
 POLE_FADE_TO = 78    # ...and are gone by this one (the source is solid white there)
 
@@ -152,7 +163,7 @@ def write_lights():
             f.write('Earth3D.registerTexture("lights", %d, %d, 3, "%s");\n' % (w, h, b64))
 
 
-def make_clouds():
+def nasa_clouds():
     """Reworks the NASA cloud picture: thin haze removed, solid cloud kept,
     and the solid white polar caps faded out."""
     a = np.asarray(Image.open(source("clouds_2048.tif")).convert("L")).astype(np.float32)
@@ -165,6 +176,24 @@ def make_clouds():
     return Image.fromarray((c * 255).astype(np.uint8), "L")
 
 
+def make_clouds():
+    """The cloud picture the gadget carries ("Use static clouds"): a real
+    picture of the world's clouds on one day, REAL_CLOUDS, a complete download
+    from Live Cloud Maps. It gets the treatment the gadget gives its live
+    downloads (the LIVE_... settings in earth3d.js): thin cloud removed, soft
+    edges, faded out towards the poles, where the service has no real data. The
+    NASA cloud picture comes in there as the real one fades out."""
+    a = np.asarray(Image.open(source(REAL_CLOUDS)).convert("L")).astype(np.float32)
+    c = np.clip((a - REAL_LOW) / float(REAL_HIGH - REAL_LOW), 0, 1)
+    c = c * c * (3 - 2 * c) * REAL_AMOUNT * 255
+    h, w = a.shape
+    lat = np.abs(90 - (np.arange(h) + 0.5) * 180.0 / h)
+    fade = np.clip((REAL_FADE_TO - lat) / float(REAL_FADE_TO - REAL_FADE_FROM), 0, 1)[:, None]
+    nasa = np.asarray(nasa_clouds().resize((w, h), Image.LANCZOS)).astype(np.float32)
+    c = np.maximum(c * fade, nasa * (1 - fade))
+    return Image.fromarray(np.clip(c + 0.5, 0, 255).astype(np.uint8), "L")
+
+
 def build_all():
     for m in range(1, 13):
         source("day_%02d.jpg" % m)
@@ -172,13 +201,28 @@ def build_all():
         shutil.rmtree(OUT)
     shutil.copytree(BASE, OUT)
 
-    # Own name and identity, so it installs beside the normal gadget
+    # Own identity
     xml = os.path.join(OUT, "gadget.xml")
     text = open(xml).read()
-    assert "Earth Phase (Win11)" in text and "MarkCrossley.co.uk.win11" in text
-    text = text.replace("Earth Phase (Win11)", "Earth Phase NASA (Win11)")
+    assert "<name>Earth Phase II</name>" in text and "MarkCrossley.co.uk.win11" in text
     text = text.replace("MarkCrossley.co.uk.win11", "MarkCrossley.co.uk.win11.nasa")
     open(xml, "w").write(text)
+
+    # The first map in the settings list is the NASA monthly set here, not the
+    # original "Default" picture.
+    lang = os.path.join(OUT, "scripts", "language.js")
+    text = open(lang, "rb").read().decode("utf-8")
+    assert text.count('Original:"Default"') == 1
+    text = text.replace('Original:"Default"', 'Original:"NASA"')
+    open(lang, "wb").write(text.encode("utf-8"))
+
+    # Credit for the NASA pictures and the rebuild on the About tab, on the lines after the existing credit
+    page = os.path.join(OUT, "setup.html")
+    data = open(page, "rb").read()
+    credit = b"'Natural' bitmap from <a href=\"http://www.shadedrelief.com/\">Tom Patterson</a>"
+    assert data.count(credit) == 1
+    data = data.replace(credit, credit + ABOUT_CREDIT)
+    open(page, "wb").write(data)
 
     tex = os.path.join(OUT, "textures")
     for w in WIDTHS:                               # the single default map is not needed
@@ -202,7 +246,7 @@ def build_all():
         write_texture("map0m%02d" % m, tune_day(im)[0], name, MAP_WIDTHS, DAY_SHARPEN)
         print("  month %02d done" % m)
     write_lights()
-    write_texture("clouds", make_clouds(), "clouds_2048.tif")
+    write_texture("clouds", make_clouds(), REAL_CLOUDS + " and clouds_2048.tif")
     print("  lights and clouds done")
 
 
@@ -215,7 +259,7 @@ def main():
     else:
         build_all()
 
-    out = OUT + ".gadget"
+    out = os.path.join(ROOT, "EarthPhaseII.gadget")
     if os.path.exists(out):
         os.remove(out)
     count = 0
@@ -226,7 +270,7 @@ def main():
                 path = os.path.join(root, f)
                 z.write(path, os.path.relpath(path, OUT).replace(os.sep, "/"))
                 count += 1
-    print("EarthPhase-Win11-NASA.gadget: %d files, %.1f MB" % (count, os.path.getsize(out) / 1048576))
+    print("EarthPhaseII.gadget: %d files, %.1f MB" % (count, os.path.getsize(out) / 1048576))
 
 
 if __name__ == "__main__":

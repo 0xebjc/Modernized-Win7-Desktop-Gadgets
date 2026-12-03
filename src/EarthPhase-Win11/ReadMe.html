@@ -4,61 +4,53 @@
 <head>
 <meta content="en-gb" http-equiv="Content-Language" />
 <meta content="text/html; charset=utf-8" http-equiv="Content-Type" />
-<title>Earth Phase - ReadMe</title>
+<title>Earth Phase II - ReadMe</title>
 </head>
 
 <body style="width: 640px">
-<h1><img height="64" src="graphics/EarthPhaseIcon.png" width="64" alt="icon" />Earth Phase - ReadMe</h1>
-<p>Written by Mark Crossley 2007,2008,2009,2010,2011</p>
-<p>Adapted from the forthcoming (it may already be out there by now) Moon Phase III
- gadget.</p>
-<p>I recommend that you always unistall previous versions of the gadget then 
+<h1><img height="64" src="graphics/EarthPhaseIcon.png" width="64" alt="icon" />Earth Phase II - ReadMe</h1>
+<p>Written by Mark Crossley 2007,2008,2009,2010,2011<br/>
+Version 2 rebuilt for Windows 10 and 11 in 2026 by <a href="https://github.com/0xebjc/Modernized-Win7-Desktop-Gadgets">github.com/0xebjc</a></p>
+<p>Adapted from the Moon Phase II gadget.</p>
+<p>I recommend that you always uninstall previous versions of the gadget then
 install a new version, this cleans things up somewhat.</p>
-<p>This gadget uses a Flash 3D graphics engine to display the Earths globe.</p>
+<p>This gadget uses its own 3D graphics engine to display the Earth's globe, and everything
+works without an Internet connection.</p>
 <ul>
-	<li>You can spin the Earths globe around to see what lies on the terminator
-	more clearly.</li>
-	<li>Display a realistic cloud layer based on what is actually happening. An off-line cloud
-  layer is provided that displays sparse clouds mainly over the oceans if an Internet
-  connection is not avaialble. The 'real' clouds are provided by the XPlanet service and
-  are updated every three hours. Please note that adding clouds does increase the CPU
-  demands of the gadget.</li>
-	<li>Display city lights on the night-time section of the globe.</li>
+	<li>You can spin the Earth's globe around to see what lies on the terminator
+	more clearly. Let go and it swings back after a moment.</li>
+	<li>Three texture maps to choose from. 'NASA' is the default and is really twelve Blue Marble
+	maps, one for each month, so the snow and vegetation follow the seasons. 'Topographic' and
+	'Sea Floor' are still there too.</li>
+	<li>Display a cloud layer. 'Use static clouds' shows the one that comes with the gadget, a
+	picture of the real clouds on the day this version was made. 'Use real clouds' shows what is actually happening: the
+	clouds are downloaded from the Live Cloud Maps service and are updated every three hours. If an
+	Internet connection is not available you get the last clouds that were downloaded, or the static
+	clouds if there never were any.</li>
+	<li>Display city lights on the night-time section of the globe, courtesy of the NASA 'Earth
+	at Night' picture.</li>
+	<li>View the globe from the Sun, from your home location, or from wherever you like.</li>
+	<li>Sun rise/set times pop up when you hover over the gadget (if you have that switched on).</li>
+	<li>Show the Earth now, or enter your own date/time.</li>
+	<li>The gadget can be resized to anywhere between 131 and 600 pixels.</li>
 </ul>
 <p><em><strong>Q. Why would I want to change the Gadget background colour?</strong></em></p>
-<p><em><strong>A.</strong> I would really like to make the background transparent and be done
-with it. But, sidebar cannot paint semi-transparent pixels over transparent ones. The edges of
-the Earth image that Flash normally generates are anti-aliased with semi-transparent
-pixels. Sidebar displays these as bright magenta! As a workaround I put the 
-Flash into
-&#39;low quality&#39; mode. This stops the aliasing, but gives a &#39;coarser&#39; look.</em></p>
-<p><em>However if you have a solid colour dekstop background, you can make the gadget
-background match this colour to blend seamlessly. The Flash is put into &#39;best 
-quality&#39;
-mode giving the smoothest appearance to the gadget. I recommend using this 
-setting
-where ever possible.</em></p>
-<p><em><strong>I changed my location to somewhere else in the world and the Sun rise/set times do
+<p><em><strong>A.</strong> 'Transparent' is the default, only the globe is drawn and your desktop
+shows around it. If you fancy a coloured square behind your globe instead, choose 'Desktop
+colour' to blend with a solid colour desktop, or 'User defined' to pick your own.</em></p>
+<p><em><strong>Q. I changed my location to somewhere else in the world and the Sun rise/set times do
 not look right. Why is this?</strong></em></p>
 <p><em><strong>A.</strong> Just changing the location is not enough. The gadget always displays the rise/set
    times in your Windows timezone local time. To see the times in another place in the
    world you have to change your Windows timezone to match that location.</em></p>
-<p><em><strong>Q. Why doesn&#39;t the gadget display or I get an error about Flash 
-on my Windows 7 64 bit machine?</strong></em></p>
-<p><em><strong>A.</strong> The Adobe Flash Player is a 32 bit only application, 
-at the time of writing there is no 64 bit version available. The 
-alternative is to force the Windows Sidebar application to work in 32bit mode.<br/>
-From version 1.1.0 of the gadget, Earth Phase will detect if it is running under a 64 bit
-version of Windows and Sidebar, and by selecting the 'setup' option will reconfigure sidebar to
-restart in 32 bit mode.<br/>
-To reset Sidebar to 64 bit mode, just close all your gadgets (and the gadget selector), then right
-click on the desktop and restart them. Of course Earth Phase will then no longer work!</p>
-<p><strong><em>Q. What future developments are planned?</em></strong></p>
-<p><em><strong>A.</strong> The new 3D engine should allow me to implement the 
-ability to show eclipses fairly easily.</em><br />
-<em><strong>A.</strong> Rewrite the code completely! I just used some quick and dirty routines I had lying
- around.</em></p>
-<p>I hope you enjoy this Gadget, feedback via the Windows Live Gallery and email 
+<p><em><strong>Q. Does the gadget need an Internet connection?</strong></em></p>
+<p><em><strong>A.</strong> No. Only two things go on-line: the 'real' clouds, if you choose them, and the
+'Check for updated version' button (which only knows about the original version 1 on my website).</em></p>
+<p><em><strong>Q. Where do the images come from?</strong></em></p>
+<p><em><strong>A.</strong> The monthly maps, city lights and clouds are from NASA (Blue Marble Next
+Generation, Earth at Night 2012 and Blue Marble clouds) - thanks NASA! The 'real' clouds come from Live Cloud Maps by Matt Eason
+(github.com/matteason/live-cloud-maps). Thanks also to Tom Patterson, www.shadedrelief.com.</em></p>
+<p>I hope you enjoy this Gadget, feedback by email 
 is always appreciated and any small donations via PayPal would be very welcome 
 :) - I put many hours of work into writing these gadgets. 
 Any amount is welcome - even $1.</p>
@@ -67,6 +59,14 @@ Any amount is welcome - even $1.</p>
 <p>Thanks<br/>Mark</p>
 <hr/>
 <h2>Change Log</h2>
+<p>v2.1.0 - Earth Phase II (Windows 11 rebuild, 2026)</p>
+<ul>
+	<li>The gadget draws the globe itself with its own 3D engine</li>
+	<li>Truly transparent background</li>
+	<li>Twelve monthly NASA maps, NASA city lights and a NASA cloud layer, all stored in the gadget</li>
+	<li>New shading: softer twilight, sun glint on the sea, blue-tinted night side</li>
+	<li>'Real' clouds from the Live Cloud Maps service</li>
+</ul>
 <p>v1.1.4</p>
 <ul>
 	<li>Fixed Sun position calculation error which placed the terminator out by approximately 30 minutes</li>
@@ -109,7 +109,7 @@ Any amount is welcome - even $1.</p>
 <p>v0.3.0</p>
 <ul>
 	<li>Change transparency to no longer use the background masks, no more magenta pixels!</li>
-	<li>Gadget can now be resized to any where between 131 and 600 pixels</li>
+	<li>Gadget can now be resized to anywhere between 131 and 600 pixels</li>
 	<li>Much improved cloud download handling, I hope this works in all situations now</li>
 	<li>Now supports high DPI screen modes (Windows 7 only)</li>
 </ul>
@@ -121,7 +121,7 @@ Any amount is welcome - even $1.</p>
 <p>v0.2.0</p>
 <ul>
 	<li>Improved default texture resolution</li>
-	<li>Added in extra earth textures - topogrpahic and sea floor</li>
+	<li>Added in extra earth textures - topographic and sea floor</li>
 	<li>Added extra definition to globe 'sphere'</li>
 	<li>Added static and real cloud layers</li>
 	<li>Added/changed 'View From' options</li>

@@ -1,0 +1,77 @@
+Earth Phase II - Windows 11 rebuild of Earth Phase
+Original gadget (c) Mark Crossley. Modified copy, 2026-11.
+Host tested: Windows 11 23H2 + Desktop Gadgets Revived 2.0 (Microsoft sidebar.exe), Windows 10 1809.
+Named "Earth Phase II" with its own file name: installs beside the original Earth Phase.
+
+EarthPhaseII.gadget   v2.1.0   (base: Earth Phase v1.1.4)
+
+v2.1.0  (2026-12-03)   since v2.0.0, published 2026-11-29 as EarthPhase-Win11-NASA.gadget
+- Renamed "Earth Phase II" (was "Earth Phase NASA (Win11)"); file name
+  EarthPhaseII.gadget. Settings are kept per file name: a gadget installed
+  from the old file keeps running beside this one until it is removed.
+- City lights on small globes: brighter and with more contrast up to 150
+  pixels, fading to the unchanged look from 350 pixels on (on a small
+  globe the lights were averaged into a dull haze).
+- "Use real clouds" works again: a 1024 x 512 cloud picture is downloaded
+  from Live Cloud Maps (clouds.matteason.co.uk, new every three hours),
+  turned into a .bmp by Windows' own WIA picture library and read as
+  bytes; thin cloud removed and the far north and south faded out, as for
+  the stored clouds (LIVE_... settings in earth3d.js). Stored clouds are
+  shown until it arrives and whenever a step fails; retry after 30 minutes.
+  Where the service has no satellite data yet it smears values sideways
+  (long horizontal streaks): such columns, and 18 degrees beside them (the
+  washed-out edge of a satellite's view), are found and filled with the
+  stored clouds, blended over 12 degrees, which also come in towards the poles as the live clouds
+  fade out. A picture that is almost all gaps (85%) is not used at all.
+  The last usable download is kept (clouds_live.jpg in the gadget's folder)
+  and shown at the next start, so without a connection the newest live
+  picture is used, not the stored clouds.
+  The gadget ships with one such picture (3 December 2026).
+  Nothing is contacted unless "Use real clouds" is chosen (default: static).
+- "Use static clouds": the cloud picture the gadget carries is now a real
+  one, a complete download from Live Cloud Maps of 3 December 2026, thinned
+  like the live downloads; the NASA cloud picture is kept towards the poles
+  only (build_nasa_variant.py, make_clouds).
+- About tab credits: 'Natural' bitmap from Tom Patterson (linked), Clouds
+  from Live Cloud Maps (linked), NASA and rebuild credit on two lines.
+- Settings, "Select Texture Map": the first entry reads "NASA" (was
+  "Default"); it is the set of twelve monthly NASA maps.
+- About tab: "Say thanks or want the gadget translated?" before the e-mail
+  link; credit line for the NASA pictures and the Windows 11 rebuild;
+  settings page 40 px taller to hold it.
+- About tab and Read Me: "Moon Phase III" now reads "Moon Phase II"
+  (Moon Phase III was never released).
+- Read Me rewritten for this version: Flash, the 32/64-bit Sidebar switch
+  and live cloud downloads are no longer described; spelling corrected;
+  version 2 added to its change log. Two unused messages reworded.
+
+v2.0.0
+
+Changed
+- Adobe Flash removed. Earth3D.swf replaced by scripts/earth3d.js.
+  Globe is calculated per pixel in script, written to a .bmp in the gadget
+  folder (.png when the background is transparent) and shown in an <img>.
+  Reason: the host's page engine has no canvas while System.Gadget is in use.
+- earth3d.js keeps the movie's calls: setSunPosition, setLatLon,
+  setAmbientLightLevel, setQuality, setSurface.
+- Flash detection and the 32/64-bit Sidebar switch removed.
+- Transparent background: globe edge is fully opaque or fully transparent
+  (no half-transparent pixels, no magenta).
+- Earth pictures are text data files (textures/*.js) at 512, 1024 and 2048 wide.
+
+Added
+- Twelve daytime maps, one per month, picked from the system date
+  (NASA Blue Marble Next Generation).
+- City lights from the NASA 2012 night picture; point-like, graded by brightness.
+- Offline cloud layer from the NASA Blue Marble cloud picture; haze removed,
+  faded out towards the poles.
+- Shading: daylight falls off towards the terminator, darker limb, sun glint
+  on the sea, soft twilight band, blue-tinted night side.
+
+Not changed
+- Astronomy code, settings pages, location list, language files, update check.
+
+Pictures
+- NASA Blue Marble Next Generation, Earth at Night 2012, Blue Marble clouds
+  (NASA Earth Observatory / Visible Earth).
+Source and build scripts: src/ and src/_build/ (Python 3, Pillow, numpy).

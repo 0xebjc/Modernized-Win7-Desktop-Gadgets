@@ -1,9 +1,37 @@
 Moon Phase II - Windows 11 rebuild
 Original gadget (c) Mark Crossley. Modified copy, 2026-11.
 Host tested: Windows 11 23H2 + Desktop Gadgets Revived 2.0 (Microsoft sidebar.exe), Windows 10 1809.
-Installs beside the original (new name and namespace).
+Uses the original's name and file name: installing it replaces an installed original.
 
-MoonPhaseII-Win11-NASA.gadget   v1.8.0   (base: Moon Phase II v1.6.0)
+MoonPhaseII.gadget   v2.0.0   (base: Moon Phase II v1.6.0)
+
+v2.0.0  (2026-12-03)
+- Calendar info panel: a click on the panel shows that day's moment on the
+  main moon (middle of the eclipse, or the time of the full moon).
+  previewMoonAt / previewMoonEnd in moon_phase_ii.js, specialDayMoment in
+  eclipse.js.
+- Calendar: a click on any ordinary day shows that day's moon (at noon,
+  as the calendar draws it) on the main moon.
+- The main moon returns to the gadget's own date when the month is changed,
+  the "go to month" button is pressed or the calendar closes.
+- Main moon tints (blood, blue and honey moon) are the moon picture of that
+  size multiplied by the tint colour; the calendar moons' contrast boost is
+  no longer applied to them (highlights were clipped to white).
+- Eclipse shadow pictures end at the disc's own radius (0.99 of the picture)
+  instead of the picture's edge: no dark ring round the moon.
+- Moon pictures drawn from NASA's LROC colour map at every size (were the
+  original pictures, the two largest sizes scaled up from 300): sharper,
+  natural colour, clean edge; the original's average brightness, contrast
+  10% higher. Shadow masks trimmed to the disc. Calendar moons, tints and
+  eclipse pictures made from the NASA disc. src/_build/build_moon_nasa.py.
+- A freshly added gadget shows the moon now ("Moon Now"); the original
+  shipped with a fixed date of 20 December 2009 switched on.
+- Default sizes are the original's again: 130 small, 200 enlarged (were 130
+  and 130).
+- Name shown in the gadget gallery is "Moon Phase II" again (was "Moon Phase II NASA (Win11)").
+- File name is MoonPhaseII.gadget again (was MoonPhaseII-Win11-NASA.gadget).
+  Settings are kept per file name: a gadget installed from the old file keeps
+  running beside this one until it is removed.
 
 v1.8.0  (2026-11-29)
 Added
@@ -72,5 +100,6 @@ Not changed
   language files, update check.
 
 Pictures
-- Moon disc pictures: as in the original gadget, plus two sizes scaled from them.
+- Moon disc pictures (versions 1.7.0 and 1.8.0): as in the original gadget,
+  plus two sizes scaled from them. From 2.0.0: NASA LROC colour map.
 Source and build scripts: src/ and src/_build/ (Python 3, Pillow, numpy).

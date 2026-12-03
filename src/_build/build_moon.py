@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Makes the new pictures for the Moon Phase II NASA (Win11) gadget and packs it.
+"""Makes the new pictures for the Moon Phase II gadget and packs it.
 
 Order of work for a fresh build:
   1. copy the original gadget's files to ../MoonPhaseII-Win11-NASA
@@ -110,6 +110,23 @@ def tinted_face(diameter, name, small=False):
 SHADOW_RADIUS = 2.7                   # Earth's dark shadow, in Moon radii
 SHADOW_COLOUR = (40, 10, 6)           # the part of the Moon inside the shadow during the partial stages
 SHADOW_STRENGTH = 225
+
+
+MOON_RADIUS = 0.99      # the moon disc's radius as a share of half the picture (as in the original pictures)
+
+
+def big_tint(n, name):
+    """The main moon re-coloured for a special day: the disc picture of that size
+    itself, multiplied by the tint colour. Nothing is sharpened or clipped, so it
+    keeps the disc's own detail (the small calendar moons use tinted_face, which
+    adds contrast to stay readable at 24 pixels)."""
+    colour, brightness, contrast = TINTS[name]
+    if name in HINT_ONLY:
+        colour = tuple(1 - (1 - c) * HINT_LARGE for c in colour)
+        brightness = 1 + (brightness - 1) * HINT_LARGE
+    face = np.asarray(Image.open(os.path.join(G, "disks-%d" % n, "00.png")).convert("RGBA")).astype(np.float32)
+    rgb = np.clip(face[..., :3] * np.array(colour, dtype=np.float32) * brightness, 0, 255)
+    return Image.fromarray(np.dstack([rgb, face[..., 3:]]).astype(np.uint8), "RGBA")
 
 
 def disc(size, colour):
@@ -262,9 +279,9 @@ def make_eclipse_overlays():
     for n in all_sizes():
         out_dir = os.path.join(G, "eclipse-%d" % n)
         os.makedirs(out_dir, exist_ok=True)
-        tinted_face(n, "honey").save(os.path.join(out_dir, "honey.png"), optimize=True)
-        tinted_face(n, "blue").save(os.path.join(out_dir, "blue.png"), optimize=True)
-        tinted_face(n, "blood").save(os.path.join(out_dir, "total.png"), optimize=True)
+        big_tint(n, "honey").save(os.path.join(out_dir, "honey.png"), optimize=True)
+        big_tint(n, "blue").save(os.path.join(out_dir, "blue.png"), optimize=True)
+        big_tint(n, "blood").save(os.path.join(out_dir, "total.png"), optimize=True)
         for name, kind, step in SOLAR_PICTURES:
             solar_picture(n, kind, step).save(os.path.join(out_dir, name + ".png"), optimize=True)
 
@@ -272,7 +289,9 @@ def make_eclipse_overlays():
         ys, xs = np.mgrid[0:n, 0:n]
         x = (xs + 0.5 - r) / r
         y = (ys + 0.5 - r) / r
-        on_moon = np.clip((1 - np.sqrt(x * x + y * y)) * r + 0.5, 0, 1)        # smooth edge of the Moon
+        # smooth edge, at the disc's own radius: a shadow reaching the picture's
+        # edge shows as a dark ring round the moon
+        on_moon = np.clip((MOON_RADIUS - np.sqrt(x * x + y * y)) * r + 0.5, 0, 1)
         for percent in range(4, 101, 4):
             covered = percent / 100.0
             centre = -(SHADOW_RADIUS + 1 - 2 * covered)                        # shadow centre, left of the Moon
@@ -323,7 +342,7 @@ def add_missing_extinction():
 
 
 def pack():
-    out = os.path.join(HERE, "..", "MoonPhaseII-Win11-NASA.gadget")
+    out = os.path.join(HERE, "..", "MoonPhaseII.gadget")     # the original's file name
     if os.path.exists(out):
         os.remove(out)
     count = 0
@@ -334,7 +353,7 @@ def pack():
                 path = os.path.join(root, f)
                 z.write(path, os.path.relpath(path, G).replace(os.sep, "/"))
                 count += 1
-    print("MoonPhaseII-Win11-NASA.gadget: %d files, %.1f MB" % (count, os.path.getsize(out) / 1048576))
+    print("MoonPhaseII.gadget: %d files, %.1f MB" % (count, os.path.getsize(out) / 1048576))
 
 
 if __name__ == "__main__":

@@ -1,7 +1,7 @@
 body
 {
 	width: 260px;
-	height: 300px;
+	height: 355px;
 	margin: 0px;
 	padding: 0px;
 	font-size: 12px;
@@ -30,4 +30,53 @@ body
 select, input
 {
 	font-size: 12px;
+}
+/* Two tabs (Settings, About), styled like the Earth Phase II settings page */
+.tabs
+{
+	font-size: 12px;
+}
+.selTab
+{
+	font-weight: bold;
+	font-size: 14px;
+	color: black;
+	border-top: 1px #666666 solid;
+	border-left: 1px #666666 solid;
+	border-right: 1px #666666 solid;
+	background: #F8F8F8;
+}
+.unSelTab
+{
+	font-size: 14px;
+	color: black;
+	cursor: hand;
+	border: 1px #666666 solid;
+	background: #C0C0C0;
+}
+.page
+{
+	width: 258px;
+	height: 325px;
+	border-left: 1px #666666 solid;
+	border-right: 1px #666666 solid;
+	border-bottom: 1px #666666 solid;
+	background: #F8F8F8;
+}
+.aboutBox
+{
+	margin: 3px;
+	width: 246px;
+}
+.aboutLegend
+{
+	font-style: italic;
+	font-size: 12px;
+	font-weight: bold;
+	color: #800000;
+}
+.aboutText
+{
+	font-size: 12px;
+	text-align: center;
 }

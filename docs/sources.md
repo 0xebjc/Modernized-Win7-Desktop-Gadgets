@@ -6,7 +6,7 @@ Where the original gadgets and the pictures came from.
 
 | Gadget | Author | Links |
 |---|---|---|
-| Earth Phase, Moon Phase II | Mark Crossley | Site: http://www.wilmslowastro.com/ <br> Contact: https://www.wilmslowastro.com/contact/index.htm <br> Also: http://www.markcrossley.co.uk/ (named in the gadgets) |
+| Earth Phase, Moon Phase II | Mark Crossley | Site: http://www.wilmslowastro.com/ <br> Contact: public@wilmslowastro.com (confirmed by the author, December 2026) <br> Also: http://www.markcrossley.co.uk/ (named in the gadgets; no longer online) |
 | World Sunlight Map | g/christensen | Repository: https://github.com/GChristensen/sunligth-world-map-gadget <br> Author on GitHub: https://github.com/GChristensen |
 | Digitalclock | schnawel007 | schnawel007.bplaced.net (named in the gadget; no longer online) |
 
@@ -28,8 +28,9 @@ with credit to NASA. The originals used are in `src/_build/nasa/`.
 
 Credit line: NASA Earth Observatory / NASA Visible Earth.
 
-Not used yet, noted for a sharper Moon: NASA LROC colour map,
+Moon Phase II's moon pictures (from version 2.0.0): NASA LROC colour map,
 https://svs.gsfc.nasa.gov/vis/a000000/a004700/a004720/lroc_color_poles_4k.tif
+(kept as `src/_build/nasa_moon/lroc_color_poles_4k.tif`, 13 MB)
 
 ## Gadget hosts and collections
 
@@ -42,3 +43,16 @@ https://svs.gsfc.nasa.gov/vis/a000000/a004700/a004720/lroc_color_poles_4k.tif
 - 8GadgetPack / GadgetPack: https://gadgetpack.net/ (change log: https://gadgetpack.net/changelog.html)
 - Win7Gadgets: http://win7gadgets.com/
 - Igor Bushyn's gadgets: https://windows10gadgets.pro/
+
+## Live clouds (Earth Phase II, "Use real clouds")
+
+- Live Cloud Maps by Matt Eason: https://github.com/matteason/live-cloud-maps
+- Picture downloaded by the gadget: https://clouds.matteason.co.uk/images/1024x512/clouds.jpg
+  (1024x512 and 2048x1024 exist; an address for a size the site does not have
+  answers with a web page instead of a picture).
+- `src/_build/nasa/clouds_real_2026-12-03.jpg` (the same picture) is what the stored cloud layer
+  ("Use static clouds") is made from.
+- `src/EarthPhase-Win11/clouds_live.jpg` is a complete download of 3 December 2026 (1024x512),
+  shipped in the gadget so that "Use real clouds" shows real clouds on a machine that
+  is never on-line. The gadget replaces it with each newer usable download.
+- Licence terms still to be confirmed before a public release.

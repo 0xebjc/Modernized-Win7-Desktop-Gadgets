@@ -7,6 +7,13 @@
 <script type="text/javascript" src="js/sunlightMap.js"></script>
 </head>
 <body onload="loadSettings();">
+<table class="tabs" width="260" cellpadding="0" cellspacing="0">
+	<tr align="center">
+		<td id="tabSettings" class="selTab" style="height: 21px; width: 50%" onclick="showSettingsTab(0)">Settings</td>
+		<td id="tabAbout" class="unSelTab" style="height: 21px; width: 50%" onclick="showSettingsTab(1)">About</td>
+	</tr>
+</table>
+<div id="pageSettings" class="page">
 <table border="0" width="250" cellpadding="0" cellspacing="0" class="normal">
 	<tr><td width="8">&nbsp;</td><td class="titleHeader"><label for="mapImage">Select map:</label></td></tr>
 	<tr><td>&nbsp;</td><td class="field"><select id="mapImage" style="width: 170px;"></select></td></tr>
@@ -30,6 +37,22 @@
 		<input name="showLocations" type="checkbox" id="showLocations" value="checkbox" />
 		<label for="showLocations" style="white-space: nowrap;">Show location of the Sun and Moon</label>
 	</td></tr>
+	<tr><td>&nbsp;</td><td style="padding-top: 3px; white-space: nowrap;">
+		<input name="showLights" type="checkbox" id="showLights" value="checkbox" />
+		<label for="showLights" style="white-space: nowrap;">Show city lights at night (NASA map)</label>
+	</td></tr>
 </table>
+</div>
+<div id="pageAbout" class="page" style="display: none;">
+	<fieldset class="aboutBox" style="padding-top: 32px;">
+		<div class="aboutText">
+			Version <span id="aboutVersion"></span>&nbsp;- &copy;2011-2026 <a href="https://github.com/GChristensen">g/christensen</a><br /><br />
+			Designed and written by g/christensen.<br />
+			Original gadget and source code:<br />
+			<a href="https://github.com/GChristensen/sunligth-world-map-gadget">github.com/GChristensen</a><br /><br />
+			High res images from <a href="https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/">NASA</a> and thanks to <a href="https://github.com/0xebjc">0xebjc</a> for Win10/11 updates.
+		</div>
+	</fieldset>
+</div>
 </body>
 </html>

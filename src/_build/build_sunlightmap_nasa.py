@@ -36,18 +36,32 @@ if len(sys.argv) > 1:
     WIDTHS = [int(a) for a in sys.argv[1:]]
 JPEG_QUALITY = 93
 LEFT_EDGE_SHIFT = 9.5          # the gadget's map starts at 170.5 West, not 180
-NIGHT = 1 - 127.0 / 255        # same darkening as the gadget's other maps
+# Night side: this share of the day picture's brightness, with the bluish cast
+# of the Earth Phase II globe's night side (its NIGHT_TINT). Trials: the first builds' plain
+# 50% looked washed out next to the globe, 20% too dark on a flat map, 35% better;
+# 27.5% a
+# little too dark; this is half way between the last two. NIGHT_DARKNESS in sunlightMap.js is 100 minus this, in percent.
+NIGHT_LEVEL = 0.3125
 
 # The Earth Phase build script holds the picture treatment (tune_day)
 spec = importlib.util.spec_from_file_location("earth_build", os.path.join(HERE, "build_nasa_variant.py"))
 earth_build = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(earth_build)
 SHARPEN = earth_build.DAY_SHARPEN      # crispness added after shrinking
+_tint = np.array(earth_build.NIGHT_TINT, dtype=np.float32)
+NIGHT_RGB = NIGHT_LEVEL * _tint / _tint[1]          # green keeps NIGHT_LEVEL; red a little less, blue more
 
 # City lights: brightness added to the night picture. Smaller pictures need
 # more, because shrinking averages each light with the dark around it.
 # (360 and 1440 are the values tuned by eye; 720 and 1012 lie in between.)
 LIGHTS_GAIN = {360: 1.7, 400: 1.65, 720: 1.35, 1012: 1.17, 1440: 1.0}
+# Every size's lights are multiplied by this on top of the values above. The
+# night ground is darker than it used to be (NIGHT_LEVEL), which took brightness
+# out of the lit areas as well; this puts it back and a little more.
+LIGHTS_BOOST = 1.3
+# Contrast of the lights: 0 = as made; higher = faint, spread-out lights are
+# dimmed more than dense city areas, which keep their full brightness.
+LIGHTS_CONTRAST = 0.35
 LIGHTS_NATIVE_FROM = 2000      # wider pictures than this get lights made afresh from the NASA night picture
 
 
@@ -123,7 +137,9 @@ def lights_for(width):
 
 def add_lights(night):
     """Night picture plus the city lights for its size."""
-    return Image.fromarray(np.clip(np.asarray(night).astype(np.float32) + lights_for(night.width), 0, 255).astype(np.uint8), "RGB")
+    lights = lights_for(night.width)
+    strength = np.clip(lights.max(axis=2, keepdims=True) / 255.0, 0, 1) ** LIGHTS_CONTRAST
+    return Image.fromarray(np.clip(np.asarray(night).astype(np.float32) + lights * strength * LIGHTS_BOOST, 0, 255).astype(np.uint8), "RGB")
 
 
 LIGHTS_CACHE = {}
@@ -141,7 +157,8 @@ for m in range(1, 13):
         day = shifted.resize((width, width // 2), Image.LANCZOS)
         if SHARPEN:
             day = day.filter(ImageFilter.UnsharpMask(radius=1.0, percent=SHARPEN, threshold=2))
-        night = add_lights(day.point(lambda v: int(v * NIGHT)))
+        dark = Image.fromarray(np.clip(np.asarray(day).astype(np.float32) * NIGHT_RGB, 0, 255).astype(np.uint8), "RGB")
+        night = add_lights(dark)
         for kind, picture in (("day", day), ("night", night)):
             if width == 360:
                 path = os.path.join(OUT, folder, "nasa_%02d_%s.png" % (m, kind))

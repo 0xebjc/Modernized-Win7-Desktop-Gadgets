@@ -521,6 +521,18 @@ function dayInfoTime(jd, day, weekdays)
 // underlined, eclipse names red / orange, moon names amber.
 var DAY_NAMES = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
 
+// v2.0: the moment (Julian date, UT) at which a special day is shown on the main
+// moon when its picture in the info panel is clicked: the middle of an eclipse,
+// or the time of the full moon.
+function specialDayMoment(detail)
+{
+	if (detail.kind == "lunar")
+		return detail.ecl.jdMax;
+	if (detail.kind == "solar")
+		return detail.here.jdMax;
+	return detail.jdFull;
+}
+
 function dayInfoHtml(detail, day, lat, lonEast, weekdays, months, headMoon)
 {
 	function value(t)   { return "<b style='color:#FFE08A'>" + t + "</b>"; }
@@ -608,7 +620,7 @@ function dayInfoHtml(detail, day, lat, lonEast, weekdays, months, headMoon)
 	}
 
 	return "<span style='color:#FFFFFF;font-size:x-small;font-weight:bold'>" + title + "</span>"
-		+ "<img src='" + headMoon + "' width='28' height='28' alt='' style='vertical-align:middle;margin-left:3px;border:0'><br>"
+		+ "<img id='dayInfoMoon' src='" + headMoon + "' width='28' height='28' alt='' style='vertical-align:middle;margin-left:3px;border:0'><br>"
 		+ "Day " + value(day.getDate() + " " + months[day.getMonth()] + " (" + DAY_NAMES[day.getDay()] + ")") + "<br>"
 		+ GAP + body;
 }

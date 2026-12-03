@@ -8,9 +8,10 @@ import os, zipfile
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.join(HERE, "..")
 
-def pack(name):
+def pack(name, out_name=None):
     folder = os.path.join(ROOT, name)
-    out = os.path.join(ROOT, name + ".gadget")
+    out_name = out_name or name
+    out = os.path.join(ROOT, out_name + ".gadget")
     if os.path.exists(out):
         os.remove(out)
     count = 0
@@ -21,7 +22,7 @@ def pack(name):
                 path = os.path.join(root, f)
                 z.write(path, os.path.relpath(path, folder).replace(os.sep, "/"))
                 count += 1
-    print("%s.gadget: %d files, %.1f MB" % (name, count, os.path.getsize(out) / 1048576))
+    print("%s.gadget: %d files, %.1f MB" % (out_name, count, os.path.getsize(out) / 1048576))
 
 pack("EarthPhase-Win11")
-pack("WorldSunlightMap-Win11-NASA")
+pack("WorldSunlightMap-Win11-NASA", "WorldSunlightMap")

@@ -24,9 +24,8 @@ def edit(path, enc, pairs):
     open(full, "wb").write(text.encode(enc))
 
 
-# Name and identity, so it installs beside the original gadget
+# Own identity (the visible name stays "Moon Phase II", as in the original)
 edit("gadget.xml", "utf-8", [
-    ("<name>Moon Phase II</name>", "<name>Moon Phase II NASA (Win11)</name>"),
     ("<namespace>MarkCrossley.co.uk</namespace>", "<namespace>MarkCrossley.co.uk.win11.nasa</namespace>"),
 ])
 
@@ -491,11 +490,11 @@ edit("MoonPhaseII.css", "utf-8-sig", [
 ])
 # ---- Version shown on the About tab and in the gadget gallery ----
 edit("gadget.xml", "utf-8", [
-    ("<version>1.6.0</version>", "<version>1.8.0</version>"),
+    ("<version>1.6.0</version>", "<version>2.0.0</version>"),
     ("<copyright>©2009 M Crossley</copyright>", "<copyright>©2009-2026 M Crossley</copyright>"),
 ])
 edit("setup.html", "utf-16", [
-    # "Version 1.6.0 - (c)2009" becomes "Version 1.8.0 - (c)2009-2026" (same wording as
+    # "Version 1.6.0 - (c)2009" becomes "Version 2.0.0 - (c)2009-2026" (same wording as
     # Earth Phase); the author's name and link after it are left exactly as they were
     ('Version <div id="divVersion" style="display: inline"></div>&nbsp;- ©2009 <a href=',
      'Version <div id="divVersion" style="display: inline"></div>&nbsp;- ©2009-2026 <a href='),
@@ -582,9 +581,10 @@ edit("setup.html", "utf-16", [
 # (A trial with the box at the moon's own size, 64, brought the stretch back
 # when the gadget is first drawn and when the info panel opens, so the box
 # stays at 96 - see MIN_GADGET_BOX.)
-# ---- Shipped defaults: 130 for both sizes (personal sizes belong in the host's settings file) ----
+# ---- Shipped defaults: as the original (personal sizes belong in the host's settings file) ----
 edit("Settings.ini", "latin-1", [
-    ('img_size="200"\nsmall_size="64"\n', 'img_size="130"\nsmall_size="130"\n'),
+    # the original gadget's defaults: 130 small (its fixed docked size), 200 enlarged
+    ('img_size="200"\nsmall_size="64"\n', 'img_size="200"\nsmall_size="130"\n'),
 ])
 # ---- Small moons: a 130 box with the moon in its top right corner ----
 # Tests showed the gadget host slides a gadget sideways at start-up until a
@@ -936,5 +936,220 @@ function calendar_Initialize()
 	gCalendar = new Calendar(CalendarBackground);
 	addGotoButton();
 """),
+])
+
+# ---- v2.0.0: About tab laid out like Earth Phase II ----
+# Donate button and e-mail link (the author's own, as in Earth Phase), spelling
+# of the book title, a credit line, and the red italic "Information" heading.
+# The gadget program shows at most about 400 pixels of a settings page, so the
+# tab is kept compact: no "Information" heading and no blank line above the box,
+# 12 px text, 16 px gaps instead of blank lines, credits in 11 px. The tab
+# pages start one pixel lower (33) so the line under the unselected tabs shows.
+shutil.copyfile(os.path.join(HERE, "moon_new_files", "btn_donate_SM.gif"), os.path.join(G, "graphics", "btn_donate_SM.gif"))
+GAP = '<div style="height: 16px; font-size: 1px; line-height: 1px; overflow: hidden;"></div>'
+edit("setup.html", "utf-16", [
+    ("""	<div id="setupAbout" style="visibility:hidden; left: 0px; top: 32px; height: 311px;">
+		<br/>
+		<fieldset name="Group1" style="width: 253px; margin: 3px;">
+			<legend style="font-weight: bold">Information</legend>
+			<div class="style1"><br />
+""", """	<div id="setupAbout" style="visibility:hidden; left: 0px; top: 33px; height: 366px;">
+		<fieldset name="Group1" style="width: 253px; margin: 3px; padding-top: 32px;">
+			<div class="style1" style="font-size: 12px;">
+"""),
+    ("""<a href="http://www.skymap.com/">SkyMap Pro</a>.<br />
+				Code borrowed from numerous sources""", """<a href="http://www.skymap.com/">SkyMap Pro</a>. Code borrowed<br />
+				from numerous sources"""),
+    ("""				<a href="" onclick="readMe()" >View Read Me file</a><br/>
+				<br/>
+				Designed and written by Mark Crossley, ported from a Yahoo! Widget of the same name.<br /><br />
+				<button type="button" onclick="newVerCheck()">Check for updated version</button>
+""", """				""" + GAP + """
+				Designed and written by Mark Crossley, ported from Yahoo! widget. <a href="" onclick="readMe()" >Read Me</a><br />
+				""" + GAP + """
+				If you like this Gadget, why not make a small donation to encourage the author?<br/>
+				<a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=KHNUWAD393HMG">
+					<img src="graphics/btn_donate_SM.gif" style="border-width: 0" alt="" />
+				</a><br />
+				""" + GAP + """
+				Say thanks or want help w/translations?<br />
+				<a href="mailto:public@wilmslowastro.com">Drop me an email</a> and I'll let you know.<br />
+				""" + GAP + """
+				<button type="button" onclick="newVerCheck()">Check for updated version</button>
+"""),
+    ("""			<div id="aboutUpdate" class="style1"><br />
+""", """			<div id="aboutUpdate" class="style1" style="font-size: 11px;">""" + GAP + """
+"""),
+    ("""<i>Astronomical Alogorithms</i> by Jean Meeus.
+""", """<i>Astronomical Algorithms</i> by Jean Meeus.<br />
+				High res images from <a href="https://svs.gsfc.nasa.gov/4720/">NASA</a> and thanks<br />
+				to <a href="https://github.com/0xebjc">0xebjc</a> for Win10/11 updates.
+"""),
+    # the longer About tab needs a taller settings page (all four tabs share one size)
+    ('<div id="setupLocation" style="visibility:visible; left: 0px; top: 32px; height: 311px;">',
+     '<div id="setupLocation" style="visibility:visible; left: 0px; top: 33px; height: 366px;">'),
+    ('<div id="setupView" style="visibility:hidden; left: 0px; top: 32px; height: 311px;">',
+     '<div id="setupView" style="visibility:hidden; left: 0px; top: 33px; height: 366px;">'),
+    ('<div id="setupDateTime" style="visibility:hidden; left: 0px; top: 32px; height: 311px;">',
+     '<div id="setupDateTime" style="visibility:hidden; left: 0px; top: 33px; height: 366px;">'),
+])
+edit("MoonPhaseII.css", "utf-8-sig", [
+    ("""	width: 280px;
+	height: 344px;""", """	width: 280px;
+	height: 400px;"""),
+])
+
+# ---- v2.0.0: spelling in the Read Me, change log and constellation list ----
+# The Read Me is replaced: it describes the rebuilt gadget and keeps the author's
+# change log (with its spelling corrected).
+shutil.copyfile(os.path.join(HERE, "moon_new_files", "ReadMe.txt"), os.path.join(G, "ReadMe.txt"))
+edit("ChangeLog.txt", "latin-1", [
+    ("over come", "overcome"),
+])
+edit("constellation.js", "latin-1", [
+    ('"Columbia"', '"Columba"'),      # the constellation of the Dove
+])
+
+# ---- v2.0.0: click the moon in the calendar's info panel to see that day on the main moon ----
+# The main moon is drawn for the special day's moment (middle of the eclipse, or
+# the time of the full moon). It stays until the month is changed, the "go to
+# month" button is pressed or the calendar closes - not when the panel goes away.
+edit("moon_phase_ii.js", "utf-8", [
+    ("""	//set the current date/time, lat long etc
+	setObserver(false);
+""", """	//set the current date/time, lat long etc
+	setObserver(false);
+	//Win11 rebuild: a special day picked in the calendar is shown instead, for the moment
+	if (g_previewDate !== null)
+	{
+		observer.year = g_previewDate.getFullYear();
+		observer.month = g_previewDate.getMonth() + 1;
+		observer.day = g_previewDate.getDate();
+		observer.hours = g_previewDate.getHours();
+		observer.minutes = g_previewDate.getMinutes();
+		observer.seconds = 0;
+		observer.tz = g_previewDate.getTimezoneOffset();
+	}
+"""),
+    ("""function flyoutClosed()
+{
+""", """//Win11 rebuild: the calendar's info panel can show a special day on the main moon.
+//previewMoonAt(time) draws the moon for that moment (milliseconds, as Date.getTime
+//gives them); previewMoonEnd() goes back to the gadget's own date and time.
+var g_previewDate = null;
+
+function previewMoonAt(time)
+{
+	g_previewDate = new Date(+time);
+	updateImage();
+}
+
+function previewMoonEnd()
+{
+	if (g_previewDate === null)
+		return;
+	g_previewDate = null;
+	//a date set in the settings is kept in the observer itself: put it back
+	if (PREF.Realtime == "1")
+	{
+		observer.year = +PREF.Year;
+		observer.month = +PREF.Month;
+		observer.day = +PREF.Day;
+		observer.hours = +PREF.Hour;
+		observer.minutes = +PREF.Minute;
+		observer.seconds = 0;
+	}
+	updateImage();
+}
+
+function flyoutClosed()
+{
+    previewMoonEnd();
+"""),
+])
+edit("calendar.js", "ascii", [
+    ("""	gDayInfoPanel.innerHTML = gDayInfoCache[key];
+""", """	gDayInfoPanel.innerHTML = gDayInfoCache[key];
+	//v2.0: a click anywhere on the panel shows the day's moment (the middle of
+	//the eclipse, or the time of the full moon) on the main moon
+	gDayInfoPanel.onclick = function ()
+	{
+		try { System.Gadget.document.parentWindow.previewMoonAt(jdToDate(specialDayMoment(detail)).getTime()); }
+		catch (e) { }
+	};
+"""),
+    ("""function clearDayInfo()
+{
+	hideGoto();
+""", """//v2.0: the main moon goes back to its own date and time
+function endMoonPreview()
+{
+	try { System.Gadget.document.parentWindow.previewMoonEnd(); }
+	catch (e) { }
+}
+
+function clearDayInfo()
+{
+	endMoonPreview();
+	hideGoto();
+"""),
+    ("""function showGoto()
+{
+	hideDayInfo();
+""", """function showGoto()
+{
+	endMoonPreview();
+	hideDayInfo();
+"""),
+])
+
+# ---- v2.0.0: click any day of the calendar to see that day's moon on the main moon ----
+# Ordinary days get a click area (special days already have their info panel,
+# which does the same for the event's moment when clicked). Changing the month,
+# the "go to month" button or closing the calendar puts the main moon back
+# (clearDayInfo / showGoto / flyoutClosed).
+edit("calendar.js", "ascii", [
+    ("""						addDayHover(iLeft, vTop, this.ImageWidth, this.ImageHeight, specialDetail, stepDate, placeLat, placeLonEast, headMoon);
+					}
+""", """						addDayHover(iLeft, vTop, this.ImageWidth, this.ImageHeight, specialDetail, stepDate, placeLat, placeLonEast, headMoon);
+					}
+					else
+						addDayClick(iLeft, vTop, this.ImageWidth, this.ImageHeight, stepDate);
+"""),
+    ("""function showDayInfo(detail, day, lat, lonEast, headMoon)
+{
+""", """//v2.0: an invisible click area over an ordinary day. A click draws the main
+//moon for that day at noon - the moment the calendar's own small moon is for.
+function addDayClick(left, top, width, height, day)
+{
+	var noon = new Date(day.getFullYear(), day.getMonth(), day.getDate(), 12, 0, 0).getTime();
+	var area = document.createElement("img");
+	area.src = "graphics/Clear.png";
+	area.style.position = "absolute";
+	area.style.left = left + "px";
+	area.style.top = top + "px";
+	area.style.width = width + "px";
+	area.style.height = height + "px";
+	area.style.border = "0";
+	area.style.cursor = "hand";
+	area.style.zIndex = 20;
+	area.onclick = function ()
+	{
+		try { System.Gadget.document.parentWindow.previewMoonAt(noon); }
+		catch (e) { }
+	};
+	document.body.appendChild(area);
+	gDayHoverAreas[gDayHoverAreas.length] = area;
+}
+
+function showDayInfo(detail, day, lat, lonEast, headMoon)
+{
+"""),
+])
+
+# ---- v2.0.0: a freshly added gadget shows the moon now ----
+# The original shipped with a fixed date (20 December 2009, 23:00) switched on.
+edit("Settings.ini", "latin-1", [
+    ('realtime="1"\n', 'realtime="0"\n'),
 ])
 print("code changes applied")

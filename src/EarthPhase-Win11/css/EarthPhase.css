@@ -58,7 +58,7 @@ div#popup_Image {
 	margin: 0px;
 	border: 0px;
 	width: 280px;
-	height: 375px;
+	height: 395px;
 	position: absolute;
 	padding: 0px;
 	left: 0px;
@@ -115,7 +115,7 @@ div.centered {
 	font-weight: bold;
 	font-size: 14px;
 	color: black;
-	border-bottom: 1px #C0C0C0 solid!important;
+	border-bottom: 1px #F8F8F8 solid!important;
 	border-top: 1px #666666 solid;
 	border-right: 1px #666666 solid!important;
 	border-left: 1px #666666 solid!important;
@@ -136,8 +136,8 @@ table {
 
 .setupDivVisible {
 	left: 3px;
-	top: 32px;
-	height: 350px;
+	top: 33px;
+	height: 370px;
 	visibility: visible;
 	border-left: 1px solid #666666;
 	border-right: 1px solid #666666;
@@ -147,14 +147,14 @@ table {
 	margin: 0px;
 	padding: 0px;
 	width: 268px;
-	height: 340px;
+	height: 360px;
 	background-color: #F8F8F8;
 }
 
 
 .setupDivHidden {
 	left: 3px;
-	top: 32px;
+	top: 33px;
 	visibility: hidden;
 	border-left: 1px solid #666666;
 	border-right: 1px solid #666666;
@@ -164,7 +164,7 @@ table {
 	margin: 0px;
 	padding: 0px;
 	width: 268px;
-	height: 340px;
+	height: 360px;
 	background: #C0C0C0;
 }
 

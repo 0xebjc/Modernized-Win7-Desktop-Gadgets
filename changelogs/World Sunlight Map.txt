@@ -1,9 +1,36 @@
 World Sunlight Map - Windows 11 rebuild
 Original gadget (c) 2011 g/christensen. Modified copy, 2026-11.
 Host tested: Windows 11 23H2 + Desktop Gadgets Revived 2.0 (Microsoft sidebar.exe), Windows 10 1809.
-Installs beside the original (new name and namespace).
+Uses the original's name. Installs beside the original (own file name and namespace;
+the original file was sunligth-world-map.gadget).
 
-WorldSunlightMap-Win11-NASA.gadget   v2.2.0   (base: World Sunlight Map v1.0.0.0)
+WorldSunlightMap.gadget   v2.3.0   (base: World Sunlight Map v1.0.0.0)
+
+v2.3.0  (2026-12-03)   since v2.2.0, published 2026-11-29
+- NASA map: night side at 31% of daylight brightness with a slight blue
+  cast (was a plain 50%). City lights are added 30% brighter than before
+  on top, with a contrast curve: dense areas keep full brightness, faint
+  spread-out lights are dimmed (LIGHTS_CONTRAST 0.35). With the lights switched off the night is the day picture under
+  69% black.
+- Day/night edge: the fade runs from the sun 8 degrees above the horizon
+  to 10 below (was 2 above to 10 below), in 10-18 steps (was 5-10), with a
+  smooth S-shaped curve (was squared).
+- New setting "Show city lights at night (NASA map)", on by default. Off:
+  the night side is the day picture darkened, drawn as black pieces
+  (twilight bands in proportion); no extra pictures.
+- A freshly added gadget shows the whole world, as the original did (was
+  the Americas). The regions are still in the settings.
+- Settings page: two tabs. "Settings" holds the options as before; new
+  "About" tab with the version, the author (linked to his GitHub page and
+  the original gadget's repository) and a credit line for the NASA pictures
+  and the Windows 11 rebuild. Page 30 px taller for the tab strip.
+- Name shown in the gadget gallery is "World Sunlight Map" again (was
+  "World Sunlight Map NASA (Win11)").
+- File name is WorldSunlightMap.gadget (was WorldSunlightMap-Win11-NASA.gadget).
+  Settings are kept per file name: a gadget installed from the old file keeps
+  running beside this one until it is removed.
+
+v2.2.0 and earlier
 
 Fixed
 - Pink/magenta drawing on Windows 11 (seen with the gadget across two

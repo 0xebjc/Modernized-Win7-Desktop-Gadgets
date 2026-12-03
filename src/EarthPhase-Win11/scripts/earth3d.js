@@ -37,6 +37,15 @@ var Earth3D = (function () {
 	var SHINE_SIZE = 14;          // larger = smaller, tighter glint
 	var LIGHTS_FLOOR = 10;        // ignore the faint glow in the night picture
 	var LIGHTS_GAIN = 2.2;        // brightness of city lights
+	// On a small globe every pixel averages many lights, which blends them into
+	// a dull haze. Small globes therefore get stronger lights with more contrast
+	// (faint lights fainter, so cities stand out); large globes, where the single
+	// lights can be seen, are left as they are. In between the two are mixed.
+	var LIGHTS_SMALL_SIZE = 150;      // globes up to this size get the full treatment
+	var LIGHTS_LARGE_SIZE = 350;      // globes from this size on get none
+	var LIGHTS_SMALL_GAIN = 3.6;      // brightness of the brightest lights on a small globe
+	var LIGHTS_SMALL_CONTRAST = 0.8;  // 0 = all lights alike; higher = faint lights fainter
+	var LIGHTS_PEAK = 118;            // the brightest value a light has in the lights picture
 
 	// The night side is drawn a little brighter than the raw "shadow density"
 	// value, so that land and cloud stay faintly visible as in the original.
@@ -96,6 +105,7 @@ var Earth3D = (function () {
 		ambient: 0.05,            // brightness of the night side; 999 = no shading
 		map: 0,                   // 0 default, 1 topographic, 2 sea floor
 		clouds: false,
+		realClouds: false,        // true = "Use real clouds": a live cloud picture from the Internet
 		lights: false,
 		background: [0, 0, 0],    // colour around the globe
 		transparent: false        // true = nothing drawn around the globe
@@ -250,7 +260,320 @@ var Earth3D = (function () {
 		return (size <= 220) ? 512 : 1024;
 	}
 
+	// ------------------------------------------------------------ live clouds
+	// "Use real clouds": a cloud picture of the whole Earth from the Internet in
+	// place of the stored one. Source: Live Cloud Maps by Matt Eason
+	// (https://github.com/matteason/live-cloud-maps), a new picture every three
+	// hours. The gadget program cannot read the pixels of a downloaded JPEG, so
+	// Windows' own picture library (WIA) turns the file into a plain .bmp, whose
+	// bytes are then read. Nothing outside Windows is needed. Whenever a step
+	// fails, the stored clouds are shown and the download is tried again later.
+	var LIVE_URL = "https://clouds.matteason.co.uk/images/";
+	var LIVE_REFRESH_MS = 3 * 60 * 60 * 1000;     // a fresh picture this often
+	var LIVE_RETRY_MS = 30 * 60 * 1000;           // after a failure, wait this long
+	// The download is much fuller and brighter than the stored cloud picture, so
+	// it gets the same treatment that one had (build_nasa_variant.py, make_clouds):
+	// thin cloud and haze removed, solid cloud kept, soft edges, and the far north
+	// and south faded out (the source has no real data there).
+	var LIVE_SOURCE_WIDTH = 1024; // the size that is downloaded (1024 x 512)
+	var LIVE_LOW = 200;           // grey level of the download below which there is no cloud at all
+	var LIVE_HIGH = 252;          // grey level that counts as solid cloud
+	var LIVE_AMOUNT = 0.65;       // overall strength, 1 = as solid as the source allows
+	var LIVE_FADE_FROM = 48;      // clouds fade out towards the poles from this latitude...
+	var LIVE_FADE_TO = 60;        // ...and are gone by this one
+	// Where the service has no satellite data yet it fills the gap by smearing
+	// the nearest value sideways, which shows as long horizontal streaks (like a
+	// comb drawn across the picture). Such a gap covers a range of longitudes
+	// from top to bottom, so it is looked for column by column: in a real cloud
+	// picture neighbouring pixels differ, in a smear they are the same. In gap
+	// columns the stored clouds are shown instead, so the globe has live clouds
+	// where the service has them and the stored ones elsewhere. If more than
+	// LIVE_MAX_GAPS of the picture is gaps, it is not used at all (the picture
+	// before it, or the stored clouds, stay; the download is tried again later).
+	var LIVE_FLAT_DIFF = 1;       // grey levels between neighbours that still count as "the same"
+	var LIVE_GAP_SHARE = 0.80;    // a column is a gap when this share of its cloudy pixels is "the same"
+	// Next to a gap the picture comes from the very edge of a satellite's view,
+	// where everything looks washed out (a pale veil with a straight edge). So
+	// this much is dropped on each side of a gap as well, and after that the
+	// live clouds are blended in over LIVE_GAP_BLEND degrees - no hard seam.
+	var LIVE_GAP_MARGIN = 18;     // degrees of longitude
+	var LIVE_GAP_BLEND = 12;      // degrees of longitude
+	var LIVE_MAX_GAPS = 0.85;
+	var WIA_BMP = "{B96B3CAB-0728-11D3-9D7B-0000F81EF32E}";
+	var LIVE_KEPT_FILE = "clouds_live.jpg";   // the last usable download, kept in the gadget's folder
+	var live = {};                // picture width -> { tex, loaded, tried, busy }
+
+	// The live cloud picture of this width, or null while there is none (yet).
+	function liveClouds(width) {
+		var now = new Date().getTime();
+		var entry = live[width];
+		if (!entry) {
+			entry = live[width] = { tex: null, loaded: 0, tried: 0, busy: false };
+			// the picture kept from an earlier download shows at once (and stays if
+			// there is no Internet connection); a fresh one is fetched all the same
+			try {
+				var kept = folder + "\\" + LIVE_KEPT_FILE;
+				if (new ActiveXObject("Scripting.FileSystemObject").FileExists(kept))
+					entry.tex = cloudsFromFile(kept, width, storedTexture("clouds"));
+			}
+			catch (e) {
+				entry.tex = null;
+			}
+		}
+		var due = (entry.tex === null) || (now - entry.loaded > LIVE_REFRESH_MS);
+		if (due && !entry.busy && now - entry.tried > LIVE_RETRY_MS) {
+			entry.tried = now;
+			fetchLiveClouds(width, entry);
+		}
+		return entry.tex;
+	}
+
+	function fetchLiveClouds(width, entry) {
+		try {
+			var request = new ActiveXObject("Microsoft.XMLHTTP");
+			entry.busy = true;
+			// the number on the end only keeps Windows from handing back an old copy
+			request.open("GET", LIVE_URL + LIVE_SOURCE_WIDTH + "x" + (LIVE_SOURCE_WIDTH / 2) + "/clouds.jpg?h="
+				+ Math.floor(new Date().getTime() / 3600000), true);
+			request.onreadystatechange = function () {
+				if (request.readyState !== 4)
+					return;
+				var ok = false;
+				try {
+					// (an address the site does not know answers with a web page, not a picture)
+					if (request.status === 200 && ("" + request.getResponseHeader("Content-Type")).indexOf("image") >= 0) {
+						entry.tex = cloudsFromJpeg(request.responseBody, width, storedTexture("clouds"));
+						entry.loaded = new Date().getTime();
+						ok = true;
+					}
+				}
+				catch (e) {
+				}
+				request.onreadystatechange = function () { };
+				entry.busy = false;
+				if (ok)
+					draw();
+			};
+			request.send();
+		}
+		catch (e) {
+			entry.busy = false;
+		}
+	}
+
+	// Downloaded JPEG (bytes) -> cloud picture as the drawing code wants it.
+	// A download that turns out usable is kept as clouds_live.jpg in the gadget's
+	// folder: it is what "real clouds" shows the next time the gadget starts
+	// without an Internet connection, in place of the stored clouds.
+	function cloudsFromJpeg(body, width, stored) {
+		var fresh = folder + "\\clouds_new.jpg";
+		var stream = new ActiveXObject("ADODB.Stream");
+		stream.Type = 1;
+		stream.Open();
+		stream.Write(body);
+		stream.SaveToFile(fresh, 2);
+		stream.Close();
+		var texture;
+		try {
+			texture = cloudsFromFile(fresh, width, stored);
+		}
+		catch (e) {
+			deleteFile(fresh);
+			throw e;
+		}
+		try {
+			new ActiveXObject("Scripting.FileSystemObject").CopyFile(fresh, folder + "\\" + LIVE_KEPT_FILE, true);
+		}
+		catch (e2) {
+		}
+		deleteFile(fresh);
+		return texture;
+	}
+
+	// A JPEG file -> cloud picture. Windows' picture library (WIA) writes it out
+	// as a .bmp, whose bytes are read as base64 text.
+	function cloudsFromFile(jpg, width, stored) {
+		var bmp = folder + "\\clouds_live.bmp";
+		deleteFile(bmp);
+		var image = new ActiveXObject("WIA.ImageFile");
+		image.LoadFile(jpg);
+		var process = new ActiveXObject("WIA.ImageProcess");
+		process.Filters.Add(process.FilterInfos.Item("Convert").FilterID);
+		process.Filters.Item(1).Properties.Item("FormatID").Value = WIA_BMP;
+		image = process.Apply(image);
+		image.SaveFile(bmp);
+
+		var stream = new ActiveXObject("ADODB.Stream");
+		stream.Type = 1;
+		stream.Open();
+		stream.LoadFromFile(bmp);
+		var xml = new ActiveXObject("Microsoft.XMLDOM");
+		var node = xml.createElement("b");
+		node.dataType = "bin.base64";
+		node.nodeTypedValue = stream.Read();
+		stream.Close();
+		var text = ("" + node.text).replace(/\s+/g, "");
+		deleteFile(bmp);
+		return cloudsFromBmp(text, LIVE_SOURCE_WIDTH, width, stored);
+	}
+
+	// A .bmp file as base64 text -> { w, h, ch: 1, data: one cloud value per pixel }.
+	// The file is sourceWidth wide; the result is width wide (the same, or half:
+	// then four pixels are averaged into one). Handles 8, 24 and 32 bit files,
+	// stored bottom-up or top-down. stored = the gadget's own cloud picture of
+	// the same size (or null): it fills the columns where the file has no data.
+	function cloudsFromBmp(text, sourceWidth, width, stored) {
+		function byteAt(k) {
+			var g = Math.floor(k / 3), r = k - g * 3, i = g * 4;
+			var b = VAL[text.charCodeAt(i + 1)];
+			if (r === 0) return (VAL[text.charCodeAt(i)] << 2) | (b >> 4);
+			var c = VAL[text.charCodeAt(i + 2)];
+			if (r === 1) return ((b & 15) << 4) | (c >> 2);
+			return ((c & 3) << 6) | VAL[text.charCodeAt(i + 3)];
+		}
+		function number(k, bytes) {
+			var v = 0;
+			for (var n = bytes - 1; n >= 0; n--) v = v * 256 + byteAt(k + n);
+			return v;
+		}
+		if (byteAt(0) !== 66 || byteAt(1) !== 77)
+			throw new Error("not a bmp file");
+		var start = number(10, 4), headerSize = number(14, 4);
+		var sw = number(18, 4), sh = number(22, 4), bits = number(28, 2);
+		var bottomUp = true;
+		if (sh > 2147483647) { sh = 4294967296 - sh; bottomUp = false; }
+		var factor = sourceWidth / width;
+		if (sw !== sourceWidth || sh !== sourceWidth / 2 || (factor !== 1 && factor !== 2)
+			|| (bits !== 8 && bits !== 24 && bits !== 32))
+			throw new Error("unexpected bmp file");
+
+		// grey level in the file -> cloud (0..255), before the fade towards the poles
+		var tone = [], grey = [], n, c;
+		for (n = 0; n < 256; n++) {
+			c = (n - LIVE_LOW) / (LIVE_HIGH - LIVE_LOW);
+			if (c < 0) c = 0; else if (c > 1) c = 1;
+			tone[n] = c * c * (3 - 2 * c) * LIVE_AMOUNT * 255;
+			// a grey file keeps its grey levels in a colour table
+			grey[n] = (bits === 8) ? byteAt(14 + headerSize + n * 4 + 1) : n;
+		}
+		var step = bits >> 3;
+		var rowSize = ((bits * sw + 31) >> 5) << 2;
+		var first = (bits === 8) ? 0 : 1;      // the green byte of a colour pixel
+		var w = width, h = width / 2;
+		var x, y, k, lat, fade, row, v, last;
+
+		// First the rows that are used (those not faded out) as grey levels, and
+		// for every column how many of its cloudy pixels equal their left neighbour.
+		var firstRow = -1, lastRow = -1;
+		for (y = 0; y < sh; y++) {
+			lat = Math.abs(90 - (y + 0.5) * 180 / sh);
+			if (lat < LIVE_FADE_TO) {
+				if (firstRow < 0) firstRow = y;
+				lastRow = y;
+			}
+		}
+		var rows = [], lit = new Array(sw), flat = new Array(sw);
+		for (x = 0; x < sw; x++) { lit[x] = 0; flat[x] = 0; }
+		for (y = firstRow; y <= lastRow; y++) {
+			row = new Array(sw);
+			k = start + (bottomUp ? sh - 1 - y : y) * rowSize + first;
+			last = -999;
+			for (x = 0; x < sw; x++) {
+				v = grey[byteAt(k)];
+				k += step;
+				row[x] = v;
+				if (v > LIVE_LOW && v < 250) {
+					lit[x]++;
+					if (Math.abs(v - last) <= LIVE_FLAT_DIFF) flat[x]++;
+				}
+				last = v;
+			}
+			rows[y - firstRow] = row;
+		}
+
+		// Gap columns, and for every column how far it is from the nearest one
+		// (going round the globe both ways)
+		var far = sw * 2, gapCount = 0, dist = new Array(sw), run, j;
+		for (x = 0; x < sw; x++) {
+			dist[x] = (lit[x] >= 12 && flat[x] / lit[x] >= LIVE_GAP_SHARE) ? 0 : far;
+			if (dist[x] === 0) gapCount++;
+		}
+		if (gapCount / sw > LIVE_MAX_GAPS)
+			throw new Error("too much of the cloud picture is missing");
+		if (gapCount > 0) {
+			run = far;
+			for (j = 0; j < 2 * sw; j++) {          // left to right, twice round
+				x = j % sw;
+				run = (dist[x] === 0) ? 0 : run + 1;
+				if (run < dist[x]) dist[x] = run;
+			}
+			run = far;
+			for (j = 2 * sw - 1; j >= 0; j--) {     // and right to left
+				x = j % sw;
+				run = (dist[x] === 0) ? 0 : run + 1;
+				if (run < dist[x]) dist[x] = run;
+			}
+		}
+		// share of the stored clouds in each column: 1 in and beside a gap, then
+		// falling to 0 (all live) over the blend distance
+		var margin = sw * LIVE_GAP_MARGIN / 360, blend = sw * LIVE_GAP_BLEND / 360;
+		var gap = new Array(sw);
+		for (x = 0; x < sw; x++) {
+			v = (margin + blend - dist[x]) / blend;
+			gap[x] = (v < 0) ? 0 : ((v > 1) ? 1 : v);
+		}
+
+		function cloudAt(sourceY, sourceX) {
+			return tone[rows[sourceY - firstRow][sourceX]];
+		}
+
+		// what is shown in a gap column: the stored clouds, if they are at hand
+		var filler = (stored && stored.data && stored.w === w && stored.h === h) ? stored.data : null;
+		var data = new Array(w * h);
+		var p = 0;
+		for (y = 0; y < h; y++) {
+			lat = Math.abs(90 - (y + 0.5) * 180 / h);
+			fade = (LIVE_FADE_TO - lat) / (LIVE_FADE_TO - LIVE_FADE_FROM);
+			if (fade <= 0) {
+				// beyond the live picture's reach: the stored clouds (they fade out further north and south)
+				for (x = 0; x < w; x++) { data[p] = (filler !== null) ? filler[p] : 0; p++; }
+				continue;
+			}
+			if (fade > 1) fade = 1;
+			var share, liveValue;
+			for (x = 0; x < w; x++) {
+				share = (factor === 1) ? gap[x] : gap[2 * x];
+				if (share >= 1)
+					v = (filler !== null) ? filler[p] : 0;
+				else {
+					if (factor === 1)
+						liveValue = cloudAt(y, x) * fade;
+					else
+						liveValue = (cloudAt(2 * y, 2 * x) + cloudAt(2 * y, 2 * x + 1)
+							+ cloudAt(2 * y + 1, 2 * x) + cloudAt(2 * y + 1, 2 * x + 1)) * 0.25 * fade;
+					v = Math.round(liveValue * (1 - share) + ((filler !== null) ? filler[p] : 0) * share);
+				}
+				// towards the poles the stored clouds come in as the live ones fade out
+				if (fade < 1 && filler !== null && filler[p] * (1 - fade) > v)
+					v = Math.round(filler[p] * (1 - fade));
+				data[p++] = v;
+			}
+		}
+		return { w: w, h: h, ch: 1, text: "", data: data };
+	}
+
 	function getTexture(name) {
+		// live clouds, once they have arrived; until then (and offline) the stored ones
+		if (name === "clouds" && state.realClouds) {
+			var storedClouds = storedTexture(name);      // asked for first: it also fills gaps in the live picture
+			var liveTexture = (storedClouds !== null) ? liveClouds(textureWidth(name)) : null;
+			return (liveTexture !== null) ? liveTexture : storedClouds;
+		}
+		return storedTexture(name);
+	}
+
+	// A picture that comes with the gadget (a file in the textures folder).
+	function storedTexture(name) {
 		var key = name + "_" + textureWidth(name);
 		if (textures[key]) {
 			if (textures[key].data === null)
@@ -332,6 +655,12 @@ var Earth3D = (function () {
 		if (hasClouds) { cW = o.clouds.w; cH = o.clouds.h; cT = o.clouds.data; }
 		var hasLights = !!o.lights, lW = 0, lH = 0, lT = "";
 		if (hasLights) { lW = o.lights.w; lH = o.lights.h; lT = o.lights.data; }
+		// how much of the small-globe lights treatment this globe gets (1 = all, 0 = none);
+		// it goes by the globe's own size, not by the smaller picture drawn while dragging
+		var smallShare = (LIGHTS_LARGE_SIZE - size) / (LIGHTS_LARGE_SIZE - LIGHTS_SMALL_SIZE);
+		if (smallShare < 0) smallShare = 0; else if (smallShare > 1) smallShare = 1;
+		var lightsGain = LIGHTS_GAIN + (LIGHTS_SMALL_GAIN - LIGHTS_GAIN) * smallShare;
+		var lightsContrast = LIGHTS_SMALL_CONTRAST * smallShare;
 
 		var shading = (o.ambient < 100);
 		var ambient = shading ? Math.min(o.ambient * AMBIENT_GAIN, 0.9) : 1;
@@ -484,7 +813,12 @@ var Earth3D = (function () {
 							i = lT[yi * lW + xi];
 							lr = (i >> 16) - LIGHTS_FLOOR; lg = ((i >> 8) & 255) - LIGHTS_FLOOR; lb = (i & 255) - LIGHTS_FLOOR;
 						}
-						var glow = (1 - lit) * (1 - cloud * 0.7) * LIGHTS_GAIN;
+						var glow = (1 - lit) * (1 - cloud * 0.7) * lightsGain;
+						if (lightsContrast > 0) {
+							var peak = (lr > lg) ? lr : lg;
+							if (lb > peak) peak = lb;
+							glow = (peak > 0) ? glow * Math.pow(peak / LIGHTS_PEAK, lightsContrast) : 0;
+						}
 						if (lr > 0) red += lr * glow;
 						if (lg > 0) green += lg * glow;
 						if (lb > 0) blue += lb * glow;
@@ -911,6 +1245,7 @@ var Earth3D = (function () {
 			if (isNaN(map) || map < 0 || map > 2) map = 0;
 			state.map = map;
 			state.clouds = !!clouds;
+			state.realClouds = !!clouds && !!realClouds;
 			state.lights = !!lights;
 		},
 

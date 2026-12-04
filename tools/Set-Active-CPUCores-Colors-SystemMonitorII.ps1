@@ -1,9 +1,24 @@
 <#
-Set-CoreColorGradient.ps1
+Set-Active-CPUCores-Colors-SystemMonitorII.ps1
 
-Spreads the hand-picked core gradient of System Monitor II over the number of
-logical processors of THIS computer, by editing the gadget host's settings.ini
-in place.
+FOR USERS OF THE "SYSTEM MONITOR II" DESKTOP GADGET. It does two things, in one run:
+
+  1. SHOWS ALL YOUR CPU CORES. The gadget's per-core bars are switched on for
+     every core this computer really has, and the extra ones are hidden. No more
+     ticking boxes one by one, and no "the number of logical cores of your CPU
+     has changed" warning after moving your settings to another computer.
+
+  2. COLOURS THE CORE BARS AS ONE SMOOTH GRADIENT (green through yellow, orange
+     and red to violet), spread evenly over however many cores you have: 4, 12,
+     28 or 64.
+
+Nothing is installed. It only edits the gadget's own settings file, and you can
+preview the result first with -Preview.
+
+----------------------------------------------------------------------------
+Details
+
+It edits the gadget host's settings.ini in place.
 
   - Core 1 gets the first colour of the gradient, the last core gets the last
     colour, and the cores in between are spaced evenly (fewer cores = bigger
@@ -16,19 +31,17 @@ in place.
     cores still looks tidy, but visibly "folds back".
   - Every core this computer really has is un-hidden (number and bar), the
     slots above that are hidden, and the core count the gadget remembers is
-    set to this computer's. Without this, a settings.ini made on a computer
-    with fewer cores shows only that many cores and the gadget warns that
-    "the number of logical cores of your CPU has changed".
+    set to this computer's.
 
 Run it after settings.ini has been copied into place. The gadget program is
 closed while the file is changed (it would overwrite the change otherwise) and
 started again afterwards if it had been running.
 
 Examples
-  .\Set-CoreColorGradient.ps1                 this computer, default settings.ini
-  .\Set-CoreColorGradient.ps1 -Preview        only show what would be written
-  .\Set-CoreColorGradient.ps1 -Cores 24       pretend the computer has 24 cores
-  .\Set-CoreColorGradient.ps1 -Path D:\x\settings.ini
+  .\Set-Active-CPUCores-Colors-SystemMonitorII.ps1                 this computer, default settings.ini
+  .\Set-Active-CPUCores-Colors-SystemMonitorII.ps1 -Preview        only show what would be written
+  .\Set-Active-CPUCores-Colors-SystemMonitorII.ps1 -Cores 24       pretend the computer has 24 cores
+  .\Set-Active-CPUCores-Colors-SystemMonitorII.ps1 -Path D:\x\settings.ini
 #>
 param(
     [string]$Path = (Join-Path $env:LOCALAPPDATA 'Microsoft\Windows Sidebar\Settings.ini'),

@@ -48,7 +48,7 @@ Tested on Windows 11 23H2 and Windows 10 1809.
 
 ## Tools
 
-- `tools/Set-CoreColorGradient.ps1`: for Igor Bushyn's System Monitor II. Spreads a colour gradient over the per-core bars to fit the computer's core count, shows all its cores, and stops the "number of logical cores has changed" message after `settings.ini` is copied from another computer. Run with `-Preview` first.
+- `tools/Set-Active-CPUCores-Colors-SystemMonitorII.ps1`: for Igor Bushyn's System Monitor II. In one run it (1) switches on the per-core bars for every CPU core your computer really has, and (2) colours those bars as one smooth gradient spread over your core count. It only edits the gadget's settings file; `-Preview` shows the result first.
 
 ## Building
 
